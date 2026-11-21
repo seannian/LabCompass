@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+.claude
+__pycache__
+.pytest_cache
+data/cache
+data/embeddings_*.npy
+tests
+docs
