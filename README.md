@@ -1,0 +1,154 @@
+# LabCompass
+
+LabCompass helps a prospective graduate student find UIUC faculty whose research fits their interests. Paste a research interest, a paper title, or an abstract, and it returns five faculty matches. Each match shows **why** it matched: the research interest or publication that supports it, with a link to the source, plus the lab link and any published instructions for prospective students.
+
+It compares two ranking methods:
+
+- **BM25**: keyword ranking over each person's research interests, lab and research descriptions, and recent paper titles.
+- **Hybrid**: BM25 fused with semantic (embedding) search using reciprocal rank fusion.
+
+Course project for CS 410 Text Information Systems (Fall 2026), UIUC. Team: Sean Nian, Daniel Lee, Tony Hong.
+
+## Install
+
+Requires Python 3.10 or newer.
+
+```bash
+git clone https://github.com/seannian/LabCompass.git
+cd LabCompass
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+The first semantic or hybrid search downloads the `sentence-transformers/all-MiniLM-L6-v2` model (about 90 MB) from Hugging Face. After that it works offline.
+
+## Run the web app
+
+```bash
+python app.py
+```
+
+Open http://127.0.0.1:8000, type or paste your research interest, and press **Find faculty**. Tick **Compare BM25 vs. hybrid** to see both rankings side by side.
+
+To run without downloading the embedding model (BM25 only):
+
+```bash
+python app.py --bm25-only
+```
+
+## Sample search
+
+From the command line:
+
+```bash
+python -m labcompass "I want to repair machine-checked proofs when software changes" --method bm25 -k 3
+```
+
+```
+1. Talia Ringer (Programming Languages / Formal Methods / Software Engineering)  score=8.734
+     Publication: Proof Repair and (Co)algebra Equivalences
+     source: https://arxiv.org/pdf/2610.36669
+     profile: https://siebelschool.illinois.edu/about/people/department-faculty/tringer
+2. Lingming Zhang (Programming Languages / Formal Methods / Software Engineering)  score=7.1876
+     Publication: A Survey of LLM-based Software Repair: Taxonomies, Design Paradigms, and Applications
+     source: https://doi.org/10.1145/3845995
+     profile: https://siebelschool.illinois.edu/about/people/department-faculty/lingming
+3. Madhusudan Parthasarathy (Programming Languages / Formal Methods / Software Engineering)  score=5.2787
+     Research interest (Illinois profile): Reasoning with heaps in software verification (Natural proofs,
+     Strand, separation logic);
+     source: https://siebelschool.illinois.edu/about/people/department-faculty/madhu
+     profile: https://siebelschool.illinois.edu/about/people/department-faculty/madhu
+```
+
+From Python:
+
+```python
+from labcompass import search
+
+search("I want to repair machine-checked proofs when software changes")              # BM25
+# ['tringer', 'lingming', 'madhu', 'grosu', 'kcchang']
+search("I want to repair machine-checked proofs when software changes", method="hybrid")
+```
+
+`search()` returns ranked faculty ids. `LabCompass().search_with_evidence(...)` returns the same ranking with names, evidence passages, source links, and contact details.
+
+Run the tests with `pytest`.
+
+## Data
+
+`data/faculty.json` holds 30 faculty from the Illinois Siebel School of Computing and Data Science, six in each of five research areas:
+
+| Area | Faculty |
+|---|---|
+| Programming Languages / Formal Methods / Software Engineering | Talia Ringer, Grigore Rosu, Lingming Zhang, Madhusudan Parthasarathy, Charith Mendis, Gagandeep Singh |
+| Data and Information Systems | ChengXiang Zhai, Kevin Chen-Chuan Chang, Yongjoo Park, Jimeng Sun, Hanghang Tong, Hari Sundaram |
+| Artificial Intelligence | Dilek Hakkani-Tür, Heng Ji, Shenlong Wang, Girish Chowdhary, Kris Hauser, Han Zhao |
+| Systems and Networking | Brighten Godfrey, Fan Lai, Francis Yan, Indranil Gupta, Tarek Abdelzaher, Elahe Soltanaghai |
+| Security and Privacy | Adam Bates, Dakshita Khurana, Bo Li, Gang Wang, Ling Ren, Matthew Caesar |
+
+Each record has the person's name, title, Illinois profile URL, research interests, biography, up to three recent papers (2022 or later) with years and links, lab name and description when one is linked, the profile email, and any instructions for prospective students found on their own website. **Every text field stores the URL it came from**, so each claim shown to an applicant can be traced to a source.
+
+Sources, in order of preference:
+
+1. **Illinois faculty profiles** ([department directory](https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty)): name, title, email, research interests, biography, links, and the publications some profiles list.
+2. **[OpenAlex](https://openalex.org)**: recent papers when the profile lists fewer than three since 2022. Only works where OpenAlex records this person with a UIUC affiliation are kept, because OpenAlex sometimes merges different people who share a common name. OpenAlex research topics are used only when a profile has neither research interests nor a biography.
+3. **Faculty and lab websites** linked from the profile: a short research summary, lab description, and prospective-student instructions.
+
+Of the 88 papers in the current file, 24 come from Illinois profiles and 64 from OpenAlex. 14 of the 30 faculty have published prospective-student instructions that we found.
+
+### Rebuilding the dataset
+
+```bash
+python scripts/build_dataset.py              # uses data/selection.json, writes data/faculty.json
+python scripts/build_dataset.py --list-all   # summarize all department profiles to choose faculty
+```
+
+- `data/selection.json` lists who is included, by area. Edit it to add or swap faculty.
+- `data/overrides.json` holds manual corrections from human review (for example, removing a website summary that scraped the wrong paragraph). Each override records its reason.
+- Fetched pages are cached in `data/cache/` (not committed).
+
+## Ranking methods
+
+**Documents and passages.** Each faculty member's record is split into passages: each research interest, each paper title, and short (≤60-word) chunks of the lab description, biography, and website summary (`labcompass/corpus.py`).
+
+**BM25** (`labcompass/bm25.py`). Okapi BM25 with k1 = 1.2 and b = 0.75 over the concatenation of a person's passages. Text is lowercased, stopwords are removed (including words like "research" and "interested" that appear in nearly every profile or query), and words are lightly stemmed so "proofs" matches "proof" (`labcompass/text.py`).
+
+**Semantic** (`labcompass/semantic.py`). Each passage is embedded once with `all-MiniLM-L6-v2` ([Sentence Transformers semantic search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html)); the embeddings are cached in `data/`. A person's score is the cosine similarity between the applicant's text and their best-matching passage. We score passages rather than one embedding per profile because the model only reads the first 256 tokens of its input, and because the best passage doubles as the evidence we show.
+
+**Hybrid** (`labcompass/fusion.py`). Reciprocal rank fusion ([Cormack, Clarke & Büttcher, SIGIR 2009](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf)) of the BM25 and semantic rankings: score(d) = Σ 1/(60 + rank(d)). Ties are broken by BM25 order.
+
+**Evidence.** For each result, the app shows the passage that best explains the match (by matched BM25 term weights, plus semantic similarity for the hybrid method) and the most relevant publication, each with its source link. Matched words are highlighted.
+
+## Evaluation
+
+We compare BM25 and hybrid with precision@5 on 12 held-out queries in `eval/queries.json`: four keyword searches, four plain-language research interests, and four applicant profiles with a paper title and short abstract. The three `dev` queries, including the demo query, were used during development and are not scored.
+
+1. **Save both rankings**: `python eval/run_systems.py` writes `eval/runs/bm25.json` and `eval/runs/hybrid.json` (and `semantic.json` for reference).
+2. **Pool and blind**: `python eval/make_pool.py` merges each query's top five from both systems, removes duplicates, shuffles them, and writes `eval/judgments.csv` without saying which system returned whom.
+3. **Judge**: for each row, set `relevant` to 1 when a stated interest or publication directly supports the applicant's topic, otherwise 0, and paste the supporting link in `support_link`. Write `ambiguous` in `notes` for unclear cases; a second teammate records their call in `second_reviewer`, which overrides `relevant`.
+4. **Score**: `python eval/score.py` prints per-query precision@5 and the mean for each system (`--markdown` for a table).
+
+### Results
+
+*Pending: relevance judgments in `eval/judgments.csv` have not been made yet.*
+
+<!-- Paste the output of `python eval/score.py --markdown` here, then walk through one query where the rankings differ. -->
+
+## Repository layout
+
+```
+app.py                     Flask web app (search page + JSON API)
+labcompass/                search library: text processing, BM25, semantic index, RRF, evidence
+static/                    the one-page interface
+scripts/build_dataset.py   builds data/faculty.json from public sources
+data/                      faculty.json, selection.json, overrides.json
+eval/                      queries, saved rankings, pooling and scoring scripts
+tests/                     pytest suite
+```
+
+## Limitations
+
+- Coverage is 30 faculty in five areas, not the whole department.
+- Profiles and websites change; `meta.retrieved` in `data/faculty.json` records when the data was collected. Check the linked sources before contacting anyone.
+- Prospective-student instructions are found with a simple text pattern. If none is shown, the person may still have instructions somewhere we did not look.
