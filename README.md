@@ -37,18 +37,6 @@ To run without downloading the embedding model (BM25 only):
 python app.py --bm25-only
 ```
 
-## Hosted demo
-
-The app also runs on a Hugging Face Space, which `.github/workflows/deploy-space.yml` updates on every push to `main` (`scripts/deploy_space.py` uploads the repo; the `Dockerfile` builds it). The first deploy creates the Space as **private** under the account that owns the token, so only you and members you add can open it.
-
-To turn it on, add a Hugging Face token with write access as a repository secret:
-
-```bash
-gh secret set HF_TOKEN --repo seannian/LabCompass
-```
-
-Then push, or run the workflow from the Actions tab. The Space is named `labcompass` unless you set a repository variable `HF_SPACE_NAME`. To make the demo public later, change the Space's visibility in its Hugging Face settings.
-
 ## Sample search
 
 From the command line:
