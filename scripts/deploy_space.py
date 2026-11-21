@@ -61,7 +61,7 @@ def main() -> None:
 
     from huggingface_hub import HfApi
 
-    api = HfApi(token=os.environ["HF_TOKEN"])
+    api = HfApi(token=os.environ["HF_TOKEN"].strip())
     repo_id = args.space if "/" in args.space else f"{api.whoami()['name']}/{args.space}"
     api.create_repo(repo_id, repo_type="space", space_sdk="docker", private=not args.public, exist_ok=True)
     api.upload_folder(repo_id=repo_id, repo_type="space", folder_path=folder,
