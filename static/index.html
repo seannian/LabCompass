@@ -4,43 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LabCompass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-<header>
-  <h1>LabCompass</h1>
-  <p class="tagline">Paste a research interest, paper title, or abstract. We'll show five UIUC faculty whose published work matches, and why.</p>
-</header>
+<nav class="topbar">
+  <a class="brand" href="/" aria-label="LabCompass home">
+    <svg class="mark" viewBox="0 0 18 18" aria-hidden="true">
+      <rect x="0" y="0" width="8" height="8"/><rect x="10" y="0" width="8" height="8" class="mark-accent"/>
+      <rect x="0" y="10" width="8" height="8"/><rect x="12" y="12" width="4" height="4"/>
+    </svg>
+    <span>labcompass</span>
+  </a>
+  <a class="btn btn-dark btn-sm" href="https://github.com/seannian/LabCompass" target="_blank" rel="noopener">GitHub <span class="arrow">&#9656;</span></a>
+</nav>
 
-<main>
-  <form id="search-form">
-    <label for="q" class="visually-hidden">Your research interest</label>
-    <textarea id="q" rows="4" placeholder="e.g. I want to repair machine-checked proofs when software changes"></textarea>
-    <div class="controls">
-      <div class="methods" role="radiogroup" aria-label="Ranking method">
-        <label><input type="radio" name="method" value="hybrid" checked> Hybrid (BM25 + semantic)</label>
-        <label><input type="radio" name="method" value="bm25"> BM25</label>
-        <label><input type="radio" name="method" value="semantic"> Semantic</label>
-        <label class="compare"><input type="checkbox" id="compare"> Compare BM25 vs. hybrid</label>
+<main class="page">
+  <section class="hero panel">
+    <div class="hero-copy">
+      <span class="tag tag-dark">:: UIUC faculty search</span>
+      <h1>Find the lab that fits your research.</h1>
+      <p class="lede">Paste a research interest, a paper title, or an abstract. LabCompass returns five Illinois faculty whose published work matches, and shows you the evidence behind every match.</p>
+    </div>
+    <div class="tiles" aria-hidden="true">
+      <span class="tile t-green"></span><span class="tile t-lav"></span><span class="tile t-peach"></span>
+      <span class="tile t-blue"></span><span class="tile t-mint"></span><span class="tile t-sage"></span>
+      <span class="tile t-lav"></span><span class="tile t-sage"></span><span class="tile t-blue"></span>
+    </div>
+  </section>
+
+  <section class="panel search-panel">
+    <form id="search-form">
+      <div class="field-head">
+        <label for="q" class="tag">:: Your research interest</label>
+        <span class="hint mono">&#8984;/Ctrl + Enter to search</span>
       </div>
-      <button type="submit">Find faculty</button>
-    </div>
-    <div class="examples">
-      Try:
-      <button type="button" class="chip">I want to repair machine-checked proofs when software changes</button>
-      <button type="button" class="chip">intrusion detection with system logs</button>
-      <button type="button" class="chip">robots that navigate crop fields</button>
-    </div>
-  </form>
+      <textarea id="q" rows="4" placeholder="e.g. I want to repair machine-checked proofs when software changes"></textarea>
 
-  <p id="status" role="status"></p>
-  <div id="results" class="results"></div>
+      <div class="controls">
+        <div class="segmented" role="radiogroup" aria-label="Ranking method">
+          <label><input type="radio" name="method" value="hybrid" checked><span>Hybrid</span></label>
+          <label><input type="radio" name="method" value="bm25"><span>BM25</span></label>
+          <label><input type="radio" name="method" value="semantic"><span>Semantic</span></label>
+        </div>
+        <label class="check mono"><input type="checkbox" id="compare"> Compare BM25 vs. hybrid</label>
+        <button type="submit" class="btn btn-dark">Find faculty <span class="arrow">&#9656;</span></button>
+      </div>
+
+      <div class="examples">
+        <span class="tag tag-light">:: Try</span>
+        <button type="button" class="chip">I want to repair machine-checked proofs when software changes</button>
+        <button type="button" class="chip">intrusion detection with system logs</button>
+        <button type="button" class="chip">robots that navigate crop fields</button>
+      </div>
+    </form>
+  </section>
+
+  <p id="status" class="status mono" role="status"></p>
+  <section id="results" class="results"></section>
+
+  <footer class="panel footer">
+    <div>
+      <span class="tag tag-light">:: Coverage</span>
+      <p id="info" class="small"></p>
+    </div>
+    <div>
+      <span class="tag tag-light">:: Sources</span>
+      <p class="small">Public Illinois Siebel School profiles, faculty websites, and OpenAlex. Every claim links to its source; check it before you email anyone.</p>
+    </div>
+  </footer>
 </main>
-
-<footer>
-  <p id="info"></p>
-  <p>Data comes from public Illinois Siebel School profiles, faculty websites, and OpenAlex. Every claim links to its source; check it before you email anyone.</p>
-</footer>
 
 <script src="/static/app.js"></script>
 </body>
