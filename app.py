@@ -21,6 +21,29 @@ def index():
     return send_from_directory("static", "index.html")
 
 
+@app.get("/browse")
+def browse():
+    return send_from_directory("static", "browse.html")
+
+
+def _summary(f: dict) -> dict:
+    """The fields the Browse page shows for one person."""
+    interests = [i["text"] for i in f.get("research_interests") or []] or \
+                [t["text"] for t in f.get("openalex_topics") or []]
+    papers = f.get("publications") or []
+    return {
+        "id": f["id"], "name": f["name"], "title": f.get("title"), "area": f.get("area"),
+        "profile_url": f["profile_url"], "interests": interests, "lab": f.get("lab"),
+        "links": f.get("links", []), "contact": f.get("contact"),
+        "latest_paper": papers[0] if papers else None,
+    }
+
+
+@app.get("/api/faculty")
+def api_faculty():
+    return jsonify({"faculty": [_summary(f) for f in engine.faculty]})
+
+
 @app.get("/api/info")
 def info():
     return jsonify({
@@ -41,7 +64,12 @@ def api_search():
         return jsonify({"error": f"method must be one of {METHODS}"}), 400
     if method != "bm25" and not engine._semantic_enabled:
         return jsonify({"error": "semantic search is disabled (started with --bm25-only)"}), 400
-    return jsonify({"query": query, "method": method, "results": engine.search_with_evidence(query, k=k, method=method)})
+    areas = request.args.getlist("area")  # repeat ?area=... once per area; names contain commas
+    unknown = sorted(set(areas) - {f["area"] for f in engine.faculty})
+    if unknown:
+        return jsonify({"error": f"unknown area(s): {unknown}"}), 400
+    results = engine.search_with_evidence(query, k=k, method=method, areas=areas or None)
+    return jsonify({"query": query, "method": method, "areas": areas, "results": results})
 
 
 def main() -> None:

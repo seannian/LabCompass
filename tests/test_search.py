@@ -60,3 +60,36 @@ def test_eval_queries_are_twelve_balanced():
     assert sorted(x["type"] for x in q).count("keyword") == 4
     assert sorted(x["type"] for x in q).count("plain") == 4
     assert sorted(x["type"] for x in q).count("abstract") == 4
+
+
+def test_area_filter_keeps_only_selected_areas(engine):
+    areas = ["Security and Privacy", "Theory and Algorithms"]
+    ids = engine.search("proofs cryptography consensus", k=5, method="bm25", areas=areas)
+    assert ids and all(engine.by_id[i]["area"] in areas for i in ids)
+
+
+@pytest.fixture(scope="module")
+def client(engine):
+    import app as webapp
+
+    webapp.engine = engine
+    return webapp.app.test_client()
+
+
+def test_faculty_api_lists_everyone(client, engine):
+    body = client.get("/api/faculty").get_json()
+    assert len(body["faculty"]) == len(engine.faculty)
+    assert {"id", "name", "area", "profile_url", "interests"} <= set(body["faculty"][0])
+
+
+def test_search_api_area_filter_and_validation(client):
+    r = client.get("/api/search", query_string=[("q", DEMO), ("method", "bm25"),
+                                                 ("area", "Programming Languages / Formal Methods / Software Engineering")])
+    assert r.status_code == 200
+    assert r.get_json()["results"][0]["id"] == "tringer"
+    assert client.get("/api/search?q=x&method=bm25&area=Not+an+area").status_code == 400
+
+
+def test_pages_are_served(client):
+    assert client.get("/").status_code == 200
+    assert client.get("/browse").status_code == 200

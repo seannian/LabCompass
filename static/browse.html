@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse Faculty · LabCompass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<nav class="topbar">
+  <a class="brand" href="/" aria-label="LabCompass home">
+    <svg class="mark" viewBox="0 0 18 18" aria-hidden="true">
+      <rect x="0" y="0" width="8" height="8"/><rect x="10" y="0" width="8" height="8" class="mark-accent"/>
+      <rect x="0" y="10" width="8" height="8"/><rect x="12" y="12" width="4" height="4"/>
+    </svg>
+    <span>labcompass</span>
+  </a>
+  <div class="nav">
+    <a href="/" class="nav-link">Find a match</a>
+    <a href="/browse" class="nav-link" aria-current="page">Browse faculty</a>
+    <a class="btn btn-dark btn-sm" href="https://github.com/seannian/LabCompass" target="_blank" rel="noopener">GitHub <span class="arrow">&#9656;</span></a>
+  </div>
+</nav>
+
+<main class="page">
+  <section class="panel hero hero-compact">
+    <div class="hero-copy">
+      <span class="tag tag-dark">:: Faculty directory</span>
+      <h1 class="h1-small">Browse UIUC CS faculty.</h1>
+      <p class="lede">Every research faculty member in the Siebel School, grouped by research area. Search by name, or by a word from their interests or lab.</p>
+    </div>
+  </section>
+
+  <section class="panel search-panel">
+    <div class="field-head">
+      <label for="find" class="tag">:: Look up a professor</label>
+      <span id="count" class="hint mono"></span>
+    </div>
+    <input id="find" class="find" type="search" placeholder="e.g. Ringer, robotics, or Intelligent Motion Lab" autocomplete="off">
+    <div class="area-filter">
+      <span class="tag tag-light">:: Areas</span>
+      <div id="area-chips" class="area-chips" role="group" aria-label="Filter by research area"></div>
+    </div>
+  </section>
+
+  <section id="directory" class="directory"></section>
+
+  <footer class="panel footer">
+    <div>
+      <span class="tag tag-light">:: Coverage</span>
+      <p id="info" class="small"></p>
+    </div>
+    <div>
+      <span class="tag tag-light">:: Sources</span>
+      <p class="small">Public Illinois Siebel School profiles, faculty websites, and OpenAlex. Every claim links to its source; check it before you email anyone.</p>
+    </div>
+  </footer>
+</main>
+
+<script src="/static/common.js"></script>
+<script src="/static/browse.js"></script>
+</body>
+</html>

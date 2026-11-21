@@ -1,5 +1,3 @@
-const $ = (sel) => document.querySelector(sel);
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // Same light stemming idea as labcompass/text.py, enough to highlight matched words.
 function stem(w) {
@@ -34,23 +32,6 @@ function evidenceBlock(ev, heading, cls = "") {
     <p>${highlight(ev.text, ev.matched_terms)}${year}${src}</p></div>`;
 }
 
-const AREA_COLORS = {
-  "Artificial Intelligence": "var(--accent)",
-  "Bioinformatics and Computational Biology": "var(--sky)",
-  "Compilers, Architecture, and Parallel Computing": "var(--industrial)",
-  "Computers and Education": "var(--accent-pale)",
-  "Data and Information Systems": "var(--arches)",
-  "Interactive Computing": "var(--altgeld)",
-  "Programming Languages / Formal Methods / Software Engineering": "var(--navy)",
-  "Scientific Computing": "var(--soft-2)",
-  "Security and Privacy": "var(--altgeld)",
-  "Systems and Networking": "var(--industrial)",
-  "Theory and Algorithms": "var(--navy)",
-};
-
-const linkBtn = (url, text) =>
-  `<a class="btn btn-line btn-sm" href="${esc(url)}" target="_blank" rel="noopener">${esc(text)} <span class="arrow">&#9656;</span></a>`;
-
 function card(r) {
   const best = r.evidence.best;
   const paper = r.evidence.paper && (!best || best.text !== r.evidence.paper.text) ? r.evidence.paper : null;
@@ -75,7 +56,7 @@ function card(r) {
       <span class="rank">${rank}</span>
       <div>
         <h3><a href="${esc(r.profile_url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
-        <div class="meta">${esc(r.title || "")} · ${esc(r.area || "")}</div>
+        <div class="meta">${esc(r.title || "")} · ${areaLink(r.area || "")}</div>
       </div>
       <span class="swatch" style="background:${swatch}" title="${esc(r.area || "")}"></span>
     </div>
@@ -86,8 +67,12 @@ function card(r) {
   </article>`;
 }
 
+const selectedAreas = new Set();
+
 async function run(method, q) {
-  const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&method=${method}&k=5`);
+  const params = new URLSearchParams({ q, method, k: 5 });
+  for (const a of selectedAreas) params.append("area", a);
+  const res = await fetch(`/api/search?${params}`);
   const body = await res.json();
   if (!res.ok) throw new Error(body.error || res.statusText);
   return body.results;
@@ -108,7 +93,9 @@ async function search(e) {
     $("#results").className = compare ? "results two" : "results";
     $("#results").innerHTML = lists.map((rs, i) => `<section class="column">
       ${compare ? `<div><span class="tag tag-dark">:: ${NAMES[methods[i]]}</span></div>` : ""}
-      ${rs.length ? rs.map(card).join("") : `<p class="panel empty">No faculty matched these words. Try the hybrid method or different wording.</p>`}
+      ${rs.length ? rs.map(card).join("") : `<p class="panel empty">${selectedAreas.size
+        ? "No faculty in the selected areas matched. Try more areas, the hybrid method, or different wording."
+        : "No faculty matched these words. Try the hybrid method or different wording."}</p>`}
     </section>`).join("");
     $("#status").textContent = "";
   } catch (err) {
@@ -117,10 +104,15 @@ async function search(e) {
 }
 
 $("#search-form").addEventListener("submit", search);
+
+// "Find similar" on the Browse page links here with ?q=<their interests>.
+const initialQuery = new URLSearchParams(location.search).get("q");
+if (initialQuery) { $("#q").value = initialQuery; search(); }
 $("#q").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) search(e); });
 document.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => { $("#q").value = b.textContent; search(); }));
 
 fetch("/api/info").then((r) => r.json()).then((info) => {
+  renderAreaChips($("#area-chips"), info.areas, null, selectedAreas, () => { if ($("#q").value.trim()) search(); });
   $("#info").textContent = `${info.n_faculty} research faculty in the Siebel School of Computing and Data Science, across ${info.areas.length} research areas: ${info.areas.join(" · ")}.`;
   if (!info.methods.includes("hybrid")) {
     document.querySelectorAll('input[name="method"]').forEach((el) => { if (el.value !== "bm25") el.disabled = true; });

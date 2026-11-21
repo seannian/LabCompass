@@ -67,9 +67,17 @@ class LabCompass:
         dense = [fid for fid, _ in self.rank_semantic(query)]
         return reciprocal_rank_fusion([lexical, dense])
 
-    def search(self, query: str, k: int = 5, method: str = "bm25") -> list[str]:
-        """Return the ids of the top-k faculty for this applicant text."""
-        return [fid for fid, _ in self.rank(query, method)[:k]]
+    def rank_filtered(self, query: str, method: str = "bm25", areas=None) -> list[tuple[str, float]]:
+        """Rank everyone, then keep only people in `areas` (all areas when empty)."""
+        ranked = self.rank(query, method)
+        if areas:
+            wanted = set(areas)
+            ranked = [(fid, s) for fid, s in ranked if self.by_id[fid].get("area") in wanted]
+        return ranked
+
+    def search(self, query: str, k: int = 5, method: str = "bm25", areas=None) -> list[str]:
+        """Return the ids of the top-k faculty for this applicant text, optionally within some areas."""
+        return [fid for fid, _ in self.rank_filtered(query, method, areas)[:k]]
 
     # ----------------------------------------------------------------- evidence
     def evidence(self, query: str, fid: str, method: str = "bm25", sims: np.ndarray | None = None) -> dict:
@@ -95,8 +103,8 @@ class LabCompass:
         paper = pack(papers[0]) if papers else None
         return {"best": best, "paper": paper}
 
-    def search_with_evidence(self, query: str, k: int = 5, method: str = "bm25") -> list[dict]:
-        ranked = self.rank(query, method)[:k]
+    def search_with_evidence(self, query: str, k: int = 5, method: str = "bm25", areas=None) -> list[dict]:
+        ranked = self.rank_filtered(query, method, areas)[:k]
         sims = None
         if method != "bm25" or (self._semantic is not None):
             sims = self.semantic.passage_scores(query)
@@ -124,6 +132,9 @@ def _default(semantic: bool = True) -> LabCompass:
     return LabCompass(semantic=semantic)
 
 
-def search(query: str, k: int = 5, method: str = "bm25") -> list[str]:
-    """Rank faculty for applicant text. Returns faculty ids, best first."""
-    return _default(method != "bm25").search(query, k=k, method=method)
+def search(query: str, k: int = 5, method: str = "bm25", areas=None) -> list[str]:
+    """Rank faculty for applicant text. Returns faculty ids, best first.
+
+    Pass `areas` (a list of research-area names) to only return people in those areas.
+    """
+    return _default(method != "bm25").search(query, k=k, method=method, areas=areas)

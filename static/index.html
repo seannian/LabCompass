@@ -18,7 +18,11 @@
     </svg>
     <span>labcompass</span>
   </a>
-  <a class="btn btn-dark btn-sm" href="https://github.com/seannian/LabCompass" target="_blank" rel="noopener">GitHub <span class="arrow">&#9656;</span></a>
+  <div class="nav">
+    <a href="/" class="nav-link" aria-current="page">Find a match</a>
+    <a href="/browse" class="nav-link">Browse faculty</a>
+    <a class="btn btn-dark btn-sm" href="https://github.com/seannian/LabCompass" target="_blank" rel="noopener">GitHub <span class="arrow">&#9656;</span></a>
+  </div>
 </nav>
 
 <main class="page">
@@ -53,6 +57,11 @@
         <button type="submit" class="btn btn-dark">Find faculty <span class="arrow">&#9656;</span></button>
       </div>
 
+      <div class="area-filter">
+        <span class="tag tag-light">:: Only show</span>
+        <div id="area-chips" class="area-chips" role="group" aria-label="Filter by research area"></div>
+      </div>
+
       <div class="examples">
         <span class="tag tag-light">:: Try</span>
         <button type="button" class="chip">I want to repair machine-checked proofs when software changes</button>
@@ -77,6 +86,7 @@
   </footer>
 </main>
 
+<script src="/static/common.js"></script>
 <script src="/static/app.js"></script>
 </body>
 </html>

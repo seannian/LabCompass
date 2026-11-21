@@ -29,7 +29,10 @@ The first semantic or hybrid search downloads the `sentence-transformers/all-Min
 python app.py
 ```
 
-Open http://127.0.0.1:8000, type or paste your research interest, and press **Find faculty**. Tick **Compare BM25 vs. hybrid** to see both rankings side by side.
+Open http://127.0.0.1:8000. The site has two pages:
+
+- **Find a match** (`/`): type or paste your research interest and press **Find faculty**. Use the area chips under **Only show** to limit results to some research areas, or tick **Compare BM25 vs. hybrid** to see both rankings side by side.
+- **Browse faculty** (`/browse`): every faculty member grouped by research area. Type a name (or a word from someone's interests or lab) to look them up, and click area chips to filter. **Find similar** on a card runs a match search using that person's interests. Filters are kept in the URL, so a filtered view can be shared as a link, e.g. `/browse?area=Security+and+Privacy`.
 
 To run without downloading the embedding model (BM25 only):
 
@@ -71,7 +74,7 @@ search("I want to repair machine-checked proofs when software changes")         
 search("I want to repair machine-checked proofs when software changes", method="hybrid")
 ```
 
-`search()` returns ranked faculty ids. `LabCompass().search_with_evidence(...)` returns the same ranking with names, evidence passages, source links, and contact details.
+`search()` returns ranked faculty ids; pass `areas=["Security and Privacy", ...]` to keep only people in those areas. `LabCompass().search_with_evidence(...)` returns the same ranking with names, evidence passages, source links, and contact details.
 
 Run the tests with `pytest`.
 
@@ -154,9 +157,9 @@ We compare BM25 and hybrid with precision@5 on 12 held-out queries in `eval/quer
 ## Repository layout
 
 ```
-app.py                     Flask web app (search page + JSON API)
+app.py                     Flask web app: match and browse pages, /api/search, /api/faculty
 labcompass/                search library: text processing, BM25, semantic index, RRF, evidence
-static/                    the one-page interface
+static/                    the two pages (index.html, browse.html) and their JS/CSS
 scripts/build_dataset.py   builds data/faculty.json from public sources
 data/                      faculty.json, selection.json, overrides.json
 eval/                      queries, saved rankings, pooling and scoring scripts
