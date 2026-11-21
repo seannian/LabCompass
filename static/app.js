@@ -35,11 +35,11 @@ function evidenceBlock(ev, heading, cls = "") {
 }
 
 const AREA_COLORS = {
-  "Programming Languages / Formal Methods / Software Engineering": "var(--lav)",
-  "Data and Information Systems": "var(--blue)",
-  "Artificial Intelligence": "var(--green)",
-  "Systems and Networking": "var(--peach)",
-  "Security and Privacy": "var(--mint)",
+  "Programming Languages / Formal Methods / Software Engineering": "var(--navy)",
+  "Data and Information Systems": "var(--industrial)",
+  "Artificial Intelligence": "var(--accent)",
+  "Systems and Networking": "var(--arches)",
+  "Security and Privacy": "var(--altgeld)",
 };
 
 const linkBtn = (url, text) =>
