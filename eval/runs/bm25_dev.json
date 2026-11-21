@@ -1,0 +1,118 @@
+{
+  "method": "bm25",
+  "k": 5,
+  "split": "dev",
+  "rankings": {
+    "dev1": [
+      {
+        "rank": 1,
+        "id": "tringer",
+        "name": "Talia Ringer",
+        "score": 8.734,
+        "evidence": "Proof Repair and (Co)algebra Equivalences"
+      },
+      {
+        "rank": 2,
+        "id": "lingming",
+        "name": "Lingming Zhang",
+        "score": 7.1876,
+        "evidence": "A Survey of LLM-based Software Repair: Taxonomies, Design Paradigms, and Applications"
+      },
+      {
+        "rank": 3,
+        "id": "madhu",
+        "name": "Madhusudan Parthasarathy",
+        "score": 5.2787,
+        "evidence": "Reasoning with heaps in software verification (Natural proofs, Strand, separation logic);"
+      },
+      {
+        "rank": 4,
+        "id": "grosu",
+        "name": "Grigore Rosu",
+        "score": 4.7619,
+        "evidence": "The underlying idea of RV is to verify a system while it executes, where the system is either instrumented or simulated in an environment in which efficient monitors are generated from specifications and checked against the running system."
+      },
+      {
+        "rank": 5,
+        "id": "kcchang",
+        "name": "Kevin Chenchuan Chang",
+        "score": 2.9687,
+        "evidence": "Kevin Chen-Chuan Chang is a Professor in Computer Science, University of Illinois at Urbana-Champaign. He received a BS from National Taiwan University and PhD from Stanford University in Electrical Engineering. His research addresses large-scale information access and knowledge acquisition, for search, mining, and integration across structured and unstructured big data, with current focuses on Web search/mining and social media analytics."
+      }
+    ],
+    "dev2": [
+      {
+        "rank": 1,
+        "id": "batesa",
+        "name": "Adam Bates",
+        "score": 12.7807,
+        "evidence": "Intrusion Detection Systems"
+      },
+      {
+        "rank": 2,
+        "id": "gangw",
+        "name": "Gang Wang",
+        "score": 2.7574,
+        "evidence": "Credible Threat Detection? Measuring Contribution Dynamics and Quality Control in a Crowdsourced Threat Detection Ecosystem"
+      },
+      {
+        "rank": 3,
+        "id": "elahe",
+        "name": "Elahe Soltanaghai",
+        "score": 2.565,
+        "evidence": "In-vehicle Child Detection and Vital Sign Monitoring with a Single mmWave Radar and Synthetic Reflectors"
+      },
+      {
+        "rank": 4,
+        "id": "pbg",
+        "name": "Brighten Godfrey",
+        "score": 1.9649,
+        "evidence": "Leveraging Petri Nets for Workflow Anomaly Detection in Microservice Architectures"
+      },
+      {
+        "rank": 5,
+        "id": "fanlai",
+        "name": "Fan Lai",
+        "score": 0.3203,
+        "evidence": "Networked Systems"
+      }
+    ],
+    "dev3": [
+      {
+        "rank": 1,
+        "id": "girishc",
+        "name": "Girish Chowdhary",
+        "score": 8.6598,
+        "evidence": "LeCropFollow: Latent Space Planning for Navigation in Unstructured Crop Fields"
+      },
+      {
+        "rank": 2,
+        "id": "kkhauser",
+        "name": "Kris Hauser",
+        "score": 6.2543,
+        "evidence": "His research interests lie in robot planning and control, a field devoted to providing the decision-making capabilities needed for robots and other intelligent agents to perform complex physical tasks."
+      },
+      {
+        "rank": 3,
+        "id": "shenlong",
+        "name": "Shenlong Wang",
+        "score": 3.0434,
+        "evidence": "Demeter: A Parametric Model of Crop Plant Morphology from the Real World"
+      },
+      {
+        "rank": 4,
+        "id": "czhai",
+        "name": "ChengXiang Zhai",
+        "score": 1.7415,
+        "evidence": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning."
+      },
+      {
+        "rank": 5,
+        "id": "indy",
+        "name": "Indranil Gupta",
+        "score": 1.7393,
+        "evidence": "Control in Context: How Smart Home Users Navigate Proxy-based Schemes"
+      }
+    ]
+  }
+}

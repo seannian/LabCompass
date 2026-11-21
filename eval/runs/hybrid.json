@@ -1,0 +1,451 @@
+{
+  "method": "hybrid",
+  "k": 5,
+  "split": "test",
+  "rankings": {
+    "k1": [
+      {
+        "rank": 1,
+        "id": "htong",
+        "name": "Hanghang Tong",
+        "score": 0.0323,
+        "evidence": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents"
+      },
+      {
+        "rank": 2,
+        "id": "dilek",
+        "name": "Dilek Hakkani-Tur",
+        "score": 0.032,
+        "evidence": "Large Language Models"
+      },
+      {
+        "rank": 3,
+        "id": "lingming",
+        "name": "Lingming Zhang",
+        "score": 0.032,
+        "evidence": "Large Language Model-Based Agents for Software Engineering: A Survey"
+      },
+      {
+        "rank": 4,
+        "id": "czhai",
+        "name": "ChengXiang Zhai",
+        "score": 0.0311,
+        "evidence": "Leveraging user modeling and simulation, we study how to optimize sequential decisions for an intelligent agent to interact with users to support their tasks in a personalized manner while minimizing a user's overall effort. To enable explainable AI (XAI) and trustworthy AI, we are also interested in studying human-like natural language processing techniques, especially neuro-symbolic models."
+      },
+      {
+        "rank": 5,
+        "id": "hanzhao",
+        "name": "Han Zhao",
+        "score": 0.0308,
+        "evidence": "Post-training & Alignment of Large Language Models"
+      }
+    ],
+    "k2": [
+      {
+        "rank": 1,
+        "id": "renling",
+        "name": "Ling Ren",
+        "score": 0.0325,
+        "evidence": "Consensus in Multi Party Computation"
+      },
+      {
+        "rank": 2,
+        "id": "dakshita",
+        "name": "Dakshita Khurana",
+        "score": 0.0323,
+        "evidence": "Dakshita Khurana is an Associate Professor of Computer Science at the University of Illinois, Urbana-Champaign. Her research focuses on cryptography and its interactions with quantum information. She has made several contributions to secure protocol design, including to succinct and zero-knowledge proof systems, non-malleable protocols and secure computation."
+      },
+      {
+        "rank": 3,
+        "id": "tringer",
+        "name": "Talia Ringer",
+        "score": 0.0318,
+        "evidence": "Proof Engineering"
+      },
+      {
+        "rank": 4,
+        "id": "ggnds",
+        "name": "Gagandeep Singh",
+        "score": 0.0303,
+        "evidence": "Uncovering the Limits of Proof Sharing for Neural Networks"
+      },
+      {
+        "rank": 5,
+        "id": "madhu",
+        "name": "Madhusudan Parthasarathy",
+        "score": 0.0301,
+        "evidence": "Reasoning with heaps in software verification (Natural proofs, Strand, separation logic);"
+      }
+    ],
+    "k3": [
+      {
+        "rank": 1,
+        "id": "elahe",
+        "name": "Elahe Soltanaghai",
+        "score": 0.0328,
+        "evidence": "RadarScanner: Passive Sensing and Profiling of FMCW Radars Using Resource-constrained Tags"
+      },
+      {
+        "rank": 2,
+        "id": "zaher",
+        "name": "Tarek Abdelzaher",
+        "score": 0.0323,
+        "evidence": "REMIX: Adaptive Open-Domain Signal Mixing for Efficient Sensing Data Augmentation"
+      },
+      {
+        "rank": 3,
+        "id": "caesar",
+        "name": "Matthew Caesar",
+        "score": 0.0159,
+        "evidence": "Verifying Multi-vendor IoT Deployments Using Conditional Tables"
+      },
+      {
+        "rank": 4,
+        "id": "gangw",
+        "name": "Gang Wang",
+        "score": 0.0156,
+        "evidence": "CoT-Guard: Small Models for Strong Monitoring"
+      },
+      {
+        "rank": 5,
+        "id": "indy",
+        "name": "Indranil Gupta",
+        "score": 0.0154,
+        "evidence": "Distributed Systems + IoT/Edge Systems"
+      }
+    ],
+    "k4": [
+      {
+        "rank": 1,
+        "id": "czhai",
+        "name": "ChengXiang Zhai",
+        "score": 0.0328,
+        "evidence": "Recommender Systems and Techniques"
+      },
+      {
+        "rank": 2,
+        "id": "htong",
+        "name": "Hanghang Tong",
+        "score": 0.0323,
+        "evidence": "Large scale data mining and machine learning, especially for graph and multimedia data with applications to social networks analysis, healthcare, cyber-security and e-commerce."
+      },
+      {
+        "rank": 3,
+        "id": "pbg",
+        "name": "Brighten Godfrey",
+        "score": 0.031,
+        "evidence": "For Fall 2027 admission, we are especially seeking applicants interested in any of: Low latency networking and transport protocols Systems for distributed LLM inference, and ML for networked systems including AI-evolved designs Theoretical aspects of networks: graphs, optimization algorithms, and more"
+      },
+      {
+        "rank": 4,
+        "id": "kcchang",
+        "name": "Kevin Chenchuan Chang",
+        "score": 0.0308,
+        "evidence": "Kevin Chen-Chuan Chang is a Professor in Computer Science, University of Illinois at Urbana-Champaign. He received a BS from National Taiwan University and PhD from Stanford University in Electrical Engineering. His research addresses large-scale information access and knowledge acquisition, for search, mining, and integration across structured and unstructured big data, with current focuses on Web search/mining and social media analytics."
+      },
+      {
+        "rank": 5,
+        "id": "gangw",
+        "name": "Gang Wang",
+        "score": 0.0308,
+        "evidence": "Gang Wang's research interests are Security and Privacy, Internet Measurement, and Data Mining. His work takes a data-driven approach to addressing emerging security threats in massive communication systems (social media, email services), crowdsourcing systems, mobile applications, and enterprise networks."
+      }
+    ],
+    "p1": [
+      {
+        "rank": 1,
+        "id": "charithm",
+        "name": "Charith Mendis",
+        "score": 0.0328,
+        "evidence": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions"
+      },
+      {
+        "rank": 2,
+        "id": "tringer",
+        "name": "Talia Ringer",
+        "score": 0.0311,
+        "evidence": "I am an Assistant Professor with the PL/FM/SE group at Illinois, and I like to build proof engineering technologies to make that world a reality. In so doing, I love to use the whole toolbox---everything from dependent type theory to program transformations to machine learning---all in service of real humans."
+      },
+      {
+        "rank": 3,
+        "id": "fanlai",
+        "name": "Fan Lai",
+        "score": 0.031,
+        "evidence": "Fan's research brings together machine learning, systems, and computer networking to develop practical systems for efficient pervasive ML and data analytics in the cloud and up to the planetary scale. His systems are adopted by big companies such as Meta, LinkedIn, and Cisco."
+      },
+      {
+        "rank": 4,
+        "id": "hengji",
+        "name": "Heng Ji",
+        "score": 0.0293,
+        "evidence": "LMBuild: Evaluating LLM Agents for Generating Buildable and Functional Structures"
+      },
+      {
+        "rank": 5,
+        "id": "lingming",
+        "name": "Lingming Zhang",
+        "score": 0.0293,
+        "evidence": "His group has also released a series of open code LLMs (including StarCoder2 , Magicoder , SWE-RL , and Code World Model ), with millions of downloads worldwide."
+      }
+    ],
+    "p2": [
+      {
+        "rank": 1,
+        "id": "jimeng",
+        "name": "Jimeng Sun",
+        "score": 0.0328,
+        "evidence": "Led by Prof. Jimeng Sun, we build AI methods, open-source tools and real-world systems that help clinicians care for patients and help researchers bring new treatments to patients faster."
+      },
+      {
+        "rank": 2,
+        "id": "fanlai",
+        "name": "Fan Lai",
+        "score": 0.0313,
+        "evidence": "Our research brings together ML algorithms, systems, and computer networking to develop practical AI systems and algorithms for efficient ML and data analytics, from the cloud to the planetary scale. Our systems have been adopted by big companies including Google, Meta, LinkedIn, and Cisco."
+      },
+      {
+        "rank": 3,
+        "id": "yongjoo",
+        "name": "Yongjoo Park",
+        "score": 0.0311,
+        "evidence": "RESEARCH I build systems for AI . I also study a few core database topics."
+      },
+      {
+        "rank": 4,
+        "id": "hanzhao",
+        "name": "Han Zhao",
+        "score": 0.0303,
+        "evidence": "I have a broad interest in trustworthy machine learning . In particular, I work on data-centric AI (data attribution/valuation, machine unlearning), transfer learning (domain adaptation/generalization/distributional robustness, multitask/meta-learning), algorithmic fairness, probabilistic circuits, and their applications in natural language, vision and quantitative finance."
+      },
+      {
+        "rank": 5,
+        "id": "htong",
+        "name": "Hanghang Tong",
+        "score": 0.0301,
+        "evidence": "The main focus of IDEA Lab@UIUC lies in large scale data mining, machine learning and AI, especially for graph and multimedia data with applications to social networks analysis, healthcare, cyber-security, cyber-physical systems, agriculture and e-commerce."
+      }
+    ],
+    "p3": [
+      {
+        "rank": 1,
+        "id": "caesar",
+        "name": "Matthew Caesar",
+        "score": 0.0325,
+        "evidence": "Verifying Multi-vendor IoT Deployments Using Conditional Tables"
+      },
+      {
+        "rank": 2,
+        "id": "grosu",
+        "name": "Grigore Rosu",
+        "score": 0.032,
+        "evidence": "The distinctive feature of K is that once a system is formalized as a K definition, all the tools needed for that system, from concrete execution engines (interpreters, virtual machines (VMs), compilers) to symbolic execution and formal verification tools, can and should be derived automatically or semi-automatically, correct-by-construction."
+      },
+      {
+        "rank": 3,
+        "id": "pbg",
+        "name": "Brighten Godfrey",
+        "score": 0.0313,
+        "evidence": "Network verification"
+      },
+      {
+        "rank": 4,
+        "id": "tringer",
+        "name": "Talia Ringer",
+        "score": 0.031,
+        "evidence": "How can we build a world in which programmers of all skill levels across all domains can prove the absence of costly or dangerous bugs in software systems---that is, formally verify them? A world in which mathematicians, both amateur and professional, can seamlessly collaborate with one another at a massive scale without compromising correctness?"
+      },
+      {
+        "rank": 5,
+        "id": "fanlai",
+        "name": "Fan Lai",
+        "score": 0.0296,
+        "evidence": "Networked Systems"
+      }
+    ],
+    "p4": [
+      {
+        "rank": 1,
+        "id": "batesa",
+        "name": "Adam Bates",
+        "score": 0.0328,
+        "evidence": "I\u2019m not as afraid as a woman might be about sharing my exact location:\u201d On the Intersection of Identity and Privacy Concerns in Fitness Tracking"
+      },
+      {
+        "rank": 2,
+        "id": "lbo",
+        "name": "Bo Li",
+        "score": 0.0315,
+        "evidence": "Privacy"
+      },
+      {
+        "rank": 3,
+        "id": "indy",
+        "name": "Indranil Gupta",
+        "score": 0.031,
+        "evidence": "TL;DR: Today, one can't escape Distributed Systems. They are all around us---from the datacenters and clouds we use directly or indirectly every day; to smart devices, smart homes, and smart buildings/cities; to machine learning running inside AI systems online and in the physical world."
+      },
+      {
+        "rank": 4,
+        "id": "gangw",
+        "name": "Gang Wang",
+        "score": 0.031,
+        "evidence": "His major contribution is a series of measurement methodologies that have revealed previously overlooked security threats, including crowdturfing activities in online social networks, security certification failures in the payment card industry, email spoofing vulnerabilities in major email providers, and the deep link usage in mobile app ecosystems."
+      },
+      {
+        "rank": 5,
+        "id": "dakshita",
+        "name": "Dakshita Khurana",
+        "score": 0.0308,
+        "evidence": "Security and Privacy"
+      }
+    ],
+    "a1": [
+      {
+        "rank": 1,
+        "id": "lingming",
+        "name": "Lingming Zhang",
+        "score": 0.0328,
+        "evidence": "Lingming Zhang 's main research interests lie in Software Engineering and Programming Languages, as well as their synergy with Machine Learning. His research has helped detect 1000+ critical bugs/vulnerabilities for open-source projects from Apache and GitHub , as well as software systems from eBay , Google , Meta/Facebook , Microsoft , NVIDIA , OctoML , Oracle , and Yahoo! ."
+      },
+      {
+        "rank": 2,
+        "id": "tringer",
+        "name": "Talia Ringer",
+        "score": 0.032,
+        "evidence": "How can we build a world in which programmers of all skill levels across all domains can prove the absence of costly or dangerous bugs in software systems---that is, formally verify them? A world in which mathematicians, both amateur and professional, can seamlessly collaborate with one another at a massive scale without compromising correctness?"
+      },
+      {
+        "rank": 3,
+        "id": "grosu",
+        "name": "Grigore Rosu",
+        "score": 0.032,
+        "evidence": "Grigore Rosu does research in design, semantics and implementation of programming and specification languages, automated software engineering and formal methods, especially push-button techniques for certification, monitoring, synthesis and modularization, and in automated reasoning about computer systems, applications of logics, theorem proving, algorithms, (co)algebra, and category theory. He teaches classes on software engineering, programming languages, formal methods, and runtime verification."
+      },
+      {
+        "rank": 4,
+        "id": "ggnds",
+        "name": "Gagandeep Singh",
+        "score": 0.0303,
+        "evidence": "We have been at the forefront of advancing Trustworthy AI, pioneering state-of-the-art methods for formal verification, synthesis, monitoring, and interpreting frontier AI systems . We have also made automated reasoning methods based on abstract interpretation for deterministic and probabilistic computations more scalable, precise, and easier to develop and use."
+      },
+      {
+        "rank": 5,
+        "id": "yongjoo",
+        "name": "Yongjoo Park",
+        "score": 0.0299,
+        "evidence": "Serverless AI: Checkpointing and Agents Kishu achieves World\u2019s First Undoable Jupyter with reliable/efficient checkpointing \ud83c\udfa4 Non-academic Presentations: [PyConUS\u201925] [JupyterCon\u201925] \u270f\ufe0f Academic Publications: [DEEM\u201923] [VLDB\u201924] [SIGMOD\u201924 demo] [VLDB\u201925] [CHI\u201925] [CHI\u201925 short] [SIGMOD\u201925 demo] \ud83d\ude80 Kishu is now open-sourced on GitHub Kishuboard: offers Git-like versioning in the code+data space."
+      }
+    ],
+    "a2": [
+      {
+        "rank": 1,
+        "id": "pbg",
+        "name": "Brighten Godfrey",
+        "score": 0.0325,
+        "evidence": "For Fall 2027 admission, we are especially seeking applicants interested in any of: Low latency networking and transport protocols Systems for distributed LLM inference, and ML for networked systems including AI-evolved designs Theoretical aspects of networks: graphs, optimization algorithms, and more"
+      },
+      {
+        "rank": 2,
+        "id": "renling",
+        "name": "Ling Ren",
+        "score": 0.0317,
+        "evidence": "Optimal Good-Case Latency for Sleepy Consensus"
+      },
+      {
+        "rank": 3,
+        "id": "yongjoo",
+        "name": "Yongjoo Park",
+        "score": 0.0311,
+        "evidence": "Cache-of-Thought: Master-Apprentice Framework for Cost-Effective Vision Language Model Inference"
+      },
+      {
+        "rank": 4,
+        "id": "indy",
+        "name": "Indranil Gupta",
+        "score": 0.031,
+        "evidence": "SILC: Lookahead Caching for Short-form Video Delivery Systems"
+      },
+      {
+        "rank": 5,
+        "id": "ggnds",
+        "name": "Gagandeep Singh",
+        "score": 0.0296,
+        "evidence": "We have been at the forefront of advancing Trustworthy AI, pioneering state-of-the-art methods for formal verification, synthesis, monitoring, and interpreting frontier AI systems . We have also made automated reasoning methods based on abstract interpretation for deterministic and probabilistic computations more scalable, precise, and easier to develop and use."
+      }
+    ],
+    "a3": [
+      {
+        "rank": 1,
+        "id": "shenlong",
+        "name": "Shenlong Wang",
+        "score": 0.0328,
+        "evidence": "I work at the intersection of 3D vision and robotics . My group builds (a) spatial intelligence \u2014algorithms that perceive, reconstruct, and reason about the 3D physical world; and (b) digital twins \u2014physics-informed models that faithfully replicate the real world, simulate its dynamics, and even predict how it will evolve."
+      },
+      {
+        "rank": 2,
+        "id": "girishc",
+        "name": "Girish Chowdhary",
+        "score": 0.0318,
+        "evidence": "Digital Twins for the Design, Interactive Control, and Deployment of Modular, Fiber\u2010Reinforced Soft Continuum Arms"
+      },
+      {
+        "rank": 3,
+        "id": "kkhauser",
+        "name": "Kris Hauser",
+        "score": 0.0317,
+        "evidence": "The methodologies at the foundation of this work include optimization, probabilistic methods, AI, control theory, and physics simulation, and theory is bridged with practice on real-world physical robots in the context of a diverse range of applications with social impact, including robot locomotion and manipulation, medical robots, human-operated robots, warehouse automation, and intelligent vehicles."
+      },
+      {
+        "rank": 4,
+        "id": "fanlai",
+        "name": "Fan Lai",
+        "score": 0.0303,
+        "evidence": "OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention"
+      },
+      {
+        "rank": 5,
+        "id": "fyy",
+        "name": "Francis Yan",
+        "score": 0.0303,
+        "evidence": "Video systems"
+      }
+    ],
+    "a4": [
+      {
+        "rank": 1,
+        "id": "czhai",
+        "name": "ChengXiang Zhai",
+        "score": 0.0328,
+        "evidence": "Information Retrieval and Search Behavior"
+      },
+      {
+        "rank": 2,
+        "id": "kcchang",
+        "name": "Kevin Chenchuan Chang",
+        "score": 0.0323,
+        "evidence": "He is passionate to bring research results to the real world and, with his students, co-founded Cazoodle, a startup from the University of Illinois, and developed GrantForward.com funding discovery and dissemination service, a vertical search engine integrating 20,000 sources, subscribed by 200+ institutions including Harvard, Stanford, Yale, Cornell University, University of California, CMU, Mayo Clinic, and National Institutes of Health."
+      },
+      {
+        "rank": 3,
+        "id": "jimeng",
+        "name": "Jimeng Sun",
+        "score": 0.0315,
+        "evidence": "Led by Prof. Jimeng Sun, we build AI methods, open-source tools and real-world systems that help clinicians care for patients and help researchers bring new treatments to patients faster."
+      },
+      {
+        "rank": 4,
+        "id": "dilek",
+        "name": "Dilek Hakkani-Tur",
+        "score": 0.0302,
+        "evidence": "Large Language Models"
+      },
+      {
+        "rank": 5,
+        "id": "htong",
+        "name": "Hanghang Tong",
+        "score": 0.0296,
+        "evidence": "SCOUT: Coupling-Free Bounds for Trillion-Scale Top-k Retrieval in Sparse Tensor Factorization"
+      }
+    ]
+  }
+}

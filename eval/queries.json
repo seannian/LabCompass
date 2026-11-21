@@ -1,0 +1,24 @@
+{
+  "comment": "Written before looking at either system's results on them. 'dev' queries may be used while building; the 12 'test' queries are held out for the precision@5 comparison. Tony should review/replace these before running the evaluation.",
+  "dev": [
+    {"id": "dev1", "type": "plain", "text": "I want to repair machine-checked proofs when software changes"},
+    {"id": "dev2", "type": "keyword", "text": "intrusion detection system logs"},
+    {"id": "dev3", "type": "plain", "text": "robots that navigate crop fields"}
+  ],
+  "test": [
+    {"id": "k1", "type": "keyword", "text": "large language model agents"},
+    {"id": "k2", "type": "keyword", "text": "zero-knowledge proofs cryptography consensus"},
+    {"id": "k3", "type": "keyword", "text": "wireless sensing radar"},
+    {"id": "k4", "type": "keyword", "text": "graph mining recommender systems"},
+
+    {"id": "p1", "type": "plain", "text": "I'd like to make machine learning compilers generate faster code for new hardware accelerators."},
+    {"id": "p2", "type": "plain", "text": "I am interested in using AI to help doctors and analyze clinical data."},
+    {"id": "p3", "type": "plain", "text": "I want to study how network operators can verify that their configurations are correct before deploying changes."},
+    {"id": "p4", "type": "plain", "text": "I'm curious about how people's privacy is affected by apps and wearable devices they use every day."},
+
+    {"id": "a1", "type": "abstract", "text": "Paper title: Automated Program Repair with Code Language Models. Abstract: We study whether large code models can fix real bugs in open-source projects. Our tool generates candidate patches, validates them against the project's test suite, and ranks plausible fixes, repairing more bugs than prior template-based techniques."},
+    {"id": "a2", "type": "abstract", "text": "Paper title: Reducing Serving Latency for Large Model Inference. Abstract: Serving large neural networks at low latency is costly. We design a scheduler that batches requests and reuses cached computation across similar requests, cutting GPU cost while meeting latency targets in a cloud deployment."},
+    {"id": "a3", "type": "abstract", "text": "Paper title: Learning to Reconstruct Deformable Objects from Video. Abstract: We recover 3D geometry and physical properties of soft objects from ordinary video, then simulate them so a robot can predict how the object will move when it is grasped."},
+    {"id": "a4", "type": "abstract", "text": "Paper title: Retrieval and Topic Models for Scientific Literature. Abstract: We build a search engine that helps researchers find relevant papers, using probabilistic topic models and language-model-based ranking functions, and evaluate it with standard information retrieval test collections."}
+  ]
+}
