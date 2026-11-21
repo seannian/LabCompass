@@ -35,11 +35,17 @@ function evidenceBlock(ev, heading, cls = "") {
 }
 
 const AREA_COLORS = {
-  "Programming Languages / Formal Methods / Software Engineering": "var(--navy)",
-  "Data and Information Systems": "var(--industrial)",
   "Artificial Intelligence": "var(--accent)",
-  "Systems and Networking": "var(--arches)",
+  "Bioinformatics and Computational Biology": "var(--sky)",
+  "Compilers, Architecture, and Parallel Computing": "var(--industrial)",
+  "Computers and Education": "var(--accent-pale)",
+  "Data and Information Systems": "var(--arches)",
+  "Interactive Computing": "var(--altgeld)",
+  "Programming Languages / Formal Methods / Software Engineering": "var(--navy)",
+  "Scientific Computing": "var(--soft-2)",
   "Security and Privacy": "var(--altgeld)",
+  "Systems and Networking": "var(--industrial)",
+  "Theory and Algorithms": "var(--navy)",
 };
 
 const linkBtn = (url, text) =>
@@ -115,7 +121,7 @@ $("#q").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.metaKey
 document.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => { $("#q").value = b.textContent; search(); }));
 
 fetch("/api/info").then((r) => r.json()).then((info) => {
-  $("#info").textContent = `${info.n_faculty} faculty across ${info.areas.length} research areas: ${info.areas.join(" · ")}.`;
+  $("#info").textContent = `${info.n_faculty} research faculty in the Siebel School of Computing and Data Science, across ${info.areas.length} research areas: ${info.areas.join(" · ")}.`;
   if (!info.methods.includes("hybrid")) {
     document.querySelectorAll('input[name="method"]').forEach((el) => { if (el.value !== "bm25") el.disabled = true; });
     document.querySelector('input[value="bm25"]').checked = true;

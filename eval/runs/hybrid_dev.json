@@ -20,24 +20,24 @@
       },
       {
         "rank": 3,
-        "id": "madhu",
-        "name": "Madhusudan Parthasarathy",
-        "score": 0.0315,
-        "evidence": "Reasoning with heaps in software verification (Natural proofs, Strand, separation logic);"
+        "id": "misailo",
+        "name": "Sasa Misailovic",
+        "score": 0.0308,
+        "evidence": "Uncovering the Limits of Proof Sharing for Neural Networks"
       },
       {
         "rank": 4,
         "id": "grosu",
         "name": "Grigore Rosu",
-        "score": 0.0315,
+        "score": 0.0306,
         "evidence": "Combined with recovery when properties are violated, RV can be used as a scalable alternative to formal verification, yielding the same correctness guarantees but at a cost fraction. Runtime verification has got significant traction in the formal verification and software engineering communities, where major conferences include special tracks named Runtime Verification."
       },
       {
         "rank": 5,
-        "id": "ggnds",
-        "name": "Gagandeep Singh",
-        "score": 0.0301,
-        "evidence": "Uncovering the Limits of Proof Sharing for Neural Networks"
+        "id": "meseguer",
+        "name": "Jose Meseguer",
+        "score": 0.0303,
+        "evidence": "Maude-HCS: Model Checking the Undetectability-Performance Tradeoffs of Hidden Communication Systems"
       }
     ],
     "dev2": [
@@ -50,31 +50,31 @@
       },
       {
         "rank": 2,
-        "id": "gangw",
-        "name": "Gang Wang",
-        "score": 0.0318,
-        "evidence": "Another key contribution is his work on applying machine learning in security applications (e.g., bot detection, malware classification) to handle adversarial behaviors and concept drift."
+        "id": "aganesn2",
+        "name": "Aishwarya Ganesan",
+        "score": 0.032,
+        "evidence": "LazyLog: A New Shared Log Abstraction and Design for Modern Low-Latency Applications"
       },
       {
         "rank": 3,
-        "id": "pbg",
-        "name": "Brighten Godfrey",
-        "score": 0.0308,
-        "evidence": "Leveraging Petri Nets for Workflow Anomaly Detection in Microservice Architectures"
+        "id": "ramn",
+        "name": "Ram Alagappan",
+        "score": 0.0315,
+        "evidence": "LazyLog: A New Shared Log Abstraction and Design for Modern Low-Latency Applications"
       },
       {
         "rank": 4,
-        "id": "caesar",
-        "name": "Matthew Caesar",
-        "score": 0.0302,
-        "evidence": "Declarative Debugging for Modern Networks"
+        "id": "gangw",
+        "name": "Gang Wang",
+        "score": 0.029,
+        "evidence": "Another key contribution is his work on applying machine learning in security applications (e.g., bot detection, malware classification) to handle adversarial behaviors and concept drift."
       },
       {
         "rank": 5,
-        "id": "fanlai",
-        "name": "Fan Lai",
-        "score": 0.0293,
-        "evidence": "Machine Learning Systems"
+        "id": "lbo",
+        "name": "Bo Li",
+        "score": 0.0288,
+        "evidence": "Security"
       }
     ],
     "dev3": [
@@ -89,29 +89,29 @@
         "rank": 2,
         "id": "kkhauser",
         "name": "Kris Hauser",
-        "score": 0.032,
+        "score": 0.0318,
         "evidence": "His research interests lie in robot planning and control, a field devoted to providing the decision-making capabilities needed for robots and other intelligent agents to perform complex physical tasks."
       },
       {
         "rank": 3,
         "id": "shenlong",
         "name": "Shenlong Wang",
-        "score": 0.032,
+        "score": 0.0313,
         "evidence": "Demeter: A Parametric Model of Crop Plant Morphology from the Real World"
       },
       {
         "rank": 4,
-        "id": "czhai",
-        "name": "ChengXiang Zhai",
-        "score": 0.029,
-        "evidence": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning."
+        "id": "yuanwz",
+        "name": "Wenzhen Yuan",
+        "score": 0.0313,
+        "evidence": "The RoboTouch lab works on helping robots use touch sensing to interact with real-world environments. We design and build new tactile sensors to extend the perceptual capability of robots and study how the tactile feedback, either in an active or passive way, could help robots in different perceptual and manipulation tasks."
       },
       {
         "rank": 5,
-        "id": "indy",
-        "name": "Indranil Gupta",
-        "score": 0.0276,
-        "evidence": "Control in Context: How Smart Home Users Navigate Proxy-based Schemes"
+        "id": "namato",
+        "name": "Nancy M. Amato",
+        "score": 0.0292,
+        "evidence": "Our work is unified by a core theme: developing structured representations and principled methods that make complex, high-dimensional problems more tractable, both in robotic decision-making and in parallel execution on modern architectures. In robotics, we study motion planning, multi-robot coordination, and task and motion planning, with particular attention to environments where combinatorial complexity and geometric constraints interact."
       }
     ]
   }

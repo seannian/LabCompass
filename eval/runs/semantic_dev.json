@@ -27,17 +27,17 @@
       },
       {
         "rank": 4,
-        "id": "madhu",
-        "name": "Madhusudan Parthasarathy",
-        "score": 0.4307,
-        "evidence": "Reasoning with heaps in software verification (Natural proofs, Strand, separation logic);"
+        "id": "misailo",
+        "name": "Sasa Misailovic",
+        "score": 0.4871,
+        "evidence": "Uncovering the Limits of Proof Sharing for Neural Networks"
       },
       {
         "rank": 5,
-        "id": "yongjoo",
-        "name": "Yongjoo Park",
-        "score": 0.362,
-        "evidence": "Serverless AI: Checkpointing and Agents Kishu achieves World\u2019s First Undoable Jupyter with reliable/efficient checkpointing \ud83c\udfa4 Non-academic Presentations: [PyConUS\u201925] [JupyterCon\u201925] \u270f\ufe0f Academic Publications: [DEEM\u201923] [VLDB\u201924] [SIGMOD\u201924 demo] [VLDB\u201925] [CHI\u201925] [CHI\u201925 short] [SIGMOD\u201925 demo] \ud83d\ude80 Kishu is now open-sourced on GitHub Kishuboard: offers Git-like versioning in the code+data space."
+        "id": "egunter",
+        "name": "Elsa Gunter",
+        "score": 0.4871,
+        "evidence": "Formal Methods in Verification"
       }
     ],
     "dev2": [
@@ -57,24 +57,24 @@
       },
       {
         "rank": 3,
-        "id": "caesar",
-        "name": "Matthew Caesar",
-        "score": 0.3955,
-        "evidence": "Declarative Debugging for Modern Networks"
+        "id": "aganesn2",
+        "name": "Aishwarya Ganesan",
+        "score": 0.427,
+        "evidence": "LazyLog: A New Shared Log Abstraction and Design for Modern Low-Latency Applications"
       },
       {
         "rank": 4,
-        "id": "gangw",
-        "name": "Gang Wang",
-        "score": 0.3748,
-        "evidence": "Another key contribution is his work on applying machine learning in security applications (e.g., bot detection, malware classification) to handle adversarial behaviors and concept drift."
+        "id": "ramn",
+        "name": "Ram Alagappan",
+        "score": 0.427,
+        "evidence": "LazyLog: A New Shared Log Abstraction and Design for Modern Low-Latency Applications"
       },
       {
         "rank": 5,
-        "id": "lbo",
-        "name": "Bo Li",
-        "score": 0.3456,
-        "evidence": "Security"
+        "id": "xjliao",
+        "name": "Xiaojing Liao",
+        "score": 0.3996,
+        "evidence": "My research interests are to discover and understand critical security issues in a large system through data-oriented security analysis, and also to design and develop innovative solutions to address these issues."
       }
     ],
     "dev3": [
@@ -94,24 +94,24 @@
       },
       {
         "rank": 3,
+        "id": "vadve",
+        "name": "Vikram Adve",
+        "score": 0.4255,
+        "evidence": "The CropWizard system is an interactive question-answering service for agricultural professionals based on generative AI and knowledge retrieval, using a large database of over 450K documents from land-grant universities and open-access research. CropWizard supports multimodal inputs, including text and images, and automatically invokes (predefined) computational tools for data-driven decision making."
+      },
+      {
+        "rank": 4,
         "id": "kkhauser",
         "name": "Kris Hauser",
         "score": 0.4211,
         "evidence": "His research interests lie in robot planning and control, a field devoted to providing the decision-making capabilities needed for robots and other intelligent agents to perform complex physical tasks."
       },
       {
-        "rank": 4,
-        "id": "htong",
-        "name": "Hanghang Tong",
-        "score": 0.2815,
-        "evidence": "From Images to Signals: Are Large Vision Models Useful for Time Series Analysis?"
-      },
-      {
         "rank": 5,
-        "id": "kcchang",
-        "name": "Kevin Chenchuan Chang",
-        "score": 0.2814,
-        "evidence": "He is passionate to bring research results to the real world and, with his students, co-founded Cazoodle, a startup from the University of Illinois, and developed GrantForward.com funding discovery and dissemination service, a vertical search engine integrating 20,000 sources, subscribed by 200+ institutions including Harvard, Stanford, Yale, Cornell University, University of California, CMU, Mayo Clinic, and National Institutes of Health."
+        "id": "yuanwz",
+        "name": "Wenzhen Yuan",
+        "score": 0.4124,
+        "evidence": "The RoboTouch lab works on helping robots use touch sensing to interact with real-world environments. We design and build new tactile sensors to extend the perceptual capability of robots and study how the tactile feedback, either in an active or passive way, could help robots in different perceptual and manipulation tasks."
       }
     ]
   }

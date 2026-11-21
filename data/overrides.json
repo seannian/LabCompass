@@ -1,9 +1,1066 @@
 {
   "comment": "Manual corrections applied after scraping. Each entry replaces a field of one faculty record; 'reason' documents why.",
   "overrides": {
+    "andreask": {
+      "area": "Scientific Computing",
+      "homepage_summary": {
+        "text": "Andreas Klöckner is an associate professor in the scientific computing area within the Department of Computer Science at the University of Illinois at Urbana-Champaign. His research focuses on high-order accurate integral equation methods and fast algorithms for elliptic boundary value problems as well as code transformation for high-performance scientific computing.",
+        "source": "https://andreask.cs.illinois.edu/aboutme/"
+      },
+      "contact": {
+        "email": "andreask@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/andreask",
+        "instructions": {
+          "text": "Q: What should I do if I want to work with you? The best thing to do is to read several of my recent papers, and then write me a brief email (with your CV attached) explaining: 1) which of those papers most resemble the work you would like to do and why, 2) why you want to get a PhD, and 3) what research problems you are interested in.",
+          "url": "https://andreask.cs.illinois.edu/aboutme/",
+          "source": "https://andreask.cs.illinois.edu/aboutme/"
+        }
+      },
+      "reason": "He is in the scientific computing area (his own bio says so; papers are integral-equation/quadrature numerics). Homepage summary was the intro line of a software list; replaced with his bio blurb's research sentences. Contact note was a long 'Why Scientific Computing at Illinois' answer, replaced with the 'how to work with me' answer."
+    },
+    "bpbailey": {
+      "homepage_summary": {
+        "text": "We are computer science researchers passionate about building and studying technologies that influence design, creativity, and innovation processes.",
+        "source": "http://orchid.cs.illinois.edu/"
+      },
+      "lab": {
+        "name": "ORCHID @ Illinois",
+        "url": "http://orchid.cs.illinois.edu/",
+        "description": "We are computer science researchers passionate about building and studying technologies that influence design, creativity, and innovation processes.",
+        "source": "http://orchid.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "bpbailey@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/bpbailey",
+        "instructions": null
+      },
+      "reason": "Contact instructions were the nav-bar link text 'Join' (Google Form), not a prospective-student note. Added lab description/summary from the ORCHID homepage."
+    },
+    "caesar": {
+      "area": "Systems and Networking",
+      "homepage_summary": {
+        "text": "My research focuses on improving the robustness of computer systems and networks through principles of softwarization and programmability, enabling the use of techniques from the field of software engineering and AI to build highly functional and reliable systems. I like developing novel data structures and algorithms to represent complicated system functions in ways that enable highly scalable formal reasoning about the behaviors of those systems, enabling verification of safety properties, checking of possible future behaviors, and deriving system configurations with desirable safety properties.",
+        "source": "http://www.cs.illinois.edu/~caesar"
+      },
+      "reason": "profile interests and homepage are networking/distributed systems (SIGCOMM chair); Systems and Networking is on his profile and is his main area; added homepage research paragraph"
+    },
+    "camillec": {
+      "homepage_summary": {
+        "text": "My research focus in usable security and privacy. My work aims to ellucidate and address users' security and privacy concerns. In particular, I recognize that many perspectives have been historically left out of conversations about security and privacy, and I seek to correct for this through my work.",
+        "source": "https://camillec.com/"
+      },
+      "contact": {
+        "email": "camillec@illinois.edu",
+        "email_source": "https://camillec.com/",
+        "instructions": null
+      },
+      "reason": "Profile had no email; her homepage lists camillec@illinois.edu. Summary started with PhD/advisor history; replaced with her 'Research Interests' paragraph (typos are in the original)."
+    },
+    "chackoge": {
+      "openalex_id": "https://openalex.org/A5086623478",
+      "research_interests": [
+        {
+          "text": "My scientific interests are presently centered around community finding techniques that assist understanding the structure of research communities that form around scientific questions. These interests are also linked to novelty in science, knowledge diffusion, and peer review.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/chackoge"
+        }
+      ],
+      "publications": [
+        {
+          "title": "Modeling the global citation network using the scalable agent-based simulator for citation analysis with recency-emphasized sampling (SASCA-ReS)",
+          "year": 2026,
+          "venue_citation": "Park et al. (2026)",
+          "url": "https://metaror.org/article/modeling-the-global-citation-network-using-the-scalable-agent-based-simulator-for-citation-analysis-with-recency-emphasized-sampling-sasca-res/",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/chackoge"
+        },
+        {
+          "title": "An Agent-Based Model of Citation Behavior",
+          "year": 2026,
+          "venue_citation": "Chacko, G et al. (2026) An Agent-Based Model of Citation Behavior Applied Network Science",
+          "url": "https://link.springer.com/article/10.1007/s41109-025-00766-z",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/chackoge"
+        },
+        {
+          "title": "The EC-SBM Synthetic Network Generator",
+          "year": 2025,
+          "venue_citation": "Vu-Le et al. (2025) The EC-SBM Synthetic Network Generator. Applied Network Science",
+          "url": "https://link.springer.com/article/10.1007/s41109-025-00701-2",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/chackoge"
+        }
+      ],
+      "homepage_summary": null,
+      "reason": "Matched OpenAlex author A5103454373 'George K. Chacko' is a lipid/cardiovascular researcher (wrong person, gave lipid-membrane topics); correct is A5086623478 'George W. Chacko' (scientometrics, complex networks). Profile paper titles were parsed as 'Park et al'/'Vu-Le et al'; fixed from the profile list. Added interests from profile Research Statement. ERNIE homepage text is a project-termination notice, not a research description."
+    },
+    "czhai": {
+      "homepage_summary": {
+        "text": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning. We are especially interested in developing formal models, general intelligent algorithms, and general tools that can be used to support many different applications as well as using them to build innovative useful application systems in specific domains such as healthcare, medicine, online learning, and scientific discovery. We emphasize optimization of human-AI collaboration and maximization of the combined intelligence of humans and AI systems.",
+        "source": "http://timan.cs.illinois.edu/ir"
+      },
+      "lab": {
+        "name": "Research Group website",
+        "url": "http://timan.cs.illinois.edu/ir",
+        "description": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning. We are especially interested in developing formal models, general intelligent algorithms, and general tools that can be used to support many different applications as well as using them to build innovative useful application systems in specific domains such as healthcare, medicine, online learning, and scientific discovery. We emphasize optimization of human-AI collaboration and maximization of the combined intelligence of humans and AI systems.",
+        "source": "http://timan.cs.illinois.edu/ir"
+      },
+      "reason": "Summary and lab description were cut off mid-word ('develop spec') at 1200 chars; trimmed to complete sentences; removed trailing space from lab URL."
+    },
+    "daheath": {
+      "area": "Security and Privacy",
+      "contact": {
+        "email": "daheath@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/daheath",
+        "instructions": null
+      },
+      "reason": "Unassigned -> Security and Privacy (cryptographer: MPC, ZK, oblivious data structures). Instructions were a paper title from his publication list; set null."
+    },
+    "ddkang": {
+      "area": "Data and Information Systems",
+      "contact": {
+        "email": "ddkang@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/ddkang",
+        "instructions": {
+          "text": "I am always looking to work with motivated and ambitious students, and I am actively recruiting students at all levels to work with me. If you are interested in working with me, please reach out to me at [first initial][first initial][last name] at g.illinois.edu (the g is intentional). If you are interested in applying for the PhD program at UIUC, please go through the standard admissions process in addition to reaching out to me.",
+          "url": "https://ddkang.github.io/",
+          "source": "https://ddkang.github.io/"
+        }
+      },
+      "reason": "Unassigned -> Data and Information Systems (profile interest 'Analytics with Machine Learning'; teaches CS 411/511, ML + Data Systems). Added recruiting note from homepage."
+    },
+    "dilek": {
+      "lab": {
+        "name": "Conversational AI Lab",
+        "url": "https://uiuc-conversational-ai-lab.github.io/",
+        "description": "We are a research group in the Siebel School of Computing and Data Science at the University of Illinois Urbana-Champaign. The ConvAI@UIUC Lab was co-founded by Prof. Dilek Hakkani-Tür and Prof. Gokhan Tur in 2024, when they joined academia after 20+ years of research in industry. Our team currently includes 10 PhD students and 3 MSc students. Our work focuses on conversational agents, large language models, reasoning, evaluation, and persuasion.",
+        "source": "https://uiuc-conversational-ai-lab.github.io/"
+      },
+      "reason": "Lab page states she co-founded and runs the ConvAI@UIUC lab (same lab as Gokhan Tur); profile had no lab."
+    },
+    "egunter": {
+      "homepage_summary": null,
+      "reason": "Linked 'homepage' is the old department profile URL; scraped text is site navigation menu junk."
+    },
+    "eshwar": {
+      "research_interests": [
+        {
+          "text": "My research spans Human‑Centered AI, AI Safety, NLP, Social Computing, and Computational Social Science.",
+          "source": "http://www.eshwarchandrasekharan.com/"
+        }
+      ],
+      "reason": "Profile 'interest' was just the area name 'Interactive Computing'; replaced with the research-areas sentence from his homepage."
+    },
+    "fanlai": {
+      "contact": {
+        "email": "fanlai@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai",
+        "instructions": {
+          "text": "I am looking for highly self-motivated MS & PhD students and (remote) interns who are excited about ML and Systems research. Join us to work on exciting projects together!",
+          "url": "https://www.fanlai.me/",
+          "source": "https://www.fanlai.me/"
+        }
+      },
+      "reason": "instructions had the start of the News list appended ('News [11/2026] Dora ...'); trimmed"
+    },
+    "fischerp": {
+      "homepage_summary": null,
+      "reason": "scraped 'summary' is just name/department header, not a research description; homepage has no research paragraph"
+    },
+    "fyy": {
+      "homepage_summary": {
+        "text": "I lead the Networked Systems & AI Lab at UIUC, where our research spans both systems for ML and ML for systems .",
+        "source": "https://fyy.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "fyy@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy",
+        "instructions": {
+          "text": "Update (Nov 2026): I have been receiving application emails every day for the past few months, and the volume has honestly become a bit overwhelming. I'm sorry that I generally don't have the capacity to reply. Please don't be discouraged if you don't hear back! PhD and MS CS applicants for Fall 2027: I'm not planning to recruit PhD stduents (though there may be exceptions, e.g., if you have received the NSF GRFP!). However, I might be able to take on one or two thesis-based MS CS students.",
+          "url": "https://fyy.cs.illinois.edu/",
+          "source": "https://fyy.cs.illinois.edu/"
+        }
+      },
+      "reason": "summary ended with a dangling 'Our current focus is agentic systems :' (list not captured), trimmed; instructions omitted the key sentence that he is not recruiting PhD students for Fall 2027 (typo 'stduents' is verbatim from page)"
+    },
+    "gangw": {
+      "homepage_summary": {
+        "text": "I am an Associate Professor of Computer Science in the Siebel School of Computing and Data Science at University of Illinois Urbana-Champaign (UIUC) , and the Associate Director of the Capital One Illinois Center for Generative AI Safety, Knowledge Systems, and Cybersecurity (ASKS) . I am also affiliated with the Department of Electrical and Computer Engineering (by courtesy), Security and Privacy Research at Illinois (SPRAI) , Informatics Programs of School of Information Sciences , and Coordinated Science Laboratory (CSL) . My research aims to make it easier to build explainable and robust data-driven solutions to safeguard Internet systems and augment human’s ability to perform security-related tasks. I am interested in a range of topics in Security and Privacy, Machine Learning, and Internet Measurement. My recent projects are focused on the security of social computing systems, cybercrime, adversarial machine learning, and machine learning explanation. I actively publish in conferences such as Usenix Security/CCS/NDSS/Oakland, IMC/WWW, and IMWUT/CHI.",
+        "source": "http://gangw.cs.illinois.edu/"
+      },
+      "reason": "summary cut off mid-word at 1200-char cap ('IMWUT Disti'); trimmed to whole sentences"
+    },
+    "geliu": {
+      "homepage_summary": {
+        "text": "My research develops multimodal, scalable, and geometry-aware deep generative models and sequential optimization techniques, as well as novel experiment frameworks and computational tools, for solving important problems in life sciences. I am especially interested in geometric DL and multi-modal flow matching & diffusion methods for computational design of functional and therapeutic molecules, including but not limited to antibody design, enzyme and catalyst design and drug discovery.",
+        "source": "https://geliu.web.illinois.edu/"
+      },
+      "contact": {
+        "email": "geliu@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/geliu",
+        "instructions": {
+          "text": "For Prospective Students and Interns: I am actively looking for highly-motivated Ph.D. students and interns to work on problems in the exciting frontiers of ML and AI4Science. If you are interested in joining my group, please send me an email at geliu[at]illinois[dot]edu with your CV and research summary.",
+          "url": "https://geliu.web.illinois.edu/",
+          "source": "https://geliu.web.illinois.edu/"
+        }
+      },
+      "reason": "Homepage summary was bio/recruiting preamble; use the research sentences from the same paragraph. Contact note extended with how to apply."
+    },
+    "ggnds": {
+      "homepage_summary": {
+        "text": "I am an Assistant Professor in the Department of Computer Science at the University of Illinois Urbana-Champaign (UIUC), where I lead the FOrmally Certified Automation and Learning (FOCAL) Lab. Our group has a unique combination of expertise in machine learning, formal methods, mechanistic interpretability, and AI safety. We have been at the forefront of advancing Trustworthy AI, pioneering state-of-the-art methods for formal verification, synthesis, monitoring, and interpreting frontier AI systems . We have also made automated reasoning methods based on abstract interpretation for deterministic and probabilistic computations more scalable, precise, and easier to develop and use.",
+        "source": "https://ggndpsngh.github.io/"
+      },
+      "reason": "summary ended mid-sentence ('...that we currently work on are') and included a funding list; trimmed to the research description"
+    },
+    "ghose": {
+      "homepage_summary": {
+        "text": "I lead the ARCANA Research Group, where we explore several aspects of designing data-centric computer architectures and systems. I am particularly interested in processing-in-memory, introducing interactions between different levels of the compute stack that allow the levels to cooperate with each other, and architectures for emerging platforms and application domains.",
+        "source": "https://ghose.cs.illinois.edu/"
+      },
+      "lab": {
+        "name": "ARCANA Research Group",
+        "url": "https://ghose.cs.illinois.edu/students.html",
+        "description": "where we explore several aspects of designing data-centric computer architectures and systems.",
+        "source": "https://ghose.cs.illinois.edu/"
+      },
+      "reason": "No homepage summary/lab was scraped; added research paragraph and ARCANA lab link verbatim from homepage (logo image in link text dropped)."
+    },
+    "girishc": {
+      "homepage_summary": {
+        "text": "We puruse research in AI for robotics, with applications to agriculture, defense, remote area exploration and more. Our goal is to create highly autonomous mobile robots that can deal with harsh, changing, and uncertain outdoor environments. Our students work at the intersection of learning, robot perception, autonomous control, decision theory, reinforcement learning, and multi-agent coordination.",
+        "source": "http://daslab.illinois.edu"
+      },
+      "lab": {
+        "name": "Distributed Autonomous Systems Laboratory (DASLAB)",
+        "url": "http://daslab.illinois.edu",
+        "description": "We puruse research in AI for robotics, with applications to agriculture, defense, remote area exploration and more. Our goal is to create highly autonomous mobile robots that can deal with harsh, changing, and uncertain outdoor environments. Our students work at the intersection of learning, robot perception, autonomous control, decision theory, reinforcement learning, and multi-agent coordination.",
+        "source": "http://daslab.illinois.edu"
+      },
+      "reason": "Homepage summary was the abstract of one agricultural SLAM dataset paper, not a description of the group's research; replaced with the lab's research statement and added the lab (linked from profile)."
+    },
+    "gokhan": {
+      "lab": {
+        "name": "Conversational AI Lab",
+        "url": "https://uiuc-conversational-ai-lab.github.io/",
+        "description": "We are a research group in the Siebel School of Computing and Data Science at the University of Illinois Urbana-Champaign. The ConvAI@UIUC Lab was co-founded by Prof. Dilek Hakkani-Tür and Prof. Gokhan Tur in 2024, when they joined academia after 20+ years of research in industry. Our team currently includes 10 PhD students and 3 MSc students. Our work focuses on conversational agents, large language models, reasoning, evaluation, and persuasion.",
+        "source": "https://uiuc-conversational-ai-lab.github.io/"
+      },
+      "homepage_summary": {
+        "text": "We are a research group in the Siebel School of Computing and Data Science at the University of Illinois Urbana-Champaign. The ConvAI@UIUC Lab was co-founded by Prof. Dilek Hakkani-Tür and Prof. Gokhan Tur in 2024, when they joined academia after 20+ years of research in industry. Our team currently includes 10 PhD students and 3 MSc students. Our work focuses on conversational agents, large language models, reasoning, evaluation, and persuasion.",
+        "source": "https://uiuc-conversational-ai-lab.github.io/"
+      },
+      "reason": "Lab URL and sources had a trailing newline from the profile link; cleaned."
+    },
+    "granha": {
+      "contact": {
+        "email": "granha@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/granha",
+        "instructions": {
+          "text": "I am looking to continuously grow my research group over the years. Motivated students are encouraged to apply to our graduate programs.",
+          "url": "https://granha.github.io/",
+          "source": "https://granha.github.io/"
+        }
+      },
+      "reason": "Added prospective-student note from homepage."
+    },
+    "grosu": {
+      "contact": {
+        "email": "grosu@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu",
+        "instructions": {
+          "text": "I am continuously looking for good people to join my research group, at all levels: undergraduate students, M.S students, Ph.D. students, Postdocs, or research programmers. To apply, first read the information below and then send me an email message (grosu@illinois.edu).",
+          "url": "http://fsl.cs.illinois.edu/join-the-group.html",
+          "source": "http://fsl.cs.illinois.edu/join-the-group.html"
+        }
+      },
+      "reason": "instructions were only the link label 'Joining my group'; replaced with the opening text of the linked join page"
+    },
+    "halil": {
+      "area": "Artificial Intelligence",
+      "reason": "Unassigned -> Artificial Intelligence (biomedical NLP and machine learning lab)."
+    },
+    "hanj": {
+      "area": "Data and Information Systems",
+      "exclude_titles": [
+        "Structure Shapes the Future of DataxLLM Systems"
+      ],
+      "reason": "Main research is data/text mining (homepage: 'Data Mining, Text Mining'; directs the Data and Information Systems lab DAIS). Excluded a KDD 2026 4-author item that appears to be a tutorial (UIUC DMG tutorial slide deck with that title), not a research paper."
+    },
+    "hanzhao": {
+      "contact": {
+        "email": "hanzhao@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao",
+        "instructions": {
+          "text": "For PhD applicants: Thank you for your interest! I am not recruiting any new PhD students in Fall' 26. If you are interested in our CS PhD program, please apply to the UIUC CS graduate program. There is no need to directly contact me regarding PhD admissions as it will be handled by the admission committee.",
+          "url": "https://hanzhaoml.github.io/",
+          "source": "https://hanzhaoml.github.io/"
+        }
+      },
+      "reason": "Contact note began with button text 'Prospective students read this'; cleaned and completed."
+    },
+    "haopeng": {
+      "area": "Artificial Intelligence",
+      "contact": {
+        "email": "haopeng@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/haopeng",
+        "instructions": {
+          "text": "Undergraduate and master’s students: We love hearing from motivated undergraduate and master’s students! If you’d like to collaborate with us, please start by filling out this form.",
+          "url": "https://haopeng-nlp.github.io/",
+          "source": "https://haopeng-nlp.github.io/"
+        }
+      },
+      "reason": "Unassigned -> Artificial Intelligence (NLP/LLMs). Added student note from homepage."
+    },
+    "hengji": {
+      "contact": {
+        "email": "hengji@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hengji",
+        "instructions": {
+          "text": "Prospective PhD Students (Fall 2027): Yes, I expect to have quite a few PhD openings for Fall 2027. Due to the overwhelming volume of inquiries, I’m unfortunately unable to respond to individual emails. If you’re interested in working with me, please apply to our PhD program and list me as one of your potential advisors. I look forward to reviewing your application!",
+          "url": "http://blender.cs.illinois.edu/hengji.html",
+          "source": "http://blender.cs.illinois.edu/hengji.html"
+        }
+      },
+      "reason": "Contact note stopped before the actionable sentence (apply and list her as advisor); completed."
+    },
+    "hs1": {
+      "homepage_summary": {
+        "text": "My research is motivated by a simple question: How can we design computational systems that empower individuals to make better decisions? A person can choose well only when they can see what a choice will entail, yet the consequences of a choice are rarely visible at the moment of choosing. Thus I want to explain decisions so that the cause and effect behind them is clear, together with how certain we are of it. For example, a person could see what choosing a different major, or continuing to live in a polluted city, would mean for their life. The decisions we study are made not only by people but also by AI systems and institutions. Through our research, we aim to shape the products people rely on and the policies institutions set.",
+        "source": "http://sundaram.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "hs1@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1",
+        "instructions": {
+          "text": "Prospective Students: If you are interested in working in my group, read this first and follow the response link there.",
+          "url": "https://sundaram.cs.illinois.edu/contact.html",
+          "source": "http://sundaram.cs.illinois.edu"
+        }
+      },
+      "reason": "Summary was cut off mid-word at 1200 chars (and led with appointments); trimmed to the complete research paragraph sentences. Instructions say 'read this first' but linked to homepage; pointed url to the linked contact page."
+    },
     "indy": {
       "homepage_summary": null,
-      "reason": "Homepage scrape picked up an awards-ceremony note, not a research description."
+      "reason": "Kept existing null homepage_summary (awards note). Lab was a campus center; profile bio says he leads DPRG. Prospective-student text started mid-heading and mixed in course description; replaced with DPRG's applicant paragraph.",
+      "lab": {
+        "name": "Distributed Protocols Research Group (DPRG)",
+        "url": "http://dprg.cs.uiuc.edu",
+        "description": "Our research group is interested in studying design, implementation, and evaluation issues for all kinds of large-scale distributed systems.",
+        "source": "http://dprg.cs.uiuc.edu"
+      },
+      "contact": {
+        "email": "indy@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy",
+        "instructions": {
+          "text": "If you are a prospective graduate student and are interested in joining the DPRG group, please apply to the UIUC CS graduate program first! If you are selected, Prof. Gupta will be able to look at your application folder. Please don't forget to include \"Indranil Gupta\" as one of your faculty of interest in your graduate application!",
+          "url": "http://dprg.cs.uiuc.edu",
+          "source": "http://dprg.cs.uiuc.edu"
+        }
+      }
+    },
+    "isbell": {
+      "area": "Artificial Intelligence",
+      "reason": "Unassigned -> Artificial Intelligence (machine learning / interactive AI researcher; profile lists no area)."
+    },
+    "j-reid1": {
+      "area": "Artificial Intelligence",
+      "publications": [
+        {
+          "title": "Evaluation of YOLO-based weed detection models on commercial horseradish fields in Southern Illinois",
+          "year": 2026,
+          "venue_citation": "Pagadala A, Poudel S, Rathi JU, Sunoj S and Reid JF (2026) Evaluation of YOLO-based weed detection models on commercial horseradish fields in Southern Illinois. Front. Agron. 8:1777087. doi: 10.3389/fagro.2026.1777087",
+          "url": "https://doi.org/10.3389/fagro.2026.1777087",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/j-reid1"
+        },
+        {
+          "title": "Identification of Advantages and Limitations of Current Risk Assessment and Hazard Analysis Methods when Applied on Autonomous Agricultural Machineries",
+          "year": 2024,
+          "venue_citation": "Guy R Aby, John M Shutske, John F Reid, Cheryl Beseler, Salah F Issa. 2024. Identification of Advantages and Limitations of Current Risk Assessment and Hazard Analysis Methods when Applied on Autonomous Agricultural Machineries. Journal of Agricultural Safety and Health. 30(2): 35-52. (doi: 10.13031/jash.15873) @2024",
+          "url": "https://elibrary.asabe.org/abstract.asp?aid=54679",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/j-reid1"
+        },
+        {
+          "title": "A scalable index for quantifying circularity of bioeconomy systems",
+          "year": 2024,
+          "venue_citation": "Yuanhui Zhang, Sabrina Summers, James W. Jones, John F. Reid. 2024. A scalable index for quantifying circularity of bioeconomy systems, Resources, Conservation and Recycling, Volume 210, 2024, 10782",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921344924004142",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/j-reid1"
+        }
+      ],
+      "reason": "Unassigned -> Artificial Intelligence (embodied AI / agricultural robotics and automation). Profile parse missed his 2026 paper and glued the venue onto the 'scalable index' title; rebuilt list from the profile."
+    },
+    "jch": {
+      "area": "Interactive Computing",
+      "homepage_summary": {
+        "text": "John C. Hart is a professor in the Department of Computer Science at the University of Illinois at Urbana-Champaign, where he studies computer graphics and data visualization.",
+        "source": "https://graphics.cs.illinois.edu/jch/"
+      },
+      "reason": "Homepage states he studies computer graphics and data visualization (Interactive Computing); Computers and Education reflects his online-programs admin role, and profile area order is alphabetical. Added that sentence as summary."
+    },
+    "jeffe": {
+      "area": "Theory and Algorithms",
+      "homepage_summary": {
+        "text": "I'm a computational geometer/topologist/graphophile with more general interests in algorithms, data structures, and lower bounds. I also do research in computer science education, with the goal of understanding how students learn to design algorithms.",
+        "source": "http://jeffe.cs.illinois.edu"
+      },
+      "reason": "Main research (and all 3 listed papers) is computational geometry/topology and algorithms; CS education is secondary per his homepage. Added homepage research sentences as summary."
+    },
+    "jiaxuan": {
+      "area": "Artificial Intelligence",
+      "reason": "Unassigned -> Artificial Intelligence (LLM agents, graph learning)."
+    },
+    "jimeng": {
+      "research_interests": [
+        {
+          "text": "His research focuses on AI for healthcare, with an emphasis on clinical research, clinical trials, biomedical data science and AI-enabled drug development.",
+          "source": "http://www.sunlab.org"
+        }
+      ],
+      "reason": "Profile 'interests' were just the department area names (Data and Information Systems, Bioinformatics..., AI); replaced with the research-focus sentence from his lab site."
+    },
+    "jrehg": {
+      "openalex_id": "https://openalex.org/A5002228469",
+      "reason": "No OpenAlex match because profile name is 'Jim'; UIUC author index has James Matthew Rehg (387 works, computer vision topics). Works for this ID are not in the local cache, so the build will need one OpenAlex fetch."
+    },
+    "juliahmr": {
+      "homepage_summary": {
+        "text": "I am a full professor in the Department of Computer Science at the University of Illinois at Urbana-Champaign. My main area of research is computational linguistics or natural language processing.",
+        "source": "http://juliahmr.cs.illinois.edu"
+      },
+      "reason": "No descriptive text; added the research statement from her homepage."
+    },
+    "kalikao": {
+      "area": "Interactive Computing",
+      "reason": "Unassigned -> Interactive Computing (games, VR, HCI)."
+    },
+    "katcun": {
+      "openalex_id": "https://openalex.org/A5011238152",
+      "homepage_summary": {
+        "text": "We believe that everyone should have the opportunity to learn computing in a way that motivates them and supports their needs. We use approaches from human-computer interaction and computing education to understand learners’ goals and experiences, build educational interventions inspired by learning theory, and evaluate the effectiveness of these new approaches.",
+        "source": "http://trailslab.web.illinois.edu/"
+      },
+      "lab": {
+        "name": "TRAILS Lab",
+        "url": "http://trailslab.web.illinois.edu/",
+        "description": "We believe that everyone should have the opportunity to learn computing in a way that motivates them and supports their needs. We use approaches from human-computer interaction and computing education to understand learners’ goals and experiences, build educational interventions inspired by learning theory, and evaluate the effectiveness of these new approaches.",
+        "source": "http://trailslab.web.illinois.edu/"
+      },
+      "contact": {
+        "email": "katcun@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/katcun",
+        "instructions": {
+          "text": "As Katie will be on maternity leave during the 2026 PhD student recruitment cycle, and also due to the higher yield of PhD students at Illinois CS than expected due to other institutions decreasing their admission, Katie will not be accepting new PhD students for the 2026 cycle. To apply for a graduate position, please complete the Illinois CS grad application, being sure to indicate your interest in the Computers and Education area, as well as in working with Katie Cunningham. Undergrads should email Katie, being sure to be very clear about their interests. Katie usually waits until graduate student applications are submitted to evaluate all applicants. You are welcome to email Katie about grad admissions, but your application will be the most important way to show your interest.",
+          "url": "http://trailslab.web.illinois.edu/faq/",
+          "source": "http://trailslab.web.illinois.edu/faq/"
+        }
+      },
+      "reason": "No OpenAlex match: her OpenAlex name is 'Kathryn Irene Cunningham' (A5011238152, Teaching and Learning Programming). Added lab summary/name (lab URL had trailing newline, generic name) and the lab FAQ's 'Is the lab hiring new students?' answer."
+    },
+    "kindrtnk": {
+      "publications": [
+        {
+          "title": "AIDOVECL: AI-generated Dataset of Outpainted Vehicles for Eye-level Classification and Localization",
+          "year": 2026,
+          "venue_citation": "A. Kazemi, Q. Fatima, V. Kindratenko, C. Tessum, AIDOVECL: AI-generated Dataset of Outpainted Vehicles for Eye-level Classification and Localization, to appear in Journal of Data-centric Machine Learning Research (DMLR), 2026.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kindrtnk"
+        },
+        {
+          "title": "FAC-FACodec: Controllable Zero-Shot Foreign Accent Conversion with Factorized Speech Codec",
+          "year": 2026,
+          "venue_citation": "Y. Halychanskyi, C. Churchwell, Y. Wen, V. Kindratenko, FAC-FACodec: Controllable Zero-Shot Foreign Accent Conversion with Factorized Speech Codec, IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2026.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kindrtnk"
+        },
+        {
+          "title": "Students’ Attitudes, Beliefs, and Behaviors Toward Generative AI in the University Learning Environments",
+          "year": 2026,
+          "venue_citation": "Z. Li, S. Koloutsou-Vakakis, T. Kozlowski, M. Blumthal, V. Kindratenko, A. Alawini, Students’ Attitudes, Beliefs, and Behaviors Toward Generative AI in the University Learning Environments, American Society for Engineering Education (ASEE) Annual Conference, 2026.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kindrtnk"
+        }
+      ],
+      "reason": "Profile publication parser took the whole author list + venue as the title for every entry on his profile, so exclusions alone would just backfill more garbled profile entries; hand-wrote the same three 2026 papers with clean titles copied from the profile."
+    },
+    "klara": {
+      "area": "Systems and Networking",
+      "publications": [
+        {
+          "title": "Fire360: A Benchmark for Robust Perception and Episodic Memory in Degraded 360° Firefighting Video",
+          "year": 2026,
+          "venue_citation": "Advances in Neural Information Processing Systems, 2026",
+          "url": "https://scholar.google.com/scholar?oi=bibs&cluster=15881927824294284129&btnI=1&hl=en",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/klara"
+        },
+        {
+          "title": "VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use",
+          "year": 2026,
+          "venue_citation": "Mingyuan Wu et al. “VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use”, ICLR 2026",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/klara"
+        },
+        {
+          "title": "FedACT: Concurrent Federated Intelligence across Heterogeneous Data Sources",
+          "year": 2026,
+          "venue_citation": "Li Chen, Klara Nahrstedt, “FedACT: Concurrent Federated Intelligence across Heterogeneous Data Sources”, IEEE International Parallel and Distributed Processing Symposium (IPDPS 2026), May 25-29, 2026 New Orleans, USA.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/klara"
+        }
+      ],
+      "reason": "First profile paper's title included the full author list and venue; fixed title (other two unchanged). Her group is MONET (Multimedia Operating Systems and Networking) and her interests are networking/QoS/CPS/edge-cloud, so main area is Systems and Networking (profile area order is alphabetical)."
+    },
+    "kpd": {
+      "area": "Artificial Intelligence",
+      "reason": "Unassigned -> Artificial Intelligence (human-AI collaboration, ML and society; teaches CS 598 AIs in the World)."
+    },
+    "ksaha2": {
+      "lab": {
+        "name": "OnCARE Lab @ UIUC",
+        "url": "https://oncare.cs.illinois.edu/",
+        "description": "The OnCARE (Online and Connected AI Reflections) Lab at UIUC is led by Prof. Koustuv Saha . Our research encompasses a wide range of interests in human-centered and interdisciplinary computer science, including the role of computing and AI in health, wellbeing, and problems of societal relevance.",
+        "source": "https://oncare.cs.illinois.edu/"
+      },
+      "reason": "lab name was the link text \"OnCARE Lab's Webpage\"; replaced with the lab site's name and description"
+    },
+    "lavalle": {
+      "publications": [
+        {
+          "title": "TRAILS: Trajectory Generation for Automated Indoor Locomotion Studies",
+          "year": 2026,
+          "venue_citation": "arXiv:2611.03254",
+          "url": "https://arxiv.org/abs/2611.03254",
+          "source": "https://arxiv.org/abs/2611.03254"
+        },
+        {
+          "title": "The Minkowski Wrap: A Relativistic Speed Limiter",
+          "year": 2026,
+          "venue_citation": "arXiv:2609.26311",
+          "url": "https://arxiv.org/abs/2609.26311",
+          "source": "https://arxiv.org/abs/2609.26311"
+        },
+        {
+          "title": "Planning Smooth and Safe Control Laws for a Unicycle Robot Among Obstacles",
+          "year": 2026,
+          "venue_citation": "arXiv:2604.17212",
+          "url": "https://arxiv.org/abs/2604.17212",
+          "source": "https://arxiv.org/abs/2604.17212"
+        }
+      ],
+      "reason": "0 papers: his OpenAlex works carry a University of Oulu affiliation, so the UIUC-affiliation filter drops them all. Added his three most recent arXiv papers (arXiv API listing for au:'Steven M. LaValle'; co-authors Sakcak/Ojala of his Oulu group)."
+    },
+    "lingming": {
+      "homepage_summary": {
+        "text": "Lingming Zhang 's main research interests lie in Software Engineering and Programming Languages, as well as their synergy with Machine Learning. His research has helped detect 1000+ critical bugs/vulnerabilities for open-source projects from Apache and GitHub , as well as software systems from eBay , Google , Meta/Facebook , Microsoft , NVIDIA , OctoML , Oracle , and Yahoo! . Recently, his group has built a number of pioneering techniques on LLM-based software testing, analysis, repair, and synthesis (including TitanFuzz , KNighter , AlphaRepair , ChatRepair , and Agentless ), with wide adoption in industry (e.g., by OpenAI , Meta , DeepSeek , and Moonshot AI ). His group has also released a series of open code LLMs (including StarCoder2 , Magicoder , SWE-RL , and Code World Model ), with millions of downloads worldwide.",
+        "source": "http://lingming.cs.illinois.edu/"
+      },
+      "reason": "summary was cut off mid-word at the 1200-char cap ('program co-c'); trimmed to whole sentences (dropped awards/service tail)"
+    },
+    "loui": {
+      "exclude_titles": [
+        "Panel Session: Preparing a Competitive Nomination"
+      ],
+      "reason": "Panel session about award nominations is not a research paper."
+    },
+    "lrs": {
+      "homepage_summary": {
+        "text": "His recent research includes: 1) Physics Model Edited DNN. A physics model is a validated low-dimensional model of causality with critical properties such as provable stability. DNN is a high-dimensional model of correlations that may capture not only unmodeled dynamics in physics model but also spurious corrections in the training samples (overfitting) that leads to outputs inconsistent with physical laws. Physics Edited DNN combines the best of the physical model and DNN model; 2) Medical GPS systems to dramatically reduce preventable medical errors, which are the misapplication of complex modern medical knowledge. Preventable medical errors claim 250,000 lives per year and are the third leading cause of deaths in the USA alone.",
+        "source": "http://publish.illinois.edu/cpsintegrationlab/people/lui-sha/"
+      },
+      "lab": {
+        "name": "Cyber-Physical Systems Integration Lab",
+        "url": "https://cpsil.cs.illinois.edu",
+        "description": null,
+        "source": "http://publish.illinois.edu/cpsintegrationlab/people/lui-sha/"
+      },
+      "reason": "Summary was a career/standards-history paragraph; replaced with the same page's recent-research paragraph. Added his lab (site name link on his lab page)."
+    },
+    "lukeo": {
+      "area": "Scientific Computing",
+      "publications": [
+        {
+          "title": "A TVD neural network closure and application to turbulent combustion",
+          "year": 2025,
+          "venue_citation": "Journal of Computational Physics, 523 (2025), 113638",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021999124008866",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lukeo"
+        },
+        {
+          "title": "Reduced basis approximations of parameterized dynamical partial differential equations via neural networks",
+          "year": 2024,
+          "venue_citation": "Foundations of Data Science, 2024",
+          "url": "https://www.aimsciences.org/article/id/6705073e8dfec03d4809732a",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lukeo"
+        },
+        {
+          "title": "Generalizing Lloyd’s Algorithm for Graph Clustering",
+          "year": 2024,
+          "venue_citation": "SIAM Journal on Scientific Computing, 46 (2024), A2819-A2847",
+          "url": "https://doi.org/10.1137/23M1556800",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lukeo"
+        }
+      ],
+      "reason": "Profile paper titles were mis-parsed ('[ url ][ doi: ...]' and book citation as title); replaced with correctly-titled articles from the profile's Selected Articles list. Homepage says 'I am in the Scientific Computing Group' (sparse matrix, finite elements, multigrid), so main area is Scientific Computing (profile area order is alphabetical)."
+    },
+    "lxing2": {
+      "area": "Security and Privacy",
+      "reason": "Unassigned -> Security and Privacy."
+    },
+    "madhu": {
+      "homepage_summary": {
+        "text": "My current research interests are primarily in automating software verification and building correct-by-design systems, trustworthy and safe systems that use AI/ML components, and exploring synergies between machine learning and program synthesis for building intelligent systems.",
+        "source": "http://www.cs.uiuc.edu/~madhu"
+      },
+      "contact": {
+        "email": "madhu@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/madhu",
+        "instructions": {
+          "text": "I am actively looking for Ph.D. students in the following areas. If you are interested, please apply for the Ph.D. program and write to me personally.",
+          "url": "http://www.cs.uiuc.edu/~madhu",
+          "source": "http://www.cs.uiuc.edu/~madhu"
+        }
+      },
+      "reason": "no homepage summary although homepage has a research paragraph; instructions were cut off before the actual instruction sentence"
+    },
+    "minje": {
+      "area": "Artificial Intelligence",
+      "homepage_summary": null,
+      "contact": {
+        "email": "minje@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/minje",
+        "instructions": {
+          "text": "Ph.D. applications: I will encourage applicants with matching interests sometime in November, so they submit applications by the deadline. Then, I will ask a few favorite applicants to chat over Zoom, which happens sometime in December, January, and February.",
+          "url": "https://minjekim.com/prospective-members/",
+          "source": "https://minjekim.com/prospective-members/"
+        }
+      },
+      "reason": "Unassigned -> Artificial Intelligence (AI for audio/speech). Summary was a news blurb (ICASSP trip); no research paragraph on homepage. Instructions were only the link label 'Prospective Members'; replaced with the Ph.D. paragraph from that page."
+    },
+    "minjiaz": {
+      "area": "Systems and Networking",
+      "homepage_summary": {
+        "text": "My group builds highly efficient systems for large-scale machine learning and develops systems like Universal Checkpointing, SuperOffload, X-MoE, MegaFold, SuperInfer, VecFlow, which have been published at top system and ML venues like ASPLOS, SC, USENIX ATC, MLSys, SIGMOD, ICLR, NeurIPS, ICML.",
+        "source": "https://minjiazhang.github.io/"
+      },
+      "lab": {
+        "name": "Supercomputing System and AI Lab (SSAIL)",
+        "url": "https://supercomputing-system-ai-lab.github.io/",
+        "description": null,
+        "source": "https://minjiazhang.github.io/"
+      },
+      "contact": {
+        "email": "minjiaz@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/minjiaz",
+        "instructions": {
+          "text": "Prospective Ph.D./MS Students: I am actively looking for outstanding and highly-motivated students who are interested in the following research directions: Efficient machine learning systems (training/inference on parallel/distributed/heterogeneous hardware) Effective efficiency algorithms (post-training, reasoning model, model compression, etc.) Large-scale DL/AI applications (Agentic AI, VLM, image/video generation/understanding, etc) If you are interested, please fill out this form.",
+          "url": "https://minjiazhang.github.io/",
+          "source": "https://minjiazhang.github.io/"
+        }
+      },
+      "exclude_titles": [
+        "VoltanaLLM"
+      ],
+      "reason": "Unassigned -> Systems and Networking (ML systems; directs SSAIL). Summary was a news item; replaced with group description. Instructions were cut off ('Prospective Ph.D.'); replaced with full note. VoltanaLLM title is garbled ('Íand')."
+    },
+    "mrabbi": {
+      "homepage_summary": {
+        "text": "My lab focuses on mobile health with the specific aim to provide the right intervention at the right time for the right person. We use off-the-shelf mobile and wearable devices to understand health behaviors and provide personalized, just-in-time interventions tailored to users' needs, daily routines, and their environments.",
+        "source": "https://mashfiqui-rabbi.github.io/"
+      },
+      "contact": {
+        "email": "mrabbi@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/mrabbi",
+        "instructions": {
+          "text": "Want to join our lab? Please see this FAQ page.",
+          "url": "https://bouncy-peripheral-77e.notion.site/FAQ-2a4a440abeaa8024af2df8943e1b8ecd",
+          "source": "https://mashfiqui-rabbi.github.io/"
+        }
+      },
+      "publications": [
+        {
+          "title": "Limitations in Employing Natural Language Supervision for Sensor-Based Human Activity Recognition -- And Ways to Overcome Them",
+          "year": 2024,
+          "venue_citation": "arXiv:2408.12023",
+          "url": "https://arxiv.org/abs/2408.12023",
+          "source": "https://arxiv.org/abs/2408.12023"
+        },
+        {
+          "title": "The microrandomized trial for developing digital interventions: Experimental design and data analysis considerations",
+          "year": 2022,
+          "venue_citation": "Qian, Tianchen, Ashley E. Walton, Linda M. Collins, Predrag Klasnja, Stephanie T. Lanza, Inbal Nahum-Shani, Mashfiqui Rabbi et al. \"The microrandomized trial for developing digital interventions: Experimental design and data analysis considerations.\" Psychological methods 27, no. 5 (2022): 874.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/mrabbi"
+        }
+      ],
+      "reason": "Homepage summary was sidebar/navigation text; replaced with his lab research paragraph. Added the 'join our lab' FAQ note. No OpenAlex author, only 1 profile paper; added a 2024 arXiv paper (with Ploetz/Essa) to the existing 2022 profile paper."
+    },
+    "msinha": {
+      "area": "Theory and Algorithms",
+      "reason": "Unassigned -> Theory and Algorithms."
+    },
+    "namato": {
+      "contact": {
+        "email": "namato@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/namato",
+        "instructions": {
+          "text": "To join our lab, please email Nancy or Lawrence.",
+          "url": "https://parasollab.web.illinois.edu/join",
+          "source": "https://parasollab.web.illinois.edu/join"
+        }
+      },
+      "reason": "Contact note was just link text 'Join us!'; replaced with the text of the linked join page."
+    },
+    "nanjiang": {
+      "contact": {
+        "email": "nanjiang@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/nanjiang",
+        "instructions": {
+          "text": "I am looking for PhD students with a strong math background. Please apply through the UIUC application system and mention me as a potential advisor, and I will see your application in the system.",
+          "url": "http://nanjiang.cs.illinois.edu/prospective-student",
+          "source": "http://nanjiang.cs.illinois.edu/prospective-student"
+        }
+      },
+      "reason": "Contact note was only 'please read this note'; replaced with the note's opening text."
+    },
+    "padua": {
+      "lab": null,
+      "reason": "Lab link http://polaris.cs.illinois.edu/~padua/ no longer resolves (DNS failure), so the lab entry points nowhere."
+    },
+    "pbg": {
+      "homepage_summary": {
+        "text": "I enjoy building networked systems with strong architectural and theoretical foundations that address practical problems.",
+        "source": "https://pbg.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "pbg@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg",
+        "instructions": {
+          "text": "Ph.D. applicants: Our group is always interested in strong applicants to work on challenging problems in the area of networked systems.",
+          "url": "https://pbg.cs.illinois.edu",
+          "source": "https://pbg.cs.illinois.edu"
+        }
+      },
+      "reason": "Summary was a career bio (Veriflow, PhD advisor); replaced with research statement from same page. Added Ph.D. applicant note from homepage."
+    },
+    "ramn": {
+      "lab": {
+        "name": "Distributed and Storage Systems Laboratory (DASSL)",
+        "url": "https://dassl-uiuc.github.io",
+        "description": null,
+        "source": "https://ramalagappan.github.io/"
+      },
+      "contact": {
+        "email": "ramn@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/ramn",
+        "instructions": {
+          "text": "I am always looking for self-motivated, hardworking, and creative PhD students. If you are interested in systems (memory, storage, distributed systems), please apply to the UIUC CS PhD program and mention my name in the application.",
+          "url": "https://ramalagappan.github.io/",
+          "source": "https://ramalagappan.github.io/"
+        }
+      },
+      "reason": "Added lab and prospective-student note found on homepage."
+    },
+    "ranjitha": {
+      "exclude_titles": [
+        "On-Device Interaction Mining MHCI024"
+      ],
+      "reason": "OpenAlex title is garbled (ACM article number MHCI024 appended to the title)"
+    },
+    "reyhaneh": {
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "homepage_summary": {
+        "text": "My research interests lie in the field of programming languages and software engineering, with a focus on improving software quality, reliability, and maintenance through neuro-symbolic approaches.",
+        "source": "https://reyhaneh.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "reyhaneh@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/reyhaneh",
+        "instructions": {
+          "text": "I am always looking for highly motivated and self-driven PhD students, who are interested in applying AI and mathematical optimization techniques to solve real-world software engineering problems. Please read my papers before reaching out to ensure your background and interests match my research.",
+          "url": "https://reyhaneh.cs.illinois.edu",
+          "source": "https://reyhaneh.cs.illinois.edu"
+        }
+      },
+      "reason": "Homepage says her research lies in programming languages and software engineering and all recent papers are at ASE/SE venues, so SE is the main area. Homepage summary was biography/awards; replaced with her Research paragraph. Added her prospective-student note."
+    },
+    "ritsingh": {
+      "publications": [
+        {
+          "title": "COMPASS: Comet Object Measurement Pipeline with Automated Selection and Scoring",
+          "year": 2026,
+          "venue_citation": "arXiv:2610.04680",
+          "url": "https://arxiv.org/abs/2610.04680",
+          "source": "https://arxiv.org/abs/2610.04680"
+        },
+        {
+          "title": "A Geometric View of Counterfactual Behavior: Interaction of Boundary Proximity and Local Support",
+          "year": 2026,
+          "venue_citation": "arXiv:2606.04209",
+          "url": "https://arxiv.org/abs/2606.04209",
+          "source": "https://arxiv.org/abs/2606.04209"
+        },
+        {
+          "title": "Handling and Interpreting Missing Modalities in Patient Clinical Trajectories via Autoregressive Sequence Modeling",
+          "year": 2026,
+          "venue_citation": "arXiv:2604.18753",
+          "url": "https://arxiv.org/abs/2604.18753",
+          "source": "https://arxiv.org/abs/2604.18753"
+        }
+      ],
+      "reason": "Only 1 paper because most of her recent work carries a Brown affiliation (UIUC filter drops it). Added her two other most recent 2026 arXiv papers (health/ML, co-authors Pavlick, Balestriero) alongside COMPASS."
+    },
+    "rwerger": {
+      "homepage_summary": null,
+      "reason": "Scraped homepage paragraph is a bio (positions, degrees), not a research description; it duplicates the profile biography. No research paragraph on the Parasol page."
+    },
+    "sdzhao": {
+      "area": "Bioinformatics and Computational Biology",
+      "exclude_titles": [
+        "brunoyjlee/RESCUE"
+      ],
+      "reason": "Unassigned -> Bioinformatics and Computational Biology (statistics for genomics/spatial transcriptomics; teaches Bioinformatics). Dropped Zenodo software release."
+    },
+    "shj": {
+      "contact": {
+        "email": "shj@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/shj",
+        "instructions": null
+      },
+      "research_interests": [
+        {
+          "text": "Theory/AI Interface (Operations Research)",
+          "source": "http://shj.cs.illinois.edu"
+        },
+        {
+          "text": "Advanced Analytics and Data Science (Big Data, Computational Public Health & Social Sciences, Health Informatics)",
+          "source": "http://shj.cs.illinois.edu"
+        },
+        {
+          "text": "Industrial Engineering",
+          "source": "http://shj.cs.illinois.edu"
+        }
+      ],
+      "reason": "Instructions were a run of navigation link labels (bracketology seminar etc.), not guidance; set null. Profile has no interests; added the 'Research Areas and Interests' list from his homepage."
+    },
+    "slazebni": {
+      "homepage_summary": {
+        "text": "My research specialty is computer vision. The main themes of my research include scene understanding, joint modeling of images and text, large-scale photo collections, and machine learning techniques for visual recognition problems.",
+        "source": "http://slazebni.cs.illinois.edu/"
+      },
+      "reason": "No descriptive text; added the research statement from her homepage."
+    },
+    "taugust": {
+      "area": "Interactive Computing",
+      "lab": {
+        "name": "Language Interaction Lab",
+        "url": "https://languageinteraction.github.io/",
+        "description": null,
+        "source": "https://talaugust.github.io/"
+      },
+      "contact": {
+        "email": "taugust@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/taugust",
+        "instructions": {
+          "text": "PhD applicants: I am recruiting PhD students for Fall 2027. I’m looking for hard-working and curious students excited about human-AI interaction. Some topics I’m currently thinking about: personalization, real-world AI evaluations, continuous learning, and small language models.",
+          "url": "https://talaugust.github.io/students/",
+          "source": "https://talaugust.github.io/students/"
+        }
+      },
+      "reason": "Unassigned -> Interactive Computing (human-AI interaction, NLP for communication). Added lab and PhD-applicant note from his students page."
+    },
+    "tmc": {
+      "homepage_summary": null,
+      "research_interests": [
+        {
+          "text": "Computational geometry",
+          "source": "http://tmc.web.engr.illinois.edu/"
+        },
+        {
+          "text": "Algorithms, data structures, fine-grained complexity",
+          "source": "http://tmc.web.engr.illinois.edu/"
+        }
+      ],
+      "reason": "Summary was address/contact header. Profile has no interests; added 'Research Interests' list from his homepage."
+    },
+    "torrella": {
+      "contact": {
+        "email": "torrella@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/torrella",
+        "instructions": {
+          "text": "Looking for Graduate Students: If interested, please send an email with your CV to torrella@illinois.edu.",
+          "url": "http://iacoma.cs.uiuc.edu/josep/torrellas.html",
+          "source": "http://iacoma.cs.uiuc.edu/josep/torrellas.html"
+        }
+      },
+      "reason": "Homepage has a prospective-graduate-student note that the scraper missed."
+    },
+    "tozhang": {
+      "area": "Artificial Intelligence",
+      "reason": "Unassigned -> Artificial Intelligence (ML theory, RL, LLM alignment)."
+    },
+    "tyxu": {
+      "area": "Systems and Networking",
+      "homepage_summary": {
+        "text": "The goal of my research is to make computer systems reliable and secure , especially those operating at the cloud and datacenter scale. My mission is to help today's systems defend against all kinds of errors and defects, such as software bugs, configuration errors, and design flaws. I am very happy that some of our work helps improve reliability of real-world systems (check out bugs we detected/fixed).",
+        "source": "https://tianyin.github.io/"
+      },
+      "reason": "summary was personal history (MSRA summer, Facebook, backpacking), replaced with the research_interests paragraph from his homepage; he describes himself as doing systems research (cloud/datacenter reliability, SOSP/OSDI, teaches OS), and Systems and Networking is on his profile"
+    },
+    "vadve": {
+      "homepage_summary": {
+        "text": "CropWizard Project on Generative AI for Agriculture: This project I initiated as part of AIFARMS is exploring ways in which generative AI advances can be useful in modern agriculture, from agronomic advice to on-farm decision making to interactive data analytics. The CropWizard system is an interactive question-answering service for agricultural professionals based on generative AI and knowledge retrieval, using a large database of over 450K documents from land-grant universities and open-access research. CropWizard supports multimodal inputs, including text and images, and automatically invokes (predefined) computational tools for data-driven decision making.",
+        "source": "http://vikram.cs.illinois.edu/"
+      },
+      "reason": "Scraped summary was cut off mid-word at 1200 chars; trimmed to complete sentences from the same paragraph."
+    },
+    "vmahesh": {
+      "research_interests": [
+        {
+          "text": "algorithm design, automata theory, and logic with applications to algorithmic verification of systems",
+          "source": "http://vmahesh.cs.illinois.edu"
+        }
+      ],
+      "reason": "no interests on record; homepage lists research interests verbatim"
+    },
+    "wangge": {
+      "area": "Interactive Computing",
+      "reason": "Unassigned -> Interactive Computing (HCI, child-centred AI)."
+    },
+    "warnow": {
+      "area": "Bioinformatics and Computational Biology",
+      "exclude_titles": [
+        "DistCM-IL: A post-clustering tool"
+      ],
+      "homepage_summary": {
+        "text": "My main research is focused on algorithmic problems in computational biology with the aim of developing methods that biologists will use and that will have transformative accuracy and scalability.",
+        "source": "http://tandy.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "warnow@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/warnow",
+        "instructions": {
+          "text": "Interested in working with me? My group is full and I am not looking for new graduate students.",
+          "url": "http://tandy.cs.illinois.edu",
+          "source": "http://tandy.cs.illinois.edu"
+        }
+      },
+      "reason": "Homepage: 'My main research is focused on algorithmic problems in computational biology' (phylogenetics), so Bioinformatics, not AI. DistCM-IL is a Zenodo software release, not a paper. Added research summary and her 'group is full' note."
+    },
+    "wgropp": {
+      "openalex_id": "https://openalex.org/A5017241944",
+      "homepage_summary": {
+        "text": "My interest is in the use of high performance computing to solve problems that are too hard for other techniques. I have concentrated in two areas: the development of scalable numerical algorithms for partial differential equations (PDEs), especially for the linear systems that arise from approximations to PDEs, and the development of programming models and systems for expressing and implementing highly scalable applications. In each of these areas, I have led the development of software that has been widely adopted.",
+        "source": "https://wgropp.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "wgropp@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/wgropp",
+        "instructions": {
+          "text": "I have an active research program and currently have short term openings for Masters students and scientific programmers. I do plan to retire in a few years and I am not accepting any new Ph.D. students.",
+          "url": "https://wgropp.cs.illinois.edu",
+          "source": "https://wgropp.cs.illinois.edu"
+        }
+      },
+      "reason": "Matched OpenAlex author A5102095912 ('Bill Gropp') is a 5-work fragment giving only 1 paper; A5017241944 'William Gropp' (482 works, parallel computing) is the main profile. Summary was about Delta supercomputers and cut off at 1200 chars; replaced with his 'Research Interests' paragraph. Added 'Research Opportunities' note (not taking new PhD students)."
+    },
+    "wsmoses": {
+      "exclude_titles": [
+        "Floating up the Peak",
+        "Fortran bindings for the Enzyme",
+        "USIS v0.1.0",
+        "DJ4Earth/eddy-stresses"
+      ],
+      "reason": "Top OpenAlex item is a Zenodo software artifact; also dropping Zenodo abstract/software records (USIS release, DJ4Earth DOI repo) so backfill picks real papers."
+    },
+    "wtkramer": {
+      "openalex_id": "https://openalex.org/A5110595734",
+      "reason": "Matched OpenAlex author (A5053243747, 15 works) has no 2022+ UIUC works; A5110595734 'William Kramer' (86 works, aliases W.T.C. Kramer, same HPC topics) is the fuller record for the same person."
+    },
+    "xjliao": {
+      "homepage_summary": {
+        "text": "My research interests are to discover and understand critical security issues in a large system through data-oriented security analysis, and also to design and develop innovative solutions to address these issues.",
+        "source": "https://www.xiaojingliao.com/"
+      },
+      "contact": {
+        "email": "xjliao@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/xjliao",
+        "instructions": {
+          "text": "I’m looking for self-motivated PhD students interested in trustworthy machine learning systems, privacy compliance, or threat intelligence. If you are passionate about these areas, consider applying to the PhD or MSCS program at UIUC and joining my group.",
+          "url": "https://www.xiaojingliao.com/",
+          "source": "https://www.xiaojingliao.com/"
+        }
+      },
+      "reason": "homepage has a research statement and a prospective-student note that were not captured"
+    },
+    "yilingl": {
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "reason": "Unassigned -> PL/FM/SE (software testing, LLM for code)."
+    },
+    "yongjoo": {
+      "homepage_summary": {
+        "text": "I build systems for AI. I also study a few core database topics.",
+        "source": "https://yongjoopark.com"
+      },
+      "reason": "Scraped summary was the whole research section flattened, including talk/publication bracket links and emoji; replaced with its opening sentences."
+    },
+    "yuanwz": {
+      "contact": {
+        "email": "yuanwz@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/yuanwz",
+        "instructions": {
+          "text": "Are you an undergraduate or master’s student interested in joining the RoboTouch Lab? Please fill out our interest form to get started.",
+          "url": "https://robotouchlab.com/join-us/",
+          "source": "https://robotouchlab.com/join-us/"
+        }
+      },
+      "reason": "Contact note was just link text 'JOIN US'; replaced with text from the linked join page."
+    },
+    "zhufy": {
+      "homepage_summary": {
+        "text": "Alongside the lab's agenda, my own research lowers the cost and adoption barriers of large language models and LLM agents: measuring what deployment actually costs in compute, tokens and hardware, building tools that make models easier to run, as in the Local Host Lab notebook, and developing agent pipelines that make population-scale empirical studies feasible, from mapping large research literatures to reproducing published results.",
+        "source": "https://fengyuan-zhu.com"
+      },
+      "publications": [
+        {
+          "title": "Prop-Chromeleon: Adaptive Haptic Props in Mixed Reality through Generative Artificial Intelligence",
+          "year": 2026,
+          "venue_citation": "H. Wang, F. Zhu, B. Huang, Z. Wang, L. Sidenmark. Prop-Chromeleon: Adaptive Haptic Props in Mixed Reality through Generative Artificial Intelligence. ACM DIS 2026. Honorable Mention Award.",
+          "url": "https://arxiv.org/abs/2605.00804",
+          "source": "https://fengyuan-zhu.com"
+        },
+        {
+          "title": "Beyond the Phone: Exploring Phone-XR Integration through Multi-View Transitions for Real-World Applications",
+          "year": 2025,
+          "venue_citation": "F. Zhu, X. Qian, D. Kalmar, M. Tayarani, E. J. Gonzalez, M. Gonzalez-Franco, D. Kim, R. Du. Beyond the Phone: Exploring Phone-XR Integration through Multi-View Transitions for Real-World Applications. IEEE VR 2025.",
+          "url": null,
+          "source": "https://fengyuan-zhu.com"
+        },
+        {
+          "title": "PhoneInVR: An Evaluation of Spatial Anchoring and Interaction Techniques for Smartphone Usage in Virtual Reality",
+          "year": 2024,
+          "venue_citation": "F. Zhu, M. Sousa, L. Sidenmark, T. Grossman. PhoneInVR: An Evaluation of Spatial Anchoring and Interaction Techniques for Smartphone Usage in Virtual Reality. ACM CHI 2024.",
+          "url": null,
+          "source": "https://fengyuan-zhu.com"
+        }
+      ],
+      "reason": "Homepage summary was a pointer to the lab site; replaced with his own research paragraph. No OpenAlex author and 0 papers; added the three most recent selected publications from his website (arXiv has other same-name Fengyuan Zhu IoT papers, not his)."
+    },
+    "yxw": {
+      "openalex_topics": [],
+      "reason": "OpenAlex merges this author with a chemist, so its topics are wrong; topics cleared."
     }
+  },
+  "unresolved": {
+    "bpbailey": "Lab 'Join' Google Form is the only joining mechanism on the ORCHID site; no verbatim prospective-student text found, instructions set to null.",
+    "cgunter": "No research interests or homepage summary: profile has none and cgunter.cs.illinois.edu currently serves a cPanel placeholder page.",
+    "egunter": "Only 1 recent paper; no personal website (link is the old department profile), so no better summary or publications source found.",
+    "isbell": "Profile has no interests, biography, website link or publications, and no OpenAlex author with a UIUC affiliation in the local cache; record stays nearly empty (area set to AI only).",
+    "jch": "0 recent papers: OpenAlex A5111373264 has no UIUC-affiliated 2022+ works; DBLP blocked automated fetch and his site lists no recent papers.",
+    "jrehg": "Pinned A5002228469 but its works are not in the local cache; build will need one OpenAlex works call to get his papers.",
+    "lbo": "OpenAlex author A5100374474 is a fragment of Bo Li's record: papers shown are correct but only 2024-2025 (63 works total); her recent 2026 work is likely under another split ID (e.g. A5100677409, 63 works, same topics) that I could not verify without the OpenAlex API. Consider merging/pinning once API budget allows, or hand-listing recent papers from boli.cs.illinois.edu.",
+    "meseguer": "No research interests or homepage summary: profile has none and the linked site (maude.cs.illinois.edu) is the Maude project page with no personal research description.",
+    "padua": "0 recent papers: matched OpenAlex author A5109071293 has no UIUC-affiliated 2022+ works in cache; a second David Padua cluster A5113485480 (259 works) exists but its works aren't cached, his website is down and DBLP blocks fetches, so I could not verify any 2022+ papers.",
+    "ranjitha": "No research interests, biography, or homepage summary available: profile has none and ranjithakumar.net contains only her name.",
+    "rhk": "No interests/summary (profile empty, mobius.cs.uiuc.edu not cached). Area left as Security and Privacy since recent work is Wi-Fi privacy/MAC-randomization tracking, but her long-term area (Mobius group, OpenAlex topics) is mobile/wireless networking; Systems and Networking may fit better.",
+    "vasmatzi": "0 recent papers and no descriptive text. Only OpenAlex work is Mayo-affiliated (dropped by UIUC filter); his Mayo Clinic profile returns 403 and arXiv has nothing, so no verifiable paper list or research paragraph could be added.",
+    "wgropp": "Re-pinned OpenAlex to A5017241944, but its works are not in the local cache, so the backfilled papers are unverified until the next build.",
+    "wtkramer": "No profile interests/website; pinned the fuller OpenAlex author but could not confirm (without the API) that it has 2022+ papers.",
+    "yxw": "OpenAlex author A5102952938 is merged with a chemist (topic 'Advanced Photocatalysis Techniques' appears in the displayed openalex_topics). His papers are correct (UIUC filter), but there is no override field for topics; consider suppressing topics or adding profile interests for him."
   }
 }

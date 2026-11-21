@@ -19,6 +19,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -207,6 +208,14 @@ JUNK = re.compile(r"cookie|copyright|javascript|©|office:|phone:|e-?mail:|postd
                   r"prospective|source code|\bnews\b|seminar|this course", re.I)
 
 
+def _trim_sentences(text: str, limit: int) -> str:
+    """Cut long text at the last sentence end before `limit`, never mid-sentence."""
+    if len(text) <= limit:
+        return text
+    cut = max(text.rfind(". ", 0, limit), text.rfind("? ", 0, limit), text.rfind("! ", 0, limit))
+    return text[: cut + 1] if cut > limit // 3 else text[:limit].rsplit(" ", 1)[0] + "…"
+
+
 def first_paragraph(soup: BeautifulSoup, min_len: int = 120) -> str | None:
     meta = soup.find("meta", attrs={"name": "description"})
     for p in soup.find_all(["p", "li", "div"]):
@@ -214,7 +223,7 @@ def first_paragraph(soup: BeautifulSoup, min_len: int = 120) -> str | None:
             continue
         t = clean(p.get_text(" "))
         if len(t) >= min_len and RESEARCHY.search(t) and not JUNK.search(t):
-            return t[:1200]
+            return _trim_sentences(t, 1200)
     if meta and meta.get("content") and len(meta["content"]) >= 60:
         return clean(meta["content"])
     return None
@@ -266,12 +275,71 @@ def openalex(path: str, params: dict, cache_name: str) -> dict:
     return json.loads(fetch(url, cache_name=cache_name, delay=0.2))
 
 
-def openalex_author(name: str, netid: str) -> dict | None:
+def _name_key(name: str) -> tuple[str, str] | None:
+    """(first, last) name tokens with accents, punctuation and hyphens removed."""
+    name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    name = re.sub(r"[\u2010-\u2015-]", "", name)
+    tokens = [t for t in re.findall(r"[a-z]+", name) if len(t) > 1]
+    return (tokens[0], tokens[-1]) if len(tokens) >= 2 else None
+
+
+_INDEX: dict | None = None
+CS_FIELDS = {"Computer Science", "Engineering", "Mathematics", "Decision Sciences"}
+
+
+def uiuc_author_index() -> dict:
+    """Every OpenAlex author whose last known institution is UIUC, keyed by (first, last) name.
+
+    Listing with a filter costs a tenth of a name search, so downloading the
+    whole UIUC list once (about 80 pages) is far cheaper than searching each name.
+    Without an API key OpenAlex serves at most 10,000 results per query, so the
+    list is fetched in works-count ranges that each stay under that cap.
+    """
+    global _INDEX
+    if _INDEX is not None:
+        return _INDEX
+    index: dict = {}
+    for wc in ("10-25", "26-40", ">40"):
+        page = 1
+        while True:
+            res = openalex("authors", {"filter": f"last_known_institutions.id:{UIUC_OPENALEX_ID},works_count:{wc}",
+                                       "per_page": 200, "page": page,
+                                       "select": "id,display_name,display_name_alternatives,works_count,topics"},
+                           cache_name=f"oa_uiuc_authors_{wc.replace('>', 'gt')}_p{page:03d}.json")
+            results = res.get("results", [])
+            for a in results:
+                for alt in {a["display_name"], *(a.get("display_name_alternatives") or [])}:
+                    key = _name_key(alt)
+                    if key:
+                        index.setdefault(key, {})[a["id"]] = a
+            if len(results) < 200 or page * 200 >= 10000:
+                break
+            page += 1
+    _INDEX = {k: list(v.values()) for k, v in index.items()}
+    return _INDEX
+
+
+def _cs_share(author: dict) -> float:
+    topics = author.get("topics") or []
+    total = sum(t.get("count", 0) for t in topics) or 1
+    return sum(t.get("count", 0) for t in topics if (t.get("field") or {}).get("display_name") in CS_FIELDS) / total
+
+
+def openalex_author(name: str, netid: str, pinned_id: str | None = None) -> dict | None:
+    if pinned_id:  # set by a human reviewer in data/overrides.json
+        short = pinned_id.rsplit("/", 1)[-1]
+        return openalex(f"authors/{short}", {"select": "id,display_name,works_count,topics"},
+                        cache_name=f"oa_author_pinned_{short}.json")
+    candidates = uiuc_author_index().get(_name_key(name) or ("", ""), [])
+    if candidates:
+        # Several UIUC people can share a name; prefer the one who publishes in computing.
+        return max(candidates, key=lambda a: (_cs_share(a) >= 0.5, a.get("works_count", 0)))
+    # Fall back to a (more expensive) name search, e.g. when the profile name differs from OpenAlex's.
     for flt in (f"last_known_institutions.id:{UIUC_OPENALEX_ID}", f"affiliations.institution.id:{UIUC_OPENALEX_ID}"):
         res = openalex("authors", {"search": name, "filter": flt, "per_page": 5,
                                    "select": "id,display_name,works_count,topics"},
                        cache_name=f"oa_author_{netid}_{flt.split('.')[0]}.json")
-        results = sorted(res.get("results", []), key=lambda a: a.get("works_count", 0), reverse=True)
+        results = sorted(res.get("results", []), key=lambda a: (_cs_share(a) >= 0.5, a.get("works_count", 0)), reverse=True)
         if results:
             return results[0]
     return None
@@ -285,7 +353,7 @@ def openalex_recent_works(author_id: str, netid: str, n: int = 8) -> list[dict]:
                                        "from_publication_date:2022-01-01",
                              "sort": "publication_date:desc", "per_page": 25,
                              "select": "id,title,publication_year,doi,type,primary_location,authorships"},
-                   cache_name=f"oa_works_uiuc_{netid}.json")
+                   cache_name=f"oa_works_uiuc_{short}.json")
     works, seen = [], set()
     for w in res.get("results", []):
         title = clean(w.get("title") or "")
@@ -309,7 +377,9 @@ def openalex_recent_works(author_id: str, netid: str, n: int = 8) -> list[dict]:
     return works
 
 
-def build_record(netid: str, area: str, starter: bool, n_papers: int) -> dict:
+def build_record(netid: str, area: str, starter: bool, n_papers: int, override: dict | None = None) -> dict:
+    override = override or {}
+    excluded = [t.lower() for t in override.get("exclude_titles", [])]
     rec = parse_profile(netid, fetch(PROFILE_URL.format(netid=netid), cache_name=f"profile_{netid}.html"))
     rec["area"] = area
     rec["starter"] = starter
@@ -317,12 +387,15 @@ def build_record(netid: str, area: str, starter: bool, n_papers: int) -> dict:
     rec["research_interests"] = [{"text": t, "source": rec["profile_url"]} for t in rec["research_interests"]]
 
     # Papers: recent papers listed on the Illinois profile first, then OpenAlex.
-    papers = [p for p in rec["publications"] if (p["year"] or 0) >= 2022]
-    author = openalex_author(rec["name"], netid)
+    def keep(p: dict) -> bool:
+        return not any(x in p["title"].lower() for x in excluded)
+
+    papers = [p for p in rec["publications"] if (p["year"] or 0) >= 2022 and keep(p)]
+    author = None if override.get("openalex_id") == "none" else openalex_author(rec["name"], netid, override.get("openalex_id"))
     rec["openalex_id"] = author["id"] if author else None
     if author and len(papers) < n_papers:
         have = {p["title"].lower() for p in papers}
-        papers += [w for w in openalex_recent_works(author["id"], netid) if w["title"].lower() not in have]
+        papers += [w for w in openalex_recent_works(author["id"], netid) if w["title"].lower() not in have and keep(w)]
     papers.sort(key=lambda p: p["year"] or 0, reverse=True)
     rec["publications"] = papers[:n_papers]
 
@@ -386,9 +459,10 @@ def main() -> int:
         for netid in netids:
             if args.starter_only and netid not in starter:
                 continue
-            rec = build_record(netid, area, netid in starter, args.papers)
-            for key, value in overrides.get(netid, {}).items():
-                if key != "reason":
+            ov = overrides.get(netid, {})
+            rec = build_record(netid, area, netid in starter, args.papers, ov)
+            for key, value in ov.items():
+                if key not in {"reason", "exclude_titles", "openalex_id"}:
                     rec[key] = value
             out.append(rec)
             print(f"{area[:28]:28s} {rec['name'][:26]:26s} int={len(rec['research_interests'])} "

@@ -46,15 +46,15 @@ python -m labcompass "I want to repair machine-checked proofs when software chan
 ```
 
 ```
-1. Talia Ringer (Programming Languages / Formal Methods / Software Engineering)  score=8.734
+1. Talia Ringer (Programming Languages / Formal Methods / Software Engineering)  score=11.44
      Publication: Proof Repair and (Co)algebra Equivalences
      source: https://arxiv.org/pdf/2610.36669
      profile: https://siebelschool.illinois.edu/about/people/department-faculty/tringer
-2. Lingming Zhang (Programming Languages / Formal Methods / Software Engineering)  score=7.1876
+2. Lingming Zhang (Programming Languages / Formal Methods / Software Engineering)  score=10.1832
      Publication: A Survey of LLM-based Software Repair: Taxonomies, Design Paradigms, and Applications
      source: https://doi.org/10.1145/3845995
      profile: https://siebelschool.illinois.edu/about/people/department-faculty/lingming
-3. Madhusudan Parthasarathy (Programming Languages / Formal Methods / Software Engineering)  score=5.2787
+3. Madhusudan Parthasarathy (Programming Languages / Formal Methods / Software Engineering)  score=7.3754
      Research interest (Illinois profile): Reasoning with heaps in software verification (Natural proofs,
      Strand, separation logic);
      source: https://siebelschool.illinois.edu/about/people/department-faculty/madhu
@@ -67,7 +67,7 @@ From Python:
 from labcompass import search
 
 search("I want to repair machine-checked proofs when software changes")              # BM25
-# ['tringer', 'lingming', 'madhu', 'grosu', 'kcchang']
+# ['tringer', 'lingming', 'madhu', 'tyxu', 'meseguer']
 search("I want to repair machine-checked proofs when software changes", method="hybrid")
 ```
 
@@ -77,25 +77,35 @@ Run the tests with `pytest`.
 
 ## Data
 
-`data/faculty.json` holds 30 faculty from the Illinois Siebel School of Computing and Data Science, six in each of five research areas:
+`data/faculty.json` holds all 124 research-track faculty in the Illinois Siebel School of Computing and Data Science (the 30 teaching and clinical faculty are left out, since their profiles rarely describe research an applicant could join). Each person is filed under one research area:
 
 | Area | Faculty |
 |---|---|
-| Programming Languages / Formal Methods / Software Engineering | Talia Ringer, Grigore Rosu, Lingming Zhang, Madhusudan Parthasarathy, Charith Mendis, Gagandeep Singh |
-| Data and Information Systems | ChengXiang Zhai, Kevin Chen-Chuan Chang, Yongjoo Park, Jimeng Sun, Hanghang Tong, Hari Sundaram |
-| Artificial Intelligence | Dilek Hakkani-Tür, Heng Ji, Shenlong Wang, Girish Chowdhary, Kris Hauser, Han Zhao |
-| Systems and Networking | Brighten Godfrey, Fan Lai, Francis Yan, Indranil Gupta, Tarek Abdelzaher, Elahe Soltanaghai |
-| Security and Privacy | Adam Bates, Dakshita Khurana, Bo Li, Gang Wang, Ling Ren, Matthew Caesar |
+| Artificial Intelligence | 32 |
+| Systems and Networking | 15 |
+| Programming Languages / Formal Methods / Software Engineering | 12 |
+| Compilers, Architecture, and Parallel Computing | 12 |
+| Interactive Computing | 11 |
+| Security and Privacy | 10 |
+| Data and Information Systems | 9 |
+| Theory and Algorithms | 9 |
+| Bioinformatics and Computational Biology | 5 |
+| Computers and Education | 5 |
+| Scientific Computing | 4 |
 
 Each record has the person's name, title, Illinois profile URL, research interests, biography, up to three recent papers (2022 or later) with years and links, lab name and description when one is linked, the profile email, and any instructions for prospective students found on their own website. **Every text field stores the URL it came from**, so each claim shown to an applicant can be traced to a source.
 
 Sources, in order of preference:
 
 1. **Illinois faculty profiles** ([department directory](https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty)): name, title, email, research interests, biography, links, and the publications some profiles list.
-2. **[OpenAlex](https://openalex.org)**: recent papers when the profile lists fewer than three since 2022. Only works where OpenAlex records this person with a UIUC affiliation are kept, because OpenAlex sometimes merges different people who share a common name. OpenAlex research topics are used only when a profile has neither research interests nor a biography.
+2. **[OpenAlex](https://openalex.org)**: recent papers when the profile lists fewer than three since 2022. People are matched by name against a one-time download of every OpenAlex author whose last known institution is UIUC; when several share a name, the one who publishes in computing wins. Only works where OpenAlex records this person with a UIUC affiliation are kept, because OpenAlex sometimes merges different people who share a common name. OpenAlex research topics are used only when a profile has neither research interests nor a biography. No API key is needed: the build stays inside OpenAlex's free daily allowance, and everything it fetches is cached.
 3. **Faculty and lab websites** linked from the profile: a short research summary, lab description, and prospective-student instructions.
 
-Of the 88 papers in the current file, 24 come from Illinois profiles and 64 from OpenAlex. 14 of the 30 faculty have published prospective-student instructions that we found.
+The current file has 357 papers (283 from OpenAlex, 64 from Illinois profiles, 10 from faculty websites or arXiv), 21 labs, and prospective-student instructions for 38 people.
+
+### Checking the records
+
+Every record was checked against its sources after scraping. The checks found and fixed people merged with someone else of the same name in OpenAlex, author lists parsed as paper titles, software releases listed as papers, website paragraphs that were news or alumni lists instead of research descriptions, and contact notes that were navigation links. Each correction is in `data/overrides.json` with its reason (84 people have at least one). Problems that could not be fixed from public sources are listed under `unresolved` in the same file; most are faculty whose profile and website say almost nothing about their research, so they rarely match a query.
 
 ### Rebuilding the dataset
 
@@ -104,8 +114,14 @@ python scripts/build_dataset.py              # uses data/selection.json, writes 
 python scripts/build_dataset.py --list-all   # summarize all department profiles to choose faculty
 ```
 
-- `data/selection.json` lists who is included, by area. Edit it to add or swap faculty.
-- `data/overrides.json` holds manual corrections from human review (for example, removing a website summary that scraped the wrong paragraph). Each override records its reason.
+```bash
+python scripts/make_selection.py             # regenerate data/selection.json from the directory summary
+python scripts/check_dataset.py              # flag records that most likely need a look
+python scripts/merge_reviews.py review.json  # validate proposed corrections and merge them into overrides
+```
+
+- `data/selection.json` lists who is included, by area.
+- `data/overrides.json` holds corrections from the record review: a field to replace, papers to exclude (`exclude_titles`, after which the build backfills the next paper), or the right OpenAlex author to use (`openalex_id`). Each override records its reason.
 - Fetched pages are cached in `data/cache/` (not committed).
 
 ## Ranking methods
@@ -149,6 +165,6 @@ tests/                     pytest suite
 
 ## Limitations
 
-- Coverage is 30 faculty in five areas, not the whole department.
+- Coverage is the 124 research-track faculty in the Siebel School; affiliate faculty in other departments are not included. About 20 records have very little descriptive text because their public profiles have little.
 - Profiles and websites change; `meta.retrieved` in `data/faculty.json` records when the data was collected. Check the linked sources before contacting anyone.
 - Prospective-student instructions are found with a simple text pattern. If none is shown, the person may still have instructions somewhere we did not look.
