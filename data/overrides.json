@@ -1,0 +1,9 @@
+{
+  "comment": "Manual corrections applied after scraping. Each entry replaces a field of one faculty record; 'reason' documents why.",
+  "overrides": {
+    "indy": {
+      "homepage_summary": null,
+      "reason": "Homepage scrape picked up an awards-ceremony note, not a research description."
+    }
+  }
+}

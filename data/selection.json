@@ -1,0 +1,11 @@
+{
+  "comment": "Faculty included in data/faculty.json, grouped by Siebel School research area. 'starter' marks the five weekend-demo profiles.",
+  "starter": ["tringer", "czhai", "dilek", "pbg", "batesa"],
+  "areas": {
+    "Programming Languages / Formal Methods / Software Engineering": ["tringer", "grosu", "lingming", "madhu", "charithm", "ggnds"],
+    "Data and Information Systems": ["czhai", "kcchang", "yongjoo", "jimeng", "htong", "hs1"],
+    "Artificial Intelligence": ["dilek", "hengji", "shenlong", "girishc", "kkhauser", "hanzhao"],
+    "Systems and Networking": ["pbg", "fanlai", "fyy", "indy", "zaher", "elahe"],
+    "Security and Privacy": ["batesa", "dakshita", "lbo", "gangw", "renling", "caesar"]
+  }
+}

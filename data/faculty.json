@@ -1,0 +1,2351 @@
+{
+  "meta": {
+    "description": "UIUC Siebel School faculty profiles for LabCompass. Every text field carries a source URL.",
+    "directory": "https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty",
+    "retrieved": "2026-11-21",
+    "n_faculty": 30,
+    "areas": [
+      "Programming Languages / Formal Methods / Software Engineering",
+      "Data and Information Systems",
+      "Artificial Intelligence",
+      "Systems and Networking",
+      "Security and Privacy"
+    ]
+  },
+  "faculty": [
+    {
+      "id": "tringer",
+      "name": "Talia Ringer",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer",
+      "links": [
+        {
+          "text": "Talia Ringer's GitHub",
+          "url": "https://github.com/tlringer"
+        },
+        {
+          "text": "Talia Ringer's website",
+          "url": "https://dependenttyp.es"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Formal Mathematics",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Dependent Type Theory",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Verification",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Interactive Theorem Proving",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Proof Automation",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Proof Engineering",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        }
+      ],
+      "research_areas": [
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [
+        {
+          "text": "How can we build a world in which programmers of all skill levels across all domains can prove the absence of costly or dangerous bugs in software systems---that is, formally verify them? A world in which mathematicians, both amateur and professional, can seamlessly collaborate with one another at a massive scale without compromising correctness? I am an Assistant Professor with the PL/FM/SE group at Illinois, and I like to build proof engineering technologies to make that world a reality. In so doing, I love to use the whole toolbox---everything from dependent type theory to program transformations to machine learning---all in service of real humans.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "Prior to Illinois, I earned my PhD in 2021 from the University of Washington, working with the wonderful PLSE group. Prior to graduate school, I earned my BS in Computer Science and Mathematics from the University of Maryland, then worked as a software engineer at Amazon for three years.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "I am extremely passionate about building a welcoming environment for students. I am founder and chair of the SIGPLAN long-term mentoring committee (called SIGPLAN-M), an international long-term cross-institutional mentoring program for aspiring and current programming languages researchers spanning dozens of countries and reaching hundreds of mentees around the world. I am also the founder and president of the Computing Connections Fellowship, a fellowship that provides institution-independent transitional funding for computer science Ph.D. students who need help escaping unhealthy environments.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "text": "I am openly bisexual and prefer they/them pronouns; I am always happy to talk to LGBTQ students. I am neurodivergent and happy to talk about my ADHD. I am also very open about my experiences with mental illness, and very happy to talk to anyone who needs an ear (though students should keep in mind that I am a mandatory reporter through Title IX).",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Proof Repair and (Co)algebra Equivalences",
+          "year": 2027,
+          "venue_citation": "E.G. Plante III, Eric Paul, Cosmo Viola, G.A. Kavvos, and Talia Ringer. Proof Repair and (Co)algebra Equivalences. POPL 2027. (Acceptance Rate: 18.46%)",
+          "url": "https://arxiv.org/pdf/2610.36669",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "title": "Cobblestone: Iterative Automation for Formal Verification",
+          "year": 2026,
+          "venue_citation": "Saketh Ram Kasibatla, Arpan Agarwal, Yuriy Brun, Sorin Lerner, Talia Ringer, and Emily First. \"Cobblestone: Iterative Automation for Formal Verification,\" (Research Track), Proceedings of the 48th IEEE/ACM International Conference on Software Engineering (ICSE), pp. 1-13, 2026. (Acceptance Rate: 21.8%)",
+          "url": "https://arxiv.org/abs/2410.19940",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        },
+        {
+          "title": "Proof Repair across Quotient Type Equivalences",
+          "year": 2025,
+          "venue_citation": "Cosmo Viola, Max Fan, and Talia Ringer. \"Proof Repair across Quotient Type Equivalences,\" Proceedings of the ACM on Programming Languages (PACMPL), Vol. 9, Issue: OOPSLA, Article No. 386, pp. 3177-3202, 2025.",
+          "url": "https://dependenttyp.es/pdf/quotients.pdf",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": true,
+      "openalex_id": "https://openalex.org/A5078343798",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "How can we build a world in which programmers of all skill levels across all domains can prove the absence of costly or dangerous bugs in software systems---that is, formally verify them? A world in which mathematicians, both amateur and professional, can seamlessly collaborate with one another at a massive scale without compromising correctness? I am an Assistant Professor with the PL/FM/SE group at Illinois, and I like to build proof engineering technologies to make that world a reality. In so doing, I love to use the whole toolbox---everything from dependent type theory to program transformations to machine learning ---all in service of real humans .",
+        "source": "https://dependenttyp.es"
+      },
+      "contact": {
+        "email": "tringer@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/tringer",
+        "instructions": null
+      }
+    },
+    {
+      "id": "grosu",
+      "name": "Grigore Rosu",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu",
+      "links": [
+        {
+          "text": "Personal webpage",
+          "url": "http://fsl.cs.illinois.edu/grosu"
+        },
+        {
+          "text": "Formal systems laboratory (research group)",
+          "url": "http://fsl.cs.illinois.edu"
+        },
+        {
+          "text": "Runtime Verification, Inc.",
+          "url": "http://runtimeverification.com"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Software and software related aspects.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Design, semantics and implementation of programming and specification languages.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Automated software engineering and formal methods, especially \"push-button\" techniques for certification, monitoring synthesis and modularization.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Automated reasoning about computer systems, applications of logics, Theorem proving. Algorithms, (co)algebra, category theory.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        }
+      ],
+      "research_areas": [
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [
+        {
+          "text": "Grigore Rosu does research in design, semantics and implementation of programming and specification languages, automated software engineering and formal methods, especially push-button techniques for certification, monitoring, synthesis and modularization, and in automated reasoning about computer systems, applications of logics, theorem proving, algorithms, (co)algebra, and category theory. He teaches classes on software engineering, programming languages, formal methods, and runtime verification. Before joining UIUC in 2002, he was a research scientist at NASA Ames. He obtained his Ph.D. at the University of California at San Diego in 2000 and his M.S. at the University of Bucharest, Romania, in 1996. Grigore was offered the CAREER award by the NSF in 2005, the outstanding junior award by the CS Department at UIUC in 2005, and the Dean's award for excellence in research by the College of Engineering at UIUC in 2014. He won the ASE IEEE/ACM most influential paper award in 2016 and the RV test of time award for papers published in 2001 that shaped the runtime verification field, and distinguished/best paper awards at ASE 2008, ASE 2016, OOPSLA 2016, ETAPS 2002. He was ranked a UIUC excellent teacher in Spring 2013, Fall 2012, Spring 2008 and Fall 2004.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Rosu is known for work in runtime verification, the K framework, matching logic, and automated coinduction.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Runtime verification was coined by Havelund and Rosu as the name of a workshop they started in 2001, aimed at addressing problems at the boundary between formal verification and testing. Since 2001, runtime verification (RV) has grown into an active and diverse community, with its own international conference. The underlying idea of RV is to verify a system while it executes, where the system is either instrumented or simulated in an environment in which efficient monitors are generated from specifications and checked against the running system. Combined with recovery when properties are violated, RV can be used as a scalable alternative to formal verification, yielding the same correctness guarantees but at a cost fraction. Runtime verification has got significant traction in the formal verification and software engineering communities, where major conferences include special tracks named Runtime Verification. Within the RV field, Rosu and his collaborators introduced several notions, seminal algorithms and techniques for parametric property monitoring, efficient monitor synthesis, runtime predictive analysis, as well as monitoring-oriented programming as a programming paradigm where a formal specification and an implementation form together a (runtime verified) system. In 2010, Rosu founded the company Runtime Verification, Inc. , as a vehicle to productize and commercialize RV technology to customers such as NASA, Boeing, Toyota, Denso, as well as emerging companies in the blockchain space such as Ethereum Foundation, IOHK, Tezos, Algorand, Maker, Gnosis, etc.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "The K framework was proposed by Rosu together with his FSL lab in 2003, as an executable semantic framework. Programming languages, type systems and formal analysis tools can be defined uniformly in the K framework , using configurations, computations and rewrite rules. The distinctive feature of K is that once a system is formalized as a K definition, all the tools needed for that system, from concrete execution engines (interpreters, virtual machines (VMs), compilers) to symbolic execution and formal verification tools, can and should be derived automatically or semi-automatically, correct-by-construction. The goal of K is to put an end to the adhoc language tool development. Several complete semantics of real-life programming languages, such as C , Java , JavaScript , Python , and the Ethereum Virtual Machine , have been formally defined in K.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Matching logic is a unifying logic for programming languages, specification, and verification. Matching logic is as expressive as first-order logic (FOL) plus induction, but it provides a compact notation that captures, as syntactic sugar, several logics and formalisms of critical importance such as: algebraic specification and initial algebra semantics, FOL with least fixed points , typed or untyped lambda-calculi, dependent type systems, separation logic with recursive predicates, rewriting logic, Hoare logic, temporal logics, dynamic logic, modal μ-calculus, and so on.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        },
+        {
+          "text": "Rosu proposed circular coinduction in his PhD thesis , as an automation of coinduction in the context of hidden logic. This was further generalized into a principle that unifies and automates proofs by both induction and coinduction, and has been implemented or incorporated in provers such as Coq, Isabelle/HOL, and CIRC .",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu"
+        }
+      ],
+      "lab": {
+        "name": "Formal systems laboratory (research group)",
+        "url": "http://fsl.cs.illinois.edu",
+        "description": "I work on programming language design and semantics, formal methods and verification, and on artificial intelligence and its applications to autogeneration of formally verified code from intent. I coined the field Runtime Verification in 2001 in a NASA workshop, and created the K framework in 2003 and its logical foundation, matching logic , from 2010 on. I lead the Formal Systems Laboratory (FSL), which I founded in 2002 when I joined Illinois from NASA. I founded the companies Runtime Verification , Pi Squared and Intent Computing. I am an IEEE Fellow and an AAAS Fellow .",
+        "source": "http://fsl.cs.illinois.edu"
+      },
+      "publications": [
+        {
+          "title": "Evaluating Exact Output and Checkpoint-State Prediction in Real Programs",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.11889",
+          "source": "https://openalex.org/W7221084539"
+        },
+        {
+          "title": "From Verification Failures to Reusable Guidance for Coding Agents",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2609.39022",
+          "source": "https://openalex.org/W7215061269"
+        },
+        {
+          "title": "A matching logic theory of multi-hole contexts",
+          "year": 2026,
+          "venue_citation": "Journal of Logical and Algebraic Methods in Programming",
+          "url": "https://doi.org/10.1016/j.jlamp.2026.101151",
+          "source": "https://openalex.org/W7171627721"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5053878331",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I work on programming language design and semantics, formal methods and verification, and on artificial intelligence and its applications to autogeneration of formally verified code from intent. I coined the field Runtime Verification in 2001 in a NASA workshop, and created the K framework in 2003 and its logical foundation, matching logic , from 2010 on. I lead the Formal Systems Laboratory (FSL), which I founded in 2002 when I joined Illinois from NASA. I founded the companies Runtime Verification , Pi Squared and Intent Computing. I am an IEEE Fellow and an AAAS Fellow .",
+        "source": "http://fsl.cs.illinois.edu/grosu"
+      },
+      "contact": {
+        "email": "grosu@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/grosu",
+        "instructions": {
+          "text": "Joining my group",
+          "url": "http://fsl.cs.illinois.edu/join-the-group.html",
+          "source": "http://fsl.cs.illinois.edu/grosu"
+        }
+      }
+    },
+    {
+      "id": "lingming",
+      "name": "Lingming Zhang",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/lingming",
+      "links": [
+        {
+          "text": "Lingming Zhang's Web Page",
+          "url": "http://lingming.cs.illinois.edu/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "AI for Systems and Security",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lingming"
+        },
+        {
+          "text": "Code LLMs and Agents",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lingming"
+        },
+        {
+          "text": "Software Engineering",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lingming"
+        }
+      ],
+      "research_areas": [
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "A Survey of LLM-based Software Repair: Taxonomies, Design Paradigms, and Applications",
+          "year": 2026,
+          "venue_citation": "ACM Transactions on Software Engineering and Methodology",
+          "url": "https://doi.org/10.1145/3845995",
+          "source": "https://openalex.org/W4416519743"
+        },
+        {
+          "title": "Copiloting the Copilots for Automated Program Repair",
+          "year": 2026,
+          "venue_citation": "Communications of the ACM",
+          "url": "https://doi.org/10.1145/3788082",
+          "source": "https://openalex.org/W7143534619"
+        },
+        {
+          "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+          "year": 2026,
+          "venue_citation": "ACM Transactions on Software Engineering and Methodology",
+          "url": "https://doi.org/10.1145/3796507",
+          "source": "https://openalex.org/W7133976416"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5043546718",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "Lingming Zhang 's main research interests lie in Software Engineering and Programming Languages, as well as their synergy with Machine Learning. His research has helped detect 1000+ critical bugs/vulnerabilities for open-source projects from Apache and GitHub , as well as software systems from eBay , Google , Meta/Facebook , Microsoft , NVIDIA , OctoML , Oracle , and Yahoo! . Recently, his group has built a number of pioneering techniques on LLM-based software testing, analysis, repair, and synthesis (including TitanFuzz , KNighter , AlphaRepair , ChatRepair , and Agentless ), with wide adoption in industry (e.g., by OpenAI , Meta , DeepSeek , and Moonshot AI ). His group has also released a series of open code LLMs (including StarCoder2 , Magicoder , SWE-RL , and Code World Model ), with millions of downloads worldwide. He is an ACM Distinguished Member , and a recipient of ACM SIGSOFT Early Career Researcher Award , NSF CAREER Award , UIUC Dean’s Award for Excellence in Research , multiple ACM SIGSOFT Distinguished Paper Awards , as well as research awards/grants from Alibaba , Amazon , Google , Kwai Inc , Meta/Facebook , NVIDIA , and Samsung . He currently serves as program co-c",
+        "source": "http://lingming.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "lingming@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/lingming",
+        "instructions": null
+      }
+    },
+    {
+      "id": "madhu",
+      "name": "Madhusudan Parthasarathy",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/madhu",
+      "links": [
+        {
+          "text": "Madhusudan Parthasarathy's home page",
+          "url": "http://www.cs.uiuc.edu/~madhu"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Reasoning with heaps in software verification (Natural proofs, Strand, separation logic);",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/madhu"
+        },
+        {
+          "text": "Software Verification; Reliable and secure software engineering; Security; Program Synthesis; Logic and Automata Theory.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/madhu"
+        }
+      ],
+      "research_areas": [
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Faithful Autoformalization of Natural Language Assertions",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2607.13303",
+          "source": "https://openalex.org/W7168870982"
+        },
+        {
+          "title": "Verification Modulo Tested Library Contracts",
+          "year": 2026,
+          "venue_citation": "Proceedings of the ACM on Programming Languages",
+          "url": "https://doi.org/10.1145/3808305",
+          "source": "https://openalex.org/W7163927339"
+        },
+        {
+          "title": "Synthesizing DSLs for Few-Shot Learning",
+          "year": 2025,
+          "venue_citation": "Proceedings of the ACM on Programming Languages",
+          "url": "https://doi.org/10.1145/3763073",
+          "source": "https://openalex.org/W4415004911"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5112870293",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "madhu@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/madhu",
+        "instructions": {
+          "text": "Note to prospective students I am actively looking for Ph.D. students in the following areas.",
+          "url": "http://www.cs.uiuc.edu/~madhu",
+          "source": "http://www.cs.uiuc.edu/~madhu"
+        }
+      }
+    },
+    {
+      "id": "charithm",
+      "name": "Charith Mendis",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/charithm",
+      "links": [
+        {
+          "text": "Charith Mendis's Web Page",
+          "url": "https://charithmendis.com"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Compilers",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/charithm"
+        },
+        {
+          "text": "Programming Languages",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/charithm"
+        },
+        {
+          "text": "Machine Learning for Program Optimization",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/charithm"
+        }
+      ],
+      "research_areas": [
+        "Compilers, Architecture, and Parallel Computing",
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions",
+          "year": 2026,
+          "venue_citation": "Proceedings of the ACM on Programming Languages",
+          "url": "https://doi.org/10.1145/3839457",
+          "source": "https://openalex.org/W4417098727"
+        },
+        {
+          "title": "MINISA: Minimal Instruction Set Architecture for Next-gen Reconfigurable Inference Accelerator",
+          "year": 2026,
+          "venue_citation": "IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)",
+          "url": "https://doi.org/10.1109/ispass69572.2026.00077",
+          "source": "https://openalex.org/W7162439296"
+        },
+        {
+          "title": "VTC: DNN Compilation with Virtual Tensors for Data Movement Elimination",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2604.09558",
+          "source": "https://openalex.org/W7154254978"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5034476447",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "Charith Mendis is an Assistant Professor in the Siebel School of Computing and Data Science at the University of Illinois at Urbana-Champaign . His broad research interests are at the intersection of compilers, programming languages and machine learning. He received his Ph.D. and Master’s from the Massachusetts Institute of Technology and his B.Sc. from the University of Moratuwa. He is the recipient of a DARPA Young Faculty Award (YFA) , DARPA Director’s Fellowship for an outstanding YFA project, an NSF CAREER Award , a Google ML and Systems Junior Faculty Award, Outstanding Advisor Award at UIUC, the William A. Martin Outstanding Master’s Thesis Award at MIT and the University Gold Medal for his B.Sc. He has won numerous paper awards including a Distinguished Paper Award at POPL , a Best Student Paper Award at the IEEE BigData conference, an Honorable Mention for the Best Artifact Award at SIGMOD , an Honorable Mention for the Distinguished Artifact Award at ISPASS, a Best Paper Award at ML for Systems workshop at ISCA and an IEEE Micro Top Picks Honorable Mention.",
+        "source": "https://charithmendis.com"
+      },
+      "contact": {
+        "email": "charithm@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/charithm",
+        "instructions": {
+          "text": "Prospective PhD students: First, you must apply and gain admission to the graduate program in Computer Science at UIUC. You should mention me as a potential advisor in your application as well as in your personal statement.",
+          "url": "https://charithmendis.com",
+          "source": "https://charithmendis.com"
+        }
+      }
+    },
+    {
+      "id": "ggnds",
+      "name": "Gagandeep Singh",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds",
+      "links": [
+        {
+          "text": "More about me here.",
+          "url": "https://ggndpsngh.github.io/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds"
+        },
+        {
+          "text": "Artificial Intelligence",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds"
+        },
+        {
+          "text": "Programming Languages",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Programming Languages / Formal Methods / Software Engineering"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Uncovering the Limits of Proof Sharing for Neural Networks",
+          "year": 2026,
+          "venue_citation": "Lecture notes in computer science",
+          "url": "https://doi.org/10.1007/978-3-032-40374-2_13",
+          "source": "https://openalex.org/W7203954807"
+        },
+        {
+          "title": "ARQ: A Mixed-Precision Quantization Framework for Accurate and Certifiably Robust DNNs",
+          "year": 2026,
+          "venue_citation": "Proceedings of the ACM on software engineering.",
+          "url": "https://doi.org/10.1145/3832266",
+          "source": "https://openalex.org/W4404348764"
+        },
+        {
+          "title": "Data Shifts Hurt CoT: A Theoretical Study",
+          "year": 2026,
+          "venue_citation": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2506.10647",
+          "source": "https://openalex.org/W4417354654"
+        }
+      ],
+      "area": "Programming Languages / Formal Methods / Software Engineering",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5100760604",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am an Assistant Professor in the Department of Computer Science at the University of Illinois Urbana-Champaign (UIUC), where I lead the FOrmally Certified Automation and Learning (FOCAL) Lab. Our group has a unique combination of expertise in machine learning, formal methods, mechanistic interpretability, and AI safety. We have been at the forefront of advancing Trustworthy AI, pioneering state-of-the-art methods for formal verification, synthesis, monitoring, and interpreting frontier AI systems . We have also made automated reasoning methods based on abstract interpretation for deterministic and probabilistic computations more scalable, precise, and easier to develop and use. Our group has received awards and fellowships from NSF , Amazon , Google , Qualcomm , Bloomberg , Anthropic , AMD , CapitalOne , and Open Philanthropy . Some of the topics (in no particular order) that we currently work on are",
+        "source": "https://ggndpsngh.github.io/"
+      },
+      "contact": {
+        "email": "ggnds@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/ggnds",
+        "instructions": {
+          "text": "For prospective PhD candidates : Please apply to the UIUC CS graduate program and mention my name. We are looking to hire at least one to start in Fall’26.",
+          "url": "https://ggndpsngh.github.io/",
+          "source": "https://ggndpsngh.github.io/"
+        }
+      }
+    },
+    {
+      "id": "czhai",
+      "name": "ChengXiang Zhai",
+      "title": "Donald Biggar Willett Professor in Engineering",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/czhai",
+      "links": [
+        {
+          "text": "Research Group website",
+          "url": "http://timan.cs.illinois.edu/ir "
+        },
+        {
+          "text": "Faculty home page",
+          "url": "http://czhai.cs.illinois.edu/\n\n"
+        }
+      ],
+      "research_interests": [],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Bioinformatics and Computational Biology",
+        "Computers and Education",
+        "Data and Information Systems"
+      ],
+      "biography": [],
+      "lab": {
+        "name": "Research Group website",
+        "url": "http://timan.cs.illinois.edu/ir ",
+        "description": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning. We are especially interested in developing formal models, general intelligent algorithms, and general tools that can be used to support many different applications as well as using them to build innovative useful application systems in specific domains such as healthcare, medicine, online learning, and scientific discovery. We emphasize optimization of human-AI collaboration and maximization of the combined intelligence of humans and AI systems. To this end, we study how to mathematically model and simulate users, which is required for both evaluating and training interactive intelligent systems. Leveraging user modeling and simulation, we study how to optimize sequential decisions for an intelligent agent to interact with users to support their tasks in a personalized manner while minimizing a user's overall effort. To enable explainable AI (XAI) and trustworthy AI, we are also interested in studying human-like natural language processing techniques, especially neuro-symbolic models. We apply general models and algorithms to develop spec",
+        "source": "http://timan.cs.illinois.edu/ir "
+      },
+      "publications": [
+        {
+          "title": "Do AI Scientists Know What's New?",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.36511",
+          "source": "https://openalex.org/W7224131948"
+        },
+        {
+          "title": "Memory Tax: Dissecting the Net Value of Agent Memory",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.34073",
+          "source": "https://openalex.org/W7224013415"
+        },
+        {
+          "title": "Competence-Based Evaluation of Logical Reasoning in Large Language Models",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.22894",
+          "source": "https://openalex.org/W7222926448"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": true,
+      "openalex_id": "https://openalex.org/A5028518494",
+      "openalex_topics": [
+        {
+          "text": "Information Retrieval and Search Behavior",
+          "source": "https://openalex.org/A5028518494"
+        },
+        {
+          "text": "Topic Modeling",
+          "source": "https://openalex.org/A5028518494"
+        },
+        {
+          "text": "Recommender Systems and Techniques",
+          "source": "https://openalex.org/A5028518494"
+        },
+        {
+          "text": "Natural Language Processing Techniques",
+          "source": "https://openalex.org/A5028518494"
+        },
+        {
+          "text": "Advanced Text Analysis Techniques",
+          "source": "https://openalex.org/A5028518494"
+        }
+      ],
+      "homepage_summary": {
+        "text": "Our research uses techniques from multiple fields, such as information retrieval, natural language processing, data mining, and machine learning. We are especially interested in developing formal models, general intelligent algorithms, and general tools that can be used to support many different applications as well as using them to build innovative useful application systems in specific domains such as healthcare, medicine, online learning, and scientific discovery. We emphasize optimization of human-AI collaboration and maximization of the combined intelligence of humans and AI systems. To this end, we study how to mathematically model and simulate users, which is required for both evaluating and training interactive intelligent systems. Leveraging user modeling and simulation, we study how to optimize sequential decisions for an intelligent agent to interact with users to support their tasks in a personalized manner while minimizing a user's overall effort. To enable explainable AI (XAI) and trustworthy AI, we are also interested in studying human-like natural language processing techniques, especially neuro-symbolic models. We apply general models and algorithms to develop spec",
+        "source": "http://timan.cs.illinois.edu/ir "
+      },
+      "contact": {
+        "email": "czhai@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/czhai",
+        "instructions": null
+      }
+    },
+    {
+      "id": "kcchang",
+      "name": "Kevin Chenchuan Chang",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang",
+      "links": [
+        {
+          "text": "Kevin Chen-Chuan Chang @ DBLP",
+          "url": "https://dblp.org/pid/c/KCCChang.html"
+        },
+        {
+          "text": "Kevin Chen-Chuan Chang @ Google Scholar",
+          "url": "https://scholar.google.com/citations?user=sugWZ6MAAAAJ&hl=en"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Natural language processing, data mining, data management, and information retrieval with machine learning techniques, with emphasis on the application areas of Web and social media-based knowledge acquisition and organization across structured and unstructured data.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data and Information Systems"
+      ],
+      "biography": [
+        {
+          "text": "Kevin Chen-Chuan Chang is a Professor in Computer Science, University of Illinois at Urbana-Champaign. He received a BS from National Taiwan University and PhD from Stanford University in Electrical Engineering. His research addresses large-scale information access and knowledge acquisition, for search, mining, and integration across structured and unstructured big data, with current focuses on Web search/mining and social media analytics. He received ICDE 10-Year Test of Time Award in 2022 and Best Paper Selection/Awards in VLDB 2000 and 2013 and ASONAM 2019, NSF CAREER Award in 2002, NCSA Faculty Fellow Award in 2003, IBM Faculty Awards in 2004 and 2005, Academy for Entrepreneurial Leadership Faculty Fellow Award in 2008, and the Incomplete List of Excellent Teachers at University of Illinois in 2001, 2004, 2005, 2006, 2010, 2011, 2019, 2022, 2023. He is passionate to bring research results to the real world and, with his students, co-founded Cazoodle, a startup from the University of Illinois, and developed GrantForward.com funding discovery and dissemination service, a vertical search engine integrating 20,000 sources, subscribed by 200+ institutions including Harvard, Stanford, Yale, Cornell University, University of California, CMU, Mayo Clinic, and National Institutes of Health.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Are Large Pre-Trained Language Models Leaking Your Personal Information?",
+          "year": 2022,
+          "venue_citation": "Are Large Pre-Trained Language Models Leaking Your Personal Information?. Jie Huang, Hanyin Shao, Kevin Chen-Chuan Chang. In Findings of the Association for Computational Linguistics: EMNLP 2022, Abu Dhabi, United Arab Emirates, December 7-11, 2022, 2022.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang"
+        },
+        {
+          "title": "Coordinated Topic Modeling",
+          "year": 2022,
+          "venue_citation": "Coordinated Topic Modeling. Pritom Saha Akash, Jie Huang, Kevin Chen-Chuan Chang. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, EMNLP 2022, Abu Dhabi, United Arab Emirates, December 7-11, 2022, 2022.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang"
+        },
+        {
+          "title": "DEER: Descriptive Knowledge Graph for Explaining Entity Relationships",
+          "year": 2022,
+          "venue_citation": "DEER: Descriptive Knowledge Graph for Explaining Entity Relationships. Jie Huang, Kerui Zhu, Kevin Chen-Chuan Chang, Jinjun Xiong, Wen-Mei Hwu. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, EMNLP 2022, Abu Dhabi, United Arab Emirates, December 7-11, 2022, 2022.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5101880377",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "kcchang@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/kcchang",
+        "instructions": null
+      }
+    },
+    {
+      "id": "yongjoo",
+      "name": "Yongjoo Park",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo",
+      "links": [
+        {
+          "text": "Yongjoo's personal website",
+          "url": "https://yongjoopark.com"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Systems for analytics and machine learning",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        },
+        {
+          "text": "A.I. Data-intensive Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        }
+      ],
+      "research_areas": [
+        "Data and Information Systems",
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "Yongjoo Park is an Assistant Professor in the Department of Computer Science at the University of Illinois at Urbana-Champaign. At UIUC, he is part of Data and Information Systems (DAIS) Research Lab. Also, Yongjoo is a co-founder and Chief Scientist of Keebo, Inc., a start-up company he co-founded based on his Ph.D. research. Yongjoo's research interest is in building intelligent data-intensive systems using statistical and Artificial Intelligence techniques. Yongjoo obtained a Ph.D. in Computer Science and Engineering from the University of Michigan, Ann Arbor in 2017. His dissertation received the 2018 SIGMOD Jim Gray Dissertation runner-up award.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "MojoFrame: Dataframe Library in Mojo Language",
+          "year": 2026,
+          "venue_citation": "Shengya Huang, Zhaoheng Li, Derek Werner, and Yongjoo Park. “MojoFrame: Dataframe Library in Mojo Language.” ICDE’26: IEEE 40th International Conference on Data Engineering, 2026, accepted for publication. (Acceptance Rate: N/A)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        },
+        {
+          "title": "QStore: Quantization-Aware Compressed Model Storage",
+          "year": 2025,
+          "venue_citation": "Raunak Shah, Zhaoheng Li, and Yongjoo Park. “QStore: Quantization-Aware Compressed Model Storage.” Proceedings of the VLDB Endowment, vol. 19, no. 3, pp. 388-398, 2025. (Acceptance Rate: Not Available)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        },
+        {
+          "title": "Cache-of-Thought: Master-Apprentice Framework for Cost-Effective Vision Language Model Inference",
+          "year": 2025,
+          "venue_citation": "Mingyuan Wu, Jize Jiang, Haozhen Zheng, Meitang Li, Zhaoheng Li, Beitong Tian, Bo Chen, Yongjoo Park, Minjia Zhang, ChengXiang Zhai, and Klara Nahrstedt. “Cache-of-Thought: Master-Apprentice Framework for Cost-Effective Vision Language Model Inference.” EMNLP’25: Conference on Empirical Methods in Natural Language Processing, 2025, pp. 1895-1909. (Acceptance Rate: 22.16%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5023168280",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "RESEARCH I build systems for AI . I also study a few core database topics. Serverless AI: Checkpointing and Agents Kishu achieves World’s First Undoable Jupyter with reliable/efficient checkpointing 🎤 Non-academic Presentations: [PyConUS’25] [JupyterCon’25] ✏️ Academic Publications: [DEEM’23] [VLDB’24] [SIGMOD’24 demo] [VLDB’25] [CHI’25] [CHI’25 short] [SIGMOD’25 demo] 🚀 Kishu is now open-sourced on GitHub Kishuboard: offers Git-like versioning in the code+data space. Efficient RAG: VectorDB and LLM Inference The CARE (CAusal-RElational data system) project develops a scalable system for reasoning with structured and unstructured data with end-to-end optimization: Analytics and LLM Inference: [VLDB'26] [ICDE'26] Vector Database: [VLDB'25] In-Storage Computing: [ISCA'25] [ISPASS'25] Core database topics AirDB aims to allow transactions directly on storage layer (without servers). AirIndex optimizes the structures of indexes automatically, considering system performance like latency, bandwidth, etc. [SIGMOD’24] DeepOLA aims to offer progressive analytics (or Online Aggregation ) to continuous data exploration frequently observed with Pandas-like libraries. [SIGMOD’23]",
+        "source": "https://yongjoopark.com"
+      },
+      "contact": {
+        "email": "yongjoo@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/yongjoo",
+        "instructions": {
+          "text": "Prospective PhD Students: Every year, I recruit one or two new PhD students. If you are interested in working with me, please indicate in your application or send me an email (to my Illinois address).",
+          "url": "https://yongjoopark.com",
+          "source": "https://yongjoopark.com"
+        }
+      }
+    },
+    {
+      "id": "jimeng",
+      "name": "Jimeng Sun",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/jimeng",
+      "links": [
+        {
+          "text": "Jimeng Sun's webpage.",
+          "url": "http://www.sunlab.org"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Data and Information Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/jimeng"
+        },
+        {
+          "text": "Bioinformatics and Computational Biology",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/jimeng"
+        },
+        {
+          "text": "Artificial Intelligence",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/jimeng"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Bioinformatics and Computational Biology",
+        "Data and Information Systems"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Learning Probabilistic Compositional Representation of Crystalline Materials",
+          "year": 2026,
+          "venue_citation": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+          "url": "https://doi.org/10.1145/3770855.3818922",
+          "source": "https://openalex.org/W7196949258"
+        },
+        {
+          "title": "Benchmarking and developing large language models using one million clinical trials",
+          "year": 2026,
+          "venue_citation": "npj Digital Medicine",
+          "url": "https://doi.org/10.1038/s41746-026-02933-7",
+          "source": "https://openalex.org/W7172028371"
+        },
+        {
+          "title": "Tutorial: guidance on the use of large language models for medical research",
+          "year": 2026,
+          "venue_citation": "Nature Protocols",
+          "url": "https://doi.org/10.1038/s41596-026-01408-z",
+          "source": "https://openalex.org/W7170563230"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5084279065",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "Led by Prof. Jimeng Sun, we build AI methods, open-source tools and real-world systems that help clinicians care for patients and help researchers bring new treatments to patients faster.",
+        "source": "http://www.sunlab.org"
+      },
+      "contact": {
+        "email": "jimeng@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/jimeng",
+        "instructions": {
+          "text": "Prospective PhD and MS students The best way to start is to contribute to PyHealth, our open-source toolkit: pick an issue, open a pull request, then email Prof. Sun with a link to your work.",
+          "url": "http://www.sunlab.org",
+          "source": "http://www.sunlab.org"
+        }
+      }
+    },
+    {
+      "id": "htong",
+      "name": "Hanghang Tong",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/htong",
+      "links": [
+        {
+          "text": "Hanghang Tong's homepage.",
+          "url": "http://tonghanghang.org/"
+        },
+        {
+          "text": "Hanghang Tong's Google Scholar.",
+          "url": "https://scholar.google.com/citations?user=RaINcuUAAAAJ&hl=en"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Large scale data mining and machine learning, especially for graph and multimedia data with applications to social networks analysis, healthcare, cyber-security and e-commerce.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/htong"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data and Information Systems"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
+          "year": 2026,
+          "venue_citation": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2601.12538",
+          "source": "https://openalex.org/W7125263063"
+        },
+        {
+          "title": "From Images to Signals: Are Large Vision Models Useful for Time Series Analysis?",
+          "year": 2026,
+          "venue_citation": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2505.24030",
+          "source": "https://openalex.org/W4414855905"
+        },
+        {
+          "title": "SCOUT: Coupling-Free Bounds for Trillion-Scale Top-k Retrieval in Sparse Tensor Factorization",
+          "year": 2026,
+          "venue_citation": "Proceedings of the ACM on Management of Data",
+          "url": "https://doi.org/10.1145/3837123",
+          "source": "https://openalex.org/W7214795440"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5068043486",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "The main focus of IDEA Lab@UIUC lies in large scale data mining, machine learning and AI, especially for graph and multimedia data with applications to social networks analysis, healthcare, cyber-security, cyber-physical systems, agriculture and e-commerce.",
+        "source": "http://tonghanghang.org/"
+      },
+      "contact": {
+        "email": "htong@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/htong",
+        "instructions": null
+      }
+    },
+    {
+      "id": "hs1",
+      "name": "Hari Sundaram",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1",
+      "links": [
+        {
+          "text": "please visit my web page",
+          "url": "http://sundaram.cs.illinois.edu"
+        }
+      ],
+      "research_interests": [],
+      "research_areas": [
+        "Data and Information Systems",
+        "Interactive Computing"
+      ],
+      "biography": [
+        {
+          "text": "Sundaram received his Ph.D. in Electrical Engineering at Columbia University (2002) under Shih-Fu Chang's supervision. After his Ph.D., he was recruited by Arizona State University to help co-found (along with Thanassis Rikakis) the School of Arts, Media and Engineering (AME). AME is a transdisciplinary school that emphasizes scholarship and pedagogy with roots in the arts, design, and engineering. He served as Associate Director for AME (2009-12). He joined the University of Illinois in 2014 as an Associate Professor with a joint appointment between the departments of Computer Science and the Charles H. Sandage Department of Advertising. He received the Eliahu Jury award for best dissertation (2002), IBM faculty awards (2007, 2008), and several best-paper awards and best-paper runner-up honors from IEEE and ACM conferences. He was elected as ACM distinguished scientist in 2019 and IEEE senior member in 2019.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1"
+        },
+        {
+          "text": "Sundaram's research spans applied machine learning, network science, and human-computer interaction. He develops algorithms and builds systems that help individuals to understand and to act. Constraining system and algorithm design to account for human cognition limits is a central thread in his research. Among his major contributions in Multimedia Computing include a feedback-control algorithm for a ground-breaking, real-time mixed-reality system for stroke patient rehabilitation, which aimed to help stroke survivors re-learn how to reach and grasp objects. Other major contributions within Network Science include algorithms for identifying homogenous communities within large heterogeneous networks, detecting collective behavior, and efficient sampling of large graphs.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1"
+        },
+        {
+          "text": "Sundaram’s current focus is motivated by the need to solve large-scale collective-action problems (e.g., public health; climate change). Collective-action problems require us to confront a fundamental tension: How do we reconcile an individual’s desire for agency and choice in what they do with the greater common good? Computer Science can facilitate a scaling effect on theories of collective action. He develops algorithms for robust inference of behavior, including systemic bias, designs mechanisms to improve social-welfare, designs algorithms for synthesis of messages, and develops computational infrastructure to enable large-scale field experiments.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "You Can't Have It Both Ways: Concept Entanglement Limits Diffusion Model Unlearning",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2609.34137",
+          "source": "https://openalex.org/W7214778674"
+        },
+        {
+          "title": "Auctioning Attention on Social Networks",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2608.06665",
+          "source": "https://openalex.org/W7201876390"
+        },
+        {
+          "title": "Understanding Semantic IDs: From Item Representation to Item Selection in Generative Recommendation",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2607.24995",
+          "source": "https://openalex.org/W7171681072"
+        }
+      ],
+      "area": "Data and Information Systems",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5018532037",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am a Professor in the Siebel School of Computing and Data Science at the University of Illinois Urbana-Champaign with affiliate appointments in the Charles H. Sandage Department of Advertising , the Institute for Communication Research and the Center for Social & Behavioral Science . My research is motivated by a simple question: How can we design computational systems that empower individuals to make better decisions? A person can choose well only when they can see what a choice will entail, yet the consequences of a choice are rarely visible at the moment of choosing. Thus I want to explain decisions so that the cause and effect behind them is clear, together with how certain we are of it. For example, a person could see what choosing a different major, or continuing to live in a polluted city, would mean for their life. The decisions we study are made not only by people but also by AI systems and institutions. Through our research, we aim to shape the products people rely on and the policies institutions set. My group Crowd Dynamics Lab develops innovative algorithms, builds systems and performs experiments, and the lab's research spans four areas. In Causal Inference , we dis",
+        "source": "http://sundaram.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "hs1@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hs1",
+        "instructions": {
+          "text": "Prospective Students: If you are interested in working in my group, read this first and follow the response link there.",
+          "url": "http://sundaram.cs.illinois.edu",
+          "source": "http://sundaram.cs.illinois.edu"
+        }
+      }
+    },
+    {
+      "id": "dilek",
+      "name": "Dilek Hakkani-Tur",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek",
+      "links": [
+        {
+          "text": "LinkedIn",
+          "url": "https://www.linkedin.com/in/dilek-hakkani-tur-9517543/"
+        },
+        {
+          "text": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=GMcL_9kAAAAJ&hl=en\n"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Machine Learning",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "Conversational AI",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "Speech and Language Processing",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "Large Language Models",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "Dialogue Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data and Information Systems"
+      ],
+      "biography": [
+        {
+          "text": "Dilek Hakkani-Tür is a Professor of Computer Science at Univ. of Illinois at Urbana-Champaign and an Amazon Scholar (at Amazon Health Science). More recently, she worked as a senior principal scientist at Amazon Alexa AI focusing on enabling natural dialogues with machines (2018-2023). Prior to that, she was leading a dialogue research team at Google Research (2016-2018), a principal researcher at Microsoft Research (2010-2016), International Computer Science Institute (ICSI, 2006-2010) and AT&T Labs-Research (2001-2005). She received her BSc degree from Middle East Technical Univ, in 1994, and MSc and PhD degrees from Bilkent Univ., Department of Computer Engineering, in 1996 and 2000, respectively.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "Her research interests include conversational AI, natural language and speech processing, spoken dialogue systems, and machine learning for language processing. She has over 80 patents that were granted and co-authored more than 300 papers in these areas. She also received several best paper awards for publications she co-authored on conversational systems, including her earlier work on active learning for dialogue systems, from IEEE Signal Processing Society, ISCA and EURASIP.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        },
+        {
+          "text": "She served as an associate editor for IEEE Transactions on Audio, Speech and Language Processing (2005-2008), a member of the IEEE Speech and Language Technical Committee (2009-2014), area editor for speech and language processing for Elsevier's Digital Signal Processing Journal and IEEE Signal Processing Letters (2011-2013), and served on the ISCA Advisory Council (2015-2019). She also served as the Editor-in-Chief of the IEEE/ACM Transactions on Audio, Speech and Language Processing (2019-2021), and an IEEE Distinguished Industry Speaker (2021). Currently, she serves as the SigDial President, NAACL Board member and co-Editor-in-Chief of Transactions of ACL. She is a fellow of the IEEE (2014), ISCA (2014), and ACL (2024).",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "PersEvalBench: Can LLM Evaluators Judge Contextually Appropriate Use of Persona Information?",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.19314",
+          "source": "https://openalex.org/W7221979846"
+        },
+        {
+          "title": "PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems",
+          "year": 2026,
+          "venue_citation": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "url": "https://doi.org/10.18653/2026.emnlp-main.385",
+          "source": "https://openalex.org/W7165651916"
+        },
+        {
+          "title": "Drift No More? Context Equilibria in Multi-Turn LLM Interactions",
+          "year": 2025,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2510.07777",
+          "source": "https://openalex.org/W4416716576"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": true,
+      "openalex_id": "https://openalex.org/A5068709817",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "dilek@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/dilek",
+        "instructions": null
+      }
+    },
+    {
+      "id": "hengji",
+      "name": "Heng Ji",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/hengji",
+      "links": [
+        {
+          "text": "Heng Ji's Website",
+          "url": "http://blender.cs.illinois.edu/hengji.html"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Natural Language Processing and its connections with Data Mining, Social Science and Vision.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hengji"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data and Information Systems"
+      ],
+      "biography": [
+        {
+          "text": "Heng Ji is a professor at Computer Science Department, and an affiliated faculty member at Electrical and Computer Engineering Department and Coordinated Science Laboratory of University of Illinois Urbana-Champaign. She is an Amazon Scholar. She is the Founding Director of Amazon-Illinois Center on AI for Interactive Conversational Experiences (AICE). She received her B.A. and M. A. in Computational Linguistics from Tsinghua University, and her M.S. and Ph.D. in Computer Science from New York University. Her research interests focus on Natural Language Processing, especially on Multimedia Multilingual Information Extraction, Knowledge-enhanced Large Language Models and Vision-Language Models. She was selected as a \"Young Scientist\" by the World Laureates Association in 2023 and 2024. She was selected as \"Young Scientist\" and a member of the Global Future Council on the Future of Computing by the World Economic Forum in 2016 and 2017. She was named as part of Women Leaders of Conversational AI (Class of 2023) by Project Voice. The other awards she received include two Outstanding Paper Awards at NAACL2024, \"AI's 10 to Watch\" Award by IEEE Intelligent Systems in 2013, NSF CAREER award in 2009, PACLIC2012 Best paper runner-up, \"Best of ICDM2013\" paper award, \"Best of SDM2013\" paper award, ACL2018 Best Demo paper nomination, ACL2020 Best Demo Paper Award, NAACL2021 Best Demo Paper Award, Google Research Award in 2009 and 2014, IBM Watson Faculty Award in 2012 and 2014 and Bosch Research Award in 2014-2018. She was invited to testify to the U.S. House Cybersecurity, Data Analytics, & IT Committee as an AI expert in 2023. She was selected to participate in DARPA AI Forward in 2023. She was invited by the Secretary of the U.S. Air Force and AFRL to join Air Force Data Analytics Expert Panel to inform the Air Force Strategy 2030, and invited to speak at the Federal Information Integrity R&D Interagency Working Group (IIRD IWG) briefing in 2023. She is the lead of many multi-institution projects and tasks, including the U.S. ARL projects on information fusion and knowledge networks construction, DARPA ECOLE MIRACLE team, DARPA KAIROS RESIN team and DARPA DEFT Tinker Bell team. She has coordinated the NIST TAC Knowledge Base Population task 2010-2020. She was the associate editor for IEEE/ACM Transaction on Audio, Speech, and Language Processing, and served as the Program Committee Co-Chair of many conferences including NAACL-HLT2018 and AACL-IJCNLP2022. She was elected as the North American Chapter of the Association for Computational Linguistics (NAACL) secretary 2020-2023. Her research has been widely supported by the U.S. government agencies (DARPA, NSF, DoE, ARL, IARPA, AFRL, DHS) and industry (Amazon, Google, Bosch, IBM, Disney).",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hengji"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "LMBuild: Evaluating LLM Agents for Generating Buildable and Functional Structures",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.04292",
+          "source": "https://openalex.org/W7220677559"
+        },
+        {
+          "title": "Must Read: A Comprehensive Survey of Computational Persuasion",
+          "year": 2026,
+          "venue_citation": "ACM Computing Surveys",
+          "url": "https://doi.org/10.1145/3800687",
+          "source": "https://openalex.org/W4417517358"
+        },
+        {
+          "title": "Position:Agents should invoke external tools ONLY when epistemically necessary",
+          "year": 2026,
+          "venue_citation": "Edinburgh Research Explorer (University of Edinburgh)",
+          "url": "https://www.research.ed.ac.uk/en/publications/3292055e-ca30-49ea-a253-21f268e86970",
+          "source": "https://openalex.org/W7213573688"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5075033889",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "hengji@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hengji",
+        "instructions": {
+          "text": "Prospective PhD Students (Fall 2027): Yes, I expect to have quite a few PhD openings for Fall 2027. Due to the overwhelming volume of inquiries, I’m unfortunately unable to respond to individual emails.",
+          "url": "http://blender.cs.illinois.edu/hengji.html",
+          "source": "http://blender.cs.illinois.edu/hengji.html"
+        }
+      }
+    },
+    {
+      "id": "shenlong",
+      "name": "Shenlong Wang",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong",
+      "links": [
+        {
+          "text": "Shenlong Wang's Web Page",
+          "url": "https://shenlong.web.illinois.edu/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Simulation",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        },
+        {
+          "text": "Autonomous Driving",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        },
+        {
+          "text": "Robotics",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        },
+        {
+          "text": "Computer Vision",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "biography": [
+        {
+          "text": "Shenlong Wang is an Assistant Professor of Computer Science at the University of Illinois Urbana-Champaign. He works on computer vision and robotics, with a focus on understanding, modeling, and simulating the physical world for content creation, robotics, and AI for science. His work has received paper awards and finalist recognitions at ISMAR, IROS, and CVPR, and he is a recipient of the NSF CAREER Award.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Demeter: A Parametric Model of Crop Plant Morphology from the Real World",
+          "year": 2025,
+          "venue_citation": "Tianhang Cheng, Albert J. Zhai, Evan Z. Chen, Rui Zhou, Yawen Deng, Zitong Li, Kejie Zhao, Janice Shiu, Qianyu Zhao, Yide Xu, Xinlei Wang, Yuan Shen, Sheng Wang, Lisa Ainsworth, Kaiyu Guan, and Shenlong Wang, \"Demeter: A Parametric Model of Crop Plant Morphology from the Real World,\" Proceedings of the IEEE International Conference on Computer Vision (ICCV), pp. 28740-28751, 2025. (Acceptance Rate: 24%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        },
+        {
+          "title": "PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos",
+          "year": 2025,
+          "venue_citation": "Hanxiao Jiang, Hao-Yu Hsu, Kaifeng Zhang, Hsin-Ni Yu, Shenlong Wang, and Yunzhu Li, \"PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos,\" Proceedings of the IEEE International Conference on Computer Vision (ICCV), pp. 7219-7230, 2025. (Acceptance Rate: 24%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        },
+        {
+          "title": "Human-like Navigation in a World Built for Humans",
+          "year": 2025,
+          "venue_citation": "Bhargav Chandaka, Gloria Xinyue Wang, Haozhe Chen, Henry Che, Albert J. Zhai, and Shenlong Wang, \"Human-like Navigation in a World Built for Humans,\" Proceedings of the Conference on Robot Learning (CoRL), pp. 1790-1808, 2025. (Acceptance Rate: 15.97%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5022810135",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I work at the intersection of 3D vision and robotics . My group builds (a) spatial intelligence —algorithms that perceive, reconstruct, and reason about the 3D physical world; and (b) digital twins —physics-informed models that faithfully replicate the real world, simulate its dynamics, and even predict how it will evolve. We use these world models to power real-world decision-making in robotics, autonomous systems, immersive computing, and agricultural and ecological applications.",
+        "source": "https://shenlong.web.illinois.edu/"
+      },
+      "contact": {
+        "email": "shenlong@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/shenlong",
+        "instructions": {
+          "text": "Prospective PhD students: Thank you for your interest! Please apply to the PhD programs in UIUC CS or ECE and list me as a potential advisor. I’m sorry that I can’t respond to individual admissions emails, but I warmly encourage you to apply through the official portal.",
+          "url": "https://shenlong.web.illinois.edu/",
+          "source": "https://shenlong.web.illinois.edu/"
+        }
+      }
+    },
+    {
+      "id": "girishc",
+      "name": "Girish Chowdhary",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc",
+      "links": [
+        {
+          "text": "DASLAB Website",
+          "url": "http://daslab.illinois.edu"
+        },
+        {
+          "text": "A Growing Presence on the Farm: Robots",
+          "url": "https://www.nytimes.com/2020/02/13/science/farm-agriculture-robots.html"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Machine Learning for machine vision",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc"
+        },
+        {
+          "text": "Adaptive Control and Reinforcement Learning",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc"
+        },
+        {
+          "text": "Autonomy",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc"
+        },
+        {
+          "text": "Robotics",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "ZeST: A VLM-Based Zero-Shot Traversability Navigation for Unknown Environments",
+          "year": 2026,
+          "venue_citation": "IEEE Robotics and Automation Letters",
+          "url": "https://doi.org/10.1109/lra.2026.3746141",
+          "source": "https://openalex.org/W7223230280"
+        },
+        {
+          "title": "Digital Twins for the Design, Interactive Control, and Deployment of Modular, Fiber‐Reinforced Soft Continuum Arms",
+          "year": 2026,
+          "venue_citation": "Advanced Intelligent Systems",
+          "url": "https://doi.org/10.1002/aisy.70465",
+          "source": "https://openalex.org/W4414738198"
+        },
+        {
+          "title": "LeCropFollow: Latent Space Planning for Navigation in Unstructured Crop Fields",
+          "year": 2026,
+          "venue_citation": "IEEE Robotics and Automation Letters",
+          "url": "https://doi.org/10.1109/lra.2026.3710052",
+          "source": "https://openalex.org/W7167228373"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5073739058",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "Simultaneous localization and mapping (SLAM) has been an active research problem over recent decades. Many leading solutions are available that can achieve remarkable performance in environments with familiar structure, such as indoors and cities. However, our work shows that these leading systems fail in an agricultural setting, particularly in under the canopy navigation in the largest-in-acreage crops of the world: corn (Zeamays) and soybean (Glycinemax). The presence of plenty of visual clutter due to leaves, varying illumination, and stark visual similarity makes these environments lose the familiar structure on which SLAM algorithms rely on. To advance SLAM in such unstructured agricultural environments, we present a comprehensive agricultural dataset. Our open dataset consists of stereo images, IMUs, wheel encoders, and GPS measurements continuously recorded from a mobile robot in corn and soybean fields across different growth stages. In addition, we present best-case benchmark results for several leading visual-inertial odometry and SLAM systems. Our data and benchmark clearly show that there is significant research promise in SLAM for agricultural settings.",
+        "source": "http://daslab.illinois.edu"
+      },
+      "contact": {
+        "email": "girishc@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/girishc",
+        "instructions": null
+      }
+    },
+    {
+      "id": "kkhauser",
+      "name": "Kris Hauser",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/kkhauser",
+      "links": [
+        {
+          "text": "Intelligent Motion Lab webpage",
+          "url": "http://motion.cs.illinois.edu/"
+        },
+        {
+          "text": "Kris Hauser's webpage",
+          "url": "http://kkhauser.web.illinois.edu/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Robot motion planning and control, semiautonomous robots, and integrating perception and planning, as well as applications to intelligent vehicles, robotic manipulation, robot-assisted medicine, and legged locomotion.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kkhauser"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "biography": [
+        {
+          "text": "Kris Hauser is a Professor in the Department of Computer Science, the Department of Electrical and Computer Engineering, and the Department of Mechanical Science and Engineering at the University of Illinois at Urbana-Champaign. His research interests lie in robot planning and control, a field devoted to providing the decision-making capabilities needed for robots and other intelligent agents to perform complex physical tasks. His research builds upon the theoretical foundations of state space dynamics and optimality, but attempts to overcome the shortcomings of classical theory when faced the complexities of real-world systems, such as high dimensionality, uncertain dynamics, bounded computation, and integration with perception and learning. The methodologies at the foundation of this work include optimization, probabilistic methods, AI, control theory, and physics simulation, and theory is bridged with practice on real-world physical robots in the context of a diverse range of applications with social impact, including robot locomotion and manipulation, medical robots, human-operated robots, warehouse automation, and intelligent vehicles.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kkhauser"
+        },
+        {
+          "text": "Prof. Hauser received his PhD in Computer Science from Stanford University in 2008, bachelor's degrees in Computer Science and Mathematics from UC Berkeley in 2003, and worked as a postdoctoral fellow at UC Berkeley. He then joined the faculty at Indiana University from 2009-2014, where he started the Intelligent Motion Lab, and then joined the faculty of Duke University from 2014-2019. Prof. Hauser is a recipient of a Stanford Graduate Fellowship, Siebel Scholar Fellowship, Best Paper Award at IEEE International Conference on Humanoid Robots 2015, the NSF CAREER award, and two Amazon Research Awards. He also works as a consultant for Google's autonomous driving company, Waymo.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/kkhauser"
+        }
+      ],
+      "lab": {
+        "name": "Intelligent Motion Lab webpage",
+        "url": "http://motion.cs.illinois.edu/",
+        "description": "The Intelligent Motion Lab is a \"full stack\" robotics lab that studies strategies for integrating planning, perception, and learning to enable autonomous and semi-autonomous operation in challenging tasks. The research conducted in the lab spans basic research on component algorithms up to application-driven projects on integrated robot systems. A key tenet of our research philosophy is that the fundamental ingredients of robotic intelligence are universal across embodiments and tasks, although their optimal instantiations may be specific . Applications of our research have been wide ranging, including agriculture, construction, intelligent vehicles, robot manipulation, legged locomotion, human-robot interaction, robot- and computer-assisted medicine.",
+        "source": "http://motion.cs.illinois.edu/"
+      },
+      "publications": [
+        {
+          "title": "Localized Graph-Based Neural Dynamics Models for Terrain Manipulation",
+          "year": 2026,
+          "venue_citation": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "url": "https://doi.org/10.1109/icra57385.2026.11696214",
+          "source": "https://openalex.org/W4417069022"
+        },
+        {
+          "title": "Flexible Multitask Learning With Factorized Diffusion Policy",
+          "year": 2026,
+          "venue_citation": "IEEE Robotics and Automation Letters",
+          "url": "https://doi.org/10.1109/lra.2026.3664611",
+          "source": "https://openalex.org/W7128796393"
+        },
+        {
+          "title": "The EYESIGHT Robotic Eye Examination System for Nonmydriatic Indirect Retinal Imaging on Unconstrained Individuals",
+          "year": 2026,
+          "venue_citation": "Journal of Medical Robotics Research",
+          "url": "https://doi.org/10.1142/s2424905x26400015",
+          "source": "https://openalex.org/W4417070238"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5027878263",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "The Intelligent Motion Lab is a \"full stack\" robotics lab that studies strategies for integrating planning, perception, and learning to enable autonomous and semi-autonomous operation in challenging tasks. The research conducted in the lab spans basic research on component algorithms up to application-driven projects on integrated robot systems. A key tenet of our research philosophy is that the fundamental ingredients of robotic intelligence are universal across embodiments and tasks, although their optimal instantiations may be specific . Applications of our research have been wide ranging, including agriculture, construction, intelligent vehicles, robot manipulation, legged locomotion, human-robot interaction, robot- and computer-assisted medicine.",
+        "source": "http://motion.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "kkhauser@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/kkhauser",
+        "instructions": {
+          "text": "Information for Prospective Students I am on leave from UIUC, so I will not be accepting new students for now. Please consider approaching the other great robotics faculty and AI faculty at UIUC.",
+          "url": "http://kkhauser.web.illinois.edu/",
+          "source": "http://kkhauser.web.illinois.edu/"
+        }
+      }
+    },
+    {
+      "id": "hanzhao",
+      "name": "Han Zhao",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao",
+      "links": [
+        {
+          "text": "Han Zhao's Web Page",
+          "url": "https://hanzhaoml.github.io/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Neuro-symbolic AI",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao"
+        },
+        {
+          "text": "Trustworthy Machine Learning",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao"
+        },
+        {
+          "text": "Post-training & Alignment of Large Language Models",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Theory and Algorithms"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic",
+          "year": 2026,
+          "venue_citation": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2502.01015",
+          "source": "https://openalex.org/W4407128148"
+        },
+        {
+          "title": "Understanding Emergent In-Context Learning from a Kernel Regression Perspective",
+          "year": 2025,
+          "venue_citation": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2305.12766",
+          "source": "https://openalex.org/W4377864715"
+        },
+        {
+          "title": "Learning Structured Representations by Embedding Class Hierarchy with Fast Optimal Transport",
+          "year": 2025,
+          "venue_citation": "International Conference on Learning Representations",
+          "url": "https://doi.org/10.48550/arxiv.2410.03052",
+          "source": "https://openalex.org/W4403885518"
+        }
+      ],
+      "area": "Artificial Intelligence",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5101670508",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I have a broad interest in trustworthy machine learning . In particular, I work on data-centric AI (data attribution/valuation, machine unlearning), transfer learning (domain adaptation/generalization/distributional robustness, multitask/meta-learning), algorithmic fairness, probabilistic circuits, and their applications in natural language, vision and quantitative finance. More recently, I have been focusing on the role of data in large language models: tracing model behavior back to the training data, and using such signals to value and select data for LLM post-training. My long-term goal is to build trustworthy ML systems that are efficient, robust, fair, and interpretable.",
+        "source": "https://hanzhaoml.github.io/"
+      },
+      "contact": {
+        "email": "hanzhao@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/hanzhao",
+        "instructions": {
+          "text": "Prospective students read this For PhD applicants: Thank you for your interest! I am not recruiting any new PhD students in Fall' 26. If you are interested in our CS PhD program, please apply to the UIUC CS graduate program .",
+          "url": "https://hanzhaoml.github.io/",
+          "source": "https://hanzhaoml.github.io/"
+        }
+      }
+    },
+    {
+      "id": "pbg",
+      "name": "Brighten Godfrey",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg",
+      "links": [
+        {
+          "text": "Brighten Godfrey's home page",
+          "url": "https://pbg.cs.illinois.edu"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Algorithmic and theoretical aspects of networks",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Software-defined networks",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Data center network architectures",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Microservices and cloud computing",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Network verification",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Low latency networking",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Machine learning for networked systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "text": "Design and analysis of networked systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        }
+      ],
+      "research_areas": [
+        "Security and Privacy",
+        "Systems and Networking",
+        "Theory and Algorithms"
+      ],
+      "biography": [
+        {
+          "text": "Brighten Godfrey is a Professor in the Department of Computer Science at the University of Illinois at Urbana-Champaign. He co-founded and served as CTO of network verification pioneer Veriflow through its 2019 acquisition by VMware (now Broadcom), where he now serves as a Technical Director. He received his Ph.D. at UC Berkeley in 2009, and his B.S. at Carnegie Mellon University in 2002. His research interests lie in the design of networked systems and algorithms. He is a winner of the ACM SIGCOMM Rising Star Award, the UIUC Dean's Award for Excellence in Research, the Sloan Research Fellowship, an Internet2 Innovative Application Award, the National Science Foundation CAREER Award, and multiple best paper awards. He was a Beckman Fellow at the UIUC Center for Advanced Study in 2014-2015, and has served as program committee co-chair of ACM SIGCOMM, ACM HotNets and the Symposium on SDN Research. He is currently serving as a member of the ACM SIGCOMM Steering Committee.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Leveraging Petri Nets for Workflow Anomaly Detection in Microservice Architectures",
+          "year": 2025,
+          "venue_citation": "Priyanka Kamboj, Cyrille Artho, Roberto Guanciale, Reyhaneh Jabbarvand, and P. Brighten Godfrey. Leveraging Petri Nets for Workflow Anomaly Detection in Microservice Architectures. 46th International Conference on Application and Theory of Petri Nets and Concurrency, June 2025.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "title": "CellReplay: Towards accurate record-and-replay for cellular networks",
+          "year": 2025,
+          "venue_citation": "William Sentosa, Balakrishnan Chandrasekaran, P. Brighten Godfrey, and Haitham Hassanieh. CellReplay: Towards accurate record-and-replay for cellular networks. 22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI), April 2025. Acceptance rate: 14% (55/401) • Community Award Winner",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        },
+        {
+          "title": "XRgo: Design and Evaluation of Rendering Offload for Low-Power Extended Reality Devices",
+          "year": 2025,
+          "venue_citation": "Steven Gao, Jeffrey Liu, Qinjun Jiang, Finn Sinclair, William Sentosa, P. Brighten Godfrey, and Sarita Adve. XRgo: Design and Evaluation of Rendering Offload for Low-Power Extended Reality Devices. 16th ACM Multimedia Systems Conference, April 2025. Acceptance rate: 23% (18/79)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": true,
+      "openalex_id": "https://openalex.org/A5066308539",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am a professor in the Siebel School of Computing and Data Science and CSL at the University of Illinois Urbana-Champaign. I co-founded Veriflow, which pioneered network verification technology and was acquired in 2019 by VMware (now Broadcom), where I served as technical director through 2025. Previously, I was a visiting researcher at Intel Labs Berkeley, received a Ph.D. at UC Berkeley advised by Ion Stoica, and obtained a B.S. in Computer Science at Carnegie Mellon University. I'm currently co-chairing the ACM SIGCOMM Technical Steering Committee . In Fall 2026, I'm teaching CS 538 Advanced Computer Networks and in Spring 2027 will teach CS 435 Cloud Networking. Ph.D. applicants: Our group is always interested in strong applicants to work on challenging problems in the area of networked systems. For Fall 2027 admission, we are especially seeking applicants interested in any of: Low latency networking and transport protocols Systems for distributed LLM inference, and ML for networked systems including AI-evolved designs Theoretical aspects of networks: graphs, optimization algorithms, and more",
+        "source": "https://pbg.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "pbg@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/pbg",
+        "instructions": null
+      }
+    },
+    {
+      "id": "fanlai",
+      "name": "Fan Lai",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai",
+      "links": [
+        {
+          "text": "Fan's Home Page",
+          "url": "https://www.fanlai.me/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Networked Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai"
+        },
+        {
+          "text": "Cloud Computing",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai"
+        },
+        {
+          "text": "Machine Learning Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "Fan's research brings together machine learning, systems, and computer networking to develop practical systems for efficient pervasive ML and data analytics in the cloud and up to the planetary scale. His systems are adopted by big companies such as Meta, LinkedIn, and Cisco.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai"
+        },
+        {
+          "text": "At Illinois CS, Fan is actively recruiting PhD students for fall 2024. If interested, please reach out to him via email.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2611.10594",
+          "source": "https://openalex.org/W7225718850"
+        },
+        {
+          "title": "On-Policy Residual Learning for Diffusion Language Models",
+          "year": 2026,
+          "venue_citation": null,
+          "url": "https://doi.org/10.66977/xsci.2610.002t",
+          "source": "https://openalex.org/W7222576614"
+        },
+        {
+          "title": "From Position Risks to Block Survival: Faster Generation for Diffusion Language Models",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2609.33390",
+          "source": "https://openalex.org/W7214713168"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5101622777",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "Our research brings together ML algorithms, systems, and computer networking to develop practical AI systems and algorithms for efficient ML and data analytics, from the cloud to the planetary scale. Our systems have been adopted by big companies including Google, Meta, LinkedIn, and Cisco. Our current topics of interests include: AI Systems and Algorithms : AI agents, generative AI (LLMs, VLMs, diffusion models, RLHF) Collaborative and Embodied AI : embodied AI, edge-cloud ML, federated learning (Systems for) AI for Systems : deployable learning-based systems, AI discovery",
+        "source": "https://www.fanlai.me/"
+      },
+      "contact": {
+        "email": "fanlai@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/fanlai",
+        "instructions": {
+          "text": "Prospective student : I am looking for highly self-motivated MS & PhD students and (remote) interns who are excited about ML and Systems research. Join us to work on exciting projects together! News [11/2026] Dora (On-device Agent) accepted to MobiCom'27.",
+          "url": "https://www.fanlai.me/",
+          "source": "https://www.fanlai.me/"
+        }
+      }
+    },
+    {
+      "id": "fyy",
+      "name": "Francis Yan",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy",
+      "links": [
+        {
+          "text": "https://fyy.cs.illinois.edu/",
+          "url": "https://fyy.cs.illinois.edu/"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Networked systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy"
+        },
+        {
+          "text": "ML for systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy"
+        },
+        {
+          "text": "Systems for ML",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy"
+        },
+        {
+          "text": "Video systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "Francis Y. Yan is an assistant professor of computer science at the University of Illinois Urbana-Champaign, with an affiliate appointment in Electrical & Computer Engineering. Before joining UIUC, he was a Senior Researcher at Microsoft Research Redmond. He received his Ph.D. in computer science from Stanford University and completed his undergraduate studies at Tsinghua University (Yao Class) and MIT. His research lies at the intersection of machine learning and networked systems.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "OpenNetLab: An Open Platform for AI-Based Bandwidth Estimation in Real-Time Communications",
+          "year": 2026,
+          "venue_citation": null,
+          "url": "https://doi.org/10.1145/3828523.3857037",
+          "source": "https://openalex.org/W7228098983"
+        },
+        {
+          "title": "DEMO: NetArena Adaptation for Next Waves of Network Benchmarks",
+          "year": 2026,
+          "venue_citation": "ACM SIGCOMM Conference (SIGCOMM)",
+          "url": "https://doi.org/10.1145/3789240.3830284",
+          "source": "https://openalex.org/W7202164970"
+        },
+        {
+          "title": "A DualPI2 Module for Mahimahi: Behavioral Characterization and Cross-Platform Analysis",
+          "year": 2026,
+          "venue_citation": "ACM SIGCOMM Computer Communication Review",
+          "url": "https://doi.org/10.1145/3831956.3831959",
+          "source": "https://openalex.org/W7133928717"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5012964991",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I lead the Networked Systems & AI Lab at UIUC, where our research spans both systems for ML and ML for systems . Our current focus is agentic systems :",
+        "source": "https://fyy.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "fyy@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/fyy",
+        "instructions": {
+          "text": "Prospective students Update (Nov 2026): I have been receiving application emails every day for the past few months, and the volume has honestly become a bit overwhelming. I'm sorry that I generally don't have the capacity to reply.",
+          "url": "https://fyy.cs.illinois.edu/",
+          "source": "https://fyy.cs.illinois.edu/"
+        }
+      }
+    },
+    {
+      "id": "indy",
+      "name": "Indranil Gupta",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/indy",
+      "links": [
+        {
+          "text": "Center for Just Infrastructures",
+          "url": "https://just-infras.illinois.edu"
+        },
+        {
+          "text": "Software",
+          "url": "http://dprg.cs.uiuc.edu/downloads.php"
+        },
+        {
+          "text": "Indranil Gupta's home page",
+          "url": "http://indy.cs.illinois.edu/"
+        },
+        {
+          "text": "Distributed Protocols Research Group (DPRG)",
+          "url": "http://dprg.cs.uiuc.edu"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Large-scale Distributed systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Distributed Systems + X",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Distributed Systems + IoT/Edge Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        }
+      ],
+      "research_areas": [
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "TL;DR: Today, one can't escape Distributed Systems. They are all around us---from the datacenters and clouds we use directly or indirectly every day; to smart devices, smart homes, and smart buildings/cities; to machine learning running inside AI systems online and in the physical world. Yet many common concepts, algorithms, and systems design and implementation techniques, pervade and permeate through many of these seemingly disparate types of distributed systems. Prof. Indranil Gupta (Indy) does research and teaching on these topics. His research is driven by a love of working on real problems (very often motivated by industry), devising solutions with intellectual depth, and then implementing and evaluating them with real testbeds and systems. He also collaborates with industry production teams. His group is one of the most diverse in the CS department. He teaches the world's largest (online) class on distributed systems, apart from regular on-campus teaching. Sometimes he improvises music to teach Computer Science.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "In Detail:",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Prof. Indranil Gupta (Indy) is a Professor of Computer Science at the University of Illinois at Urbana-Champaign. Indy leads the Distributed Protocols Research Group in the CS Department at UIUC. He is interested in research on distributed systems, with specific focus on large-scale distributed systems such as datacenters. cloud computing systems, IoT, Distributed Machine Learning, etc. Indranil Gupta is an ACM Distinguished Scientist and IEEE Senior Member. Indranil is recipient of the the NSF CAREER award in 2005, the Junior Xerox Award for Faculty Research in 2008, the CAS/Beckman Fellowship in 2009, and the Academy for Entrepreneurial Leadership Faculty Fellowship in 2010. He has won Best Paper Awards at IEEE IC2E 2018, IEEE/ACM CCGrid 2017, IEEE IC2E 2016, IEEE ICAC 2015 and BigMine 2012. Indranil has received teaching recognition in the UIUC \"List of Teachers ranked as Excellent\" multiple times since 2003. He served as General Chair of ACM PODC 2007; PC co-chair at multiple conferences over the years (Usenix HotCloud 2018, IEEE IC2E 2017, LADIS 2017, IEEE ICCAC 2016, ACM DeMiST 2016, IEEE P2P 2014, ACM/IFIP/Usenix Middleware 2010, IEEE SASO 2010 and StoDiS 2005). He is on the editorial board for both ACM TAAS (Transactions on Autonomous and Adaptive Systems) and IEEE TCC (Transactions on Cloud Computing). Previously, Indranil received his PhD in Computer Science from Cornell University in 2004. He has worked at Google (2011-12), IBM Research (T.J. Watson) and Microsoft Research (Cambridge, UK). Indranil obtained his Bachelor of Technology (Computer Science) from the Indian Institute of Technology (IIT), Chennai/Madras, in 1998.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Indy is a world leader in inventing and implementing novel systems techniques that make distributed systems more reliable, predictable, and manageable. These include contributions and interests in both: a) core Distributed Systems topics, as well as b) Distributed Systems + X topics. Core distributed systems topics include batch processing, stream processing, and distributed storage---in all these areas his work has solved problems faced by open-source distributed systems used widely in industry. In the past he has worked on peer to peer systems, and nature-inspired distributed systems. Distributed Systems + X topics include collaborations and research results in Distributed Machine Learning, Distributed Systems + IoT, verification of Distributed Systems, and others. Prof. Gupta also collaborates with industry, contributing to their production systems as well as helping shine light on their production systems. His research results are in use by multiple prominent companies. Prof. Gupta runs one of the most diverse groups in the CS department---about 50% of his PhD students are women.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "For more research information, papers, slides, and software see the website of Prof. Gupta's \"Distributed Protocols Research Group\" (DPRG): http://dprg.cs.uiuc.edu/",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Prof. Indranil Gupta (Indy) is also a leader in democratizing the teaching of distributed systems. He teaches the world's largest (online) course on Distributed Systems. Offered via Coursera, his \"Cloud Computing Concepts\" courses (Parts 1 and 2) together have about 100k students annually, and are used by companies, startups, and taken by students of all generations, across 198 countries. In addition, Indy loves teaching in the classroom and handles classes of up to 500 students per semester, who are all excited to learn about distributed systems!",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        },
+        {
+          "text": "Since you made it this far in the bio (or perhaps you jumped ahead strategically---either way, nice work!), you get a prize! Did you know that Indy has a Youtube channel where he improvises songs to teach Distributed Systems concepts and on topics related to CS Research? Check out one of his videos here! https://www.youtube.com/watch?v=dG2wmdkkeY0",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+        }
+      ],
+      "lab": {
+        "name": "Center for Just Infrastructures",
+        "url": "https://just-infras.illinois.edu",
+        "description": null,
+        "source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy"
+      },
+      "publications": [
+        {
+          "title": "SILC: Lookahead Caching for Short-form Video Delivery Systems",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2605.05188",
+          "source": "https://openalex.org/W7160545331"
+        },
+        {
+          "title": "Counting How the Seconds Count: Understanding TikTok Behavior via ML-driven Analysis of Video Content",
+          "year": 2026,
+          "venue_citation": "CHI Conference on Human Factors in Computing Systems",
+          "url": "https://doi.org/10.1145/3772318.3790311",
+          "source": "https://openalex.org/W7154061179"
+        },
+        {
+          "title": "Control in Context: How Smart Home Users Navigate Proxy-based Schemes",
+          "year": 2026,
+          "venue_citation": "CHI Conference on Human Factors in Computing Systems",
+          "url": "https://doi.org/10.1145/3772318.3790549",
+          "source": "https://openalex.org/W7154161086"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5027240302",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "indy@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/indy",
+        "instructions": {
+          "text": "Prospective Graduate Students) If you're interested in joining us, please read the papers from here : Advanced Topics in Distributed Systems. The course covers classical and contemporary papers in three areas of distributed systems - theory, sensor networks, and peer to peer systems.",
+          "url": "http://dprg.cs.uiuc.edu",
+          "source": "http://dprg.cs.uiuc.edu"
+        }
+      }
+    },
+    {
+      "id": "zaher",
+      "name": "Tarek Abdelzaher",
+      "title": "Sohaib and Sara Abbasi Professor and Willett Faculty Scholar",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher",
+      "links": [
+        {
+          "text": "Tarek F. Abdelzaher's home page",
+          "url": "http://abdelzaher.cs.illinois.edu"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Social Sensing and Social Media Analysis",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        },
+        {
+          "text": "Machine Learning for IoT/CPS",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        },
+        {
+          "text": "Internet of Things (IoT)",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        },
+        {
+          "text": "Cyber-Physical Systems (CPS)",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        },
+        {
+          "text": "Sensor Networks and Crowdsensing",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        },
+        {
+          "text": "Intelligent Real-time Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        }
+      ],
+      "research_areas": [
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "Tarek Abdelzaher received his Ph.D. in Computer Science from the University of Michigan in 1999. He is currently a Professor and Willett Faculty Scholar at the Department of Computer Science, the University of Illinois at Urbana Champaign. He has authored/coauthored more than 400 refereed publications in real-time computing, CPS/IoT, distributed systems, intelligent networked sensing, machine learning, and control. He served as Editor-in-Chief of the Journal of Real-Time Systems for 15 years, and as Associate Editor of the IEEE Transactions on Mobile Computing, IEEE Transactions on Parallel and Distributed Systems, IEEE Embedded Systems Letters, the ACM Transaction on Sensor Networks, ACM Transactions on Internet Technology, ACM Transactions on Internet of Things, and the Ad Hoc Networks Journal. He chaired (as Program or General Chair) several conferences in his area including RTAS, RTSS, IPSN, Sensys, DCoSS, ICDCS, Infocom, and ICAC. Abdelzaher's research interests lie broadly in understanding and influencing performance and temporal properties of networked embedded, social, and software systems in the face of increasing complexity, distribution, and degree of interaction with an external physical environment. Tarek Abdelzaher is a recipient of the IEEE Outstanding Technical Achievement and Leadership Award in Real-time Systems (2012), the Xerox Award for Faculty Research (2011), as well as several best paper awards. He is a fellow of IEEE and ACM.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Demo: Embedded Foundation Models as Edge Services: A Programmable Vibrometry Sensing System",
+          "year": 2026,
+          "venue_citation": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+          "url": "https://doi.org/10.1145/3795866.3848442",
+          "source": "https://openalex.org/W7223135117"
+        },
+        {
+          "title": "PPG-IDR: Leveraging User Identity for Robust Cross-user PPG Sensing via Disentangled Representations",
+          "year": 2026,
+          "venue_citation": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+          "url": "https://doi.org/10.1145/3832019",
+          "source": "https://openalex.org/W7214984357"
+        },
+        {
+          "title": "REMIX: Adaptive Open-Domain Signal Mixing for Efficient Sensing Data Augmentation",
+          "year": 2026,
+          "venue_citation": "International Conference on Computer Communications and Networks (ICCCN)",
+          "url": "https://doi.org/10.1109/icccn69946.2026.11662941",
+          "source": "https://openalex.org/W7204437031"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5087114395",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "A versatile collection of research directions are investigated in this group, ranging from social sensing to the Internet of Things and from signal processing to edge AI, with applications from autonomous cars to future defense systems. These avenues of investigation share one fundamental goal: empower computing systems that are better integrated with the physical and social environment. Such integration has reprecussions on time, space, energy, and performance dimensions. New theory, design tools, development paradigms, and run-time services are needed to understand, optimize, and deploy these systems, leading to a broad set of research challenges, a rich source of inspiration, and great opportunities for societal impact.",
+        "source": "http://abdelzaher.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "zaher@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/zaher",
+        "instructions": null
+      }
+    },
+    {
+      "id": "elahe",
+      "name": "Elahe Soltanaghai",
+      "title": "Assistant Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe",
+      "links": [
+        {
+          "text": "Elahe Soltanaghai's website",
+          "url": "https://elahe.web.illinois.edu/\n"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Wireless Sensing and Communication",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        },
+        {
+          "text": "Wireless Embedded Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        },
+        {
+          "text": "Cyber-physical Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        }
+      ],
+      "research_areas": [
+        "Systems and Networking"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "RadarScanner: Passive Sensing and Profiling of FMCW Radars Using Resource-constrained Tags",
+          "year": 2025,
+          "venue_citation": "M. Tang, J. He,R. Okubo, D. Panchmia, Elahe Soltanaghai. \"RadarScanner: Passive Sensing and Profiling of FMCW Radars Using Resource-constrained Tags.\" ACM MobiCom, 2025. (Acceptance Rate 15%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        },
+        {
+          "title": "In-vehicle Child Detection and Vital Sign Monitoring with a Single mmWave Radar and Synthetic Reflectors",
+          "year": 2024,
+          "venue_citation": "M. Tang, P. Teckchandani, J. He, H. Guo, E. Soltanaghai. \"In-vehicle Child Detection and Vital Sign Monitoring with a Single mmWave Radar and Synthetic Reflectors.\" ACM SenSys, 2024. (Acceptance Rate 20%)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        },
+        {
+          "title": "Joint Soil and Above-Ground Biomass Characterization Using Radars",
+          "year": 2024,
+          "venue_citation": "L. Jacobs, M. Alipour, A. Watts, E. Soltanaghai. \"Joint Soil and Above-Ground Biomass Characterization Using Radars.\" IEEE IGARSS, 2024.",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe"
+        }
+      ],
+      "area": "Systems and Networking",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5067361748",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am an Assistant Professor in the Department of Computer Science and Electrical and Computer Engineering at the University of Illinois Urbana-Champaign. Previously, I was a postdoctoral researcher at Carnegie Mellon University in CyLab working with Anthony Rowe . I received my PhD from the University of Virginia in 2019 working with my advisor Kamin Whitehouse . I also received my M.S. in computer engineering from Sharif University of Technology in 2013. My research interests span the areas of wireless sensing and networking with applications in C yber-Physical Systems , and Internet of Things . I create the next generation of intelligent wireless systems that are faster, lower power, pervasive, and can even sense the physical environment. You can learn more about my Ph.D research here . My recent work seeks to build a foundation for joint communication and sensing in wireless embedded systems of the future by applying signal processing and machine learning techniques to low-level RF signals.",
+        "source": "https://elahe.web.illinois.edu/\n"
+      },
+      "contact": {
+        "email": "elahe@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/elahe",
+        "instructions": null
+      }
+    },
+    {
+      "id": "batesa",
+      "name": "Adam Bates",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa",
+      "links": [
+        {
+          "text": "Secure & Transparent Systems Laboratory",
+          "url": "https://sts.cs.illinois.edu/"
+        },
+        {
+          "text": "adambates.org",
+          "url": "https://adambates.org"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Intrusion Detection Systems",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        },
+        {
+          "text": "Digital Privacy in Everyday User Technologies",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        },
+        {
+          "text": "Threat Detection, Investigation, & Response",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        }
+      ],
+      "research_areas": [
+        "Operating Systems",
+        "Security and Privacy"
+      ],
+      "biography": [],
+      "lab": {
+        "name": "Secure & Transparent Systems Laboratory",
+        "url": "https://sts.cs.illinois.edu/",
+        "description": "The STS Lab confronts issues of security and transparency in computer systems and networks. Within this broad area, we are especially interested in the challenges of detecting, investigating, and preventing intrusions in various computing environments such as operating systems, organizations, cloud computing, and the Internet of Things. Increasingly, our work investigates and addresses the concerns of the users that interact with these systems.",
+        "source": "https://sts.cs.illinois.edu/"
+      },
+      "publications": [
+        {
+          "title": "Carbon Filter: Scalable, Efficient, and Secure Alert Triage for Endpoint Detection & Response",
+          "year": 2025,
+          "venue_citation": "Muhammad Adil Inam, Jonathan Oliver, Raghav Batta, and Adam Bates.. “Carbon Filter: Scalable, Efficient, and Secure Alert Triage for Endpoint Detection & Response.” 28th International Symposium on Research in Attacks, Intrusions and Defenses. Gold Coast, Australia. October 19, 2025.",
+          "url": "https://raid2025.github.io/program.html",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        },
+        {
+          "title": "What We Talk About When We Talk About Logs: Understanding the Effects of Dataset Quality on Endpoint Threat Detection Research",
+          "year": 2025,
+          "venue_citation": "Jason Liu, Adil Inam, Akul Goyal, Andy Riddle, Kim Westfall, and Adam Bates.. “What We Talk About When We Talk About Logs: Understanding the Effects of Dataset Quality on Endpoint Threat Detection Research.” 46th IEEE Symposium on Security and Privacy (S&P’25). San Francisco, CA, USA. May 12, 2025. (Acceptance rate=14.8%.)",
+          "url": "https://www.computer.org/csdl/proceedings-article/sp/2025/223600a112/26hiTvlQv3W",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        },
+        {
+          "title": "I’m not as afraid as a woman might be about sharing my exact location:” On the Intersection of Identity and Privacy Concerns in Fitness Tracking",
+          "year": 2025,
+          "venue_citation": "Yeeun Jo, Mahnoor Jameel, Camille Cobb, and Adam Bates.. “\"I’m not as afraid as a woman might be about sharing my exact location:” On the Intersection of Identity and Privacy Concerns in Fitness Tracking.” ACM CHI Conference on Human Factors in Computing Systems. Yokohoma, Japan. April 26, 2025.",
+          "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713941",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": true,
+      "openalex_id": "https://openalex.org/A5021649580",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "The STS Lab confronts issues of security and transparency in computer systems and networks. Within this broad area, we are especially interested in the challenges of detecting, investigating, and preventing intrusions in various computing environments such as operating systems, organizations, cloud computing, and the Internet of Things. Increasingly, our work investigates and addresses the concerns of the users that interact with these systems.",
+        "source": "https://sts.cs.illinois.edu/"
+      },
+      "contact": {
+        "email": "batesa@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/batesa",
+        "instructions": null
+      }
+    },
+    {
+      "id": "dakshita",
+      "name": "Dakshita Khurana",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita",
+      "links": [
+        {
+          "text": "Dakshita Khurana's homepage.",
+          "url": "https://www.dakshitakhurana.com\n"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Security and Privacy",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita"
+        },
+        {
+          "text": "Theory and Algorithms",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita"
+        },
+        {
+          "text": "Cryptography",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita"
+        }
+      ],
+      "research_areas": [
+        "Security and Privacy",
+        "Theory and Algorithms"
+      ],
+      "biography": [
+        {
+          "text": "Dakshita Khurana is an Associate Professor of Computer Science at the University of Illinois, Urbana-Champaign. Her research focuses on cryptography and its interactions with quantum information. She has made several contributions to secure protocol design, including to succinct and zero-knowledge proof systems, non-malleable protocols and secure computation. Her work has also utilized cryptographic hardness to improve our understanding of other aspects of theoretical computer science, e.g., by establishing the hardness of finding Nash equilibria under standard lattice assumptions. Her research enabling secure computation from weak cryptographic structure in the quantum regime was invited as one of the (long) plenary talks at QIP. Her research has also been recognized via invitations to the SIAM Journal on Computing, awarded to selected papers at STOC and FOCS.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita"
+        },
+        {
+          "text": "Dakshita is a recipient of the NSF CAREER award, Google Research Scholar award, Visa Research faculty award, and a Graduate of Last Decade (GOLD) Alumni award from IIT-Delhi. In addition, her work has been funded through grants and gifts from the NSF, AFOSR, DARPA, C3AI and Jump Arches. She was named to Forbes List of 30 under 30 in Science and awarded a Google Research Fellowship at the Simons Institute, Berkeley. Her thesis work was previously recognized with a UCLA Dissertation Year Fellowship, a UCLA CS Outstanding PhD Student Award and Outstanding Graduate Awards from Symantec and CISCO.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "The Entire Quantum Computer on a Classical Leash",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.31775",
+          "source": "https://openalex.org/W7223691303"
+        },
+        {
+          "title": "How to Build Pseudorandom Unitaries in Microcrypt",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2610.03711",
+          "source": "https://openalex.org/W7220473512"
+        },
+        {
+          "title": "How Not to Build Microcrypt",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2609.30253",
+          "source": "https://openalex.org/W7214310329"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5073283740",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am a theoretical computer scientist working on the foundations of cryptography and quantum computing. I am also exploring AI safety through the study of how AI systems reason and behave.",
+        "source": "https://www.dakshitakhurana.com\n"
+      },
+      "contact": {
+        "email": "dakshita@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/dakshita",
+        "instructions": null
+      }
+    },
+    {
+      "id": "lbo",
+      "name": "Bo Li",
+      "title": "Abbasi Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo",
+      "links": [
+        {
+          "text": "Bo Li's Homepage",
+          "url": "http://boli.cs.illinois.edu"
+        },
+        {
+          "text": "Bo Li's Google Scholar",
+          "url": "https://scholar.google.com/citations?user=K8vJkTcAAAAJ&hl=en"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Information Theory",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        },
+        {
+          "text": "Game Theory",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        },
+        {
+          "text": "Privacy",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        },
+        {
+          "text": "Trustworthy Machine Learning",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        },
+        {
+          "text": "Security",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        },
+        {
+          "text": "Artificial Intelligence",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo"
+        }
+      ],
+      "research_areas": [
+        "Artificial Intelligence",
+        "Security and Privacy"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "AudioGuard: Toward Comprehensive Audio Safety Protection Across Diverse Threat Models",
+          "year": 2026,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2604.08867",
+          "source": "https://openalex.org/W7154069452"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5100374441",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "My research focuses on AI security, trustworthy machine learning, and alignment, with an emphasis on robustness, security, privacy, alignment, generalization, and their interconnections. We believe that closing today's trustworthiness gap in ML requires us to tackle these grappled problems in a holistic framework, driven by fundamental research focusing on not only each problem but also their underlying interactions.",
+        "source": "http://boli.cs.illinois.edu"
+      },
+      "contact": {
+        "email": "lbo@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/lbo",
+        "instructions": null
+      }
+    },
+    {
+      "id": "gangw",
+      "name": "Gang Wang",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw",
+      "links": [
+        {
+          "text": "Gang Wang's website.",
+          "url": "http://gangw.cs.illinois.edu/\n"
+        }
+      ],
+      "research_interests": [],
+      "research_areas": [
+        "Security and Privacy",
+        "Systems and Networking"
+      ],
+      "biography": [
+        {
+          "text": "Gang Wang received his Ph.D. from UC Santa Barbara in 2016 (under the direction of Ben Y. Zhao and Heather Zheng), and a B.E. from Tsinghua University in 2010. After working as an Assistant Professor at Virginia Tech (2016 - 2019), he joined the University of Illinois at Urbana-Champaign in 2019. Currently, he is an Associate Professor in the Department of Computer Science and also has affiliate faculty appointments in the Department of Electrical and Computer Engineering (ECE) and the Informatics Program of the School of Information Sciences at the University of Illinois. He is a recipient of the NSF CAREER Award (2018), Amazon Research Award (2021), Google Faculty Research Award (2017), and Best Paper Awards from IMWUT 2019, ACM CCS 2018, and SIGMETRICS 2013. His projects have been covered by media outlets such as MIT Technology Review, The New York Times, Boston Globe, CNN, and ACM TechNews.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        },
+        {
+          "text": "Gang Wang's research interests are Security and Privacy, Internet Measurement, and Data Mining. His work takes a data-driven approach to addressing emerging security threats in massive communication systems (social media, email services), crowdsourcing systems, mobile applications, and enterprise networks. His major contribution is a series of measurement methodologies that have revealed previously overlooked security threats, including crowdturfing activities in online social networks, security certification failures in the payment card industry, email spoofing vulnerabilities in major email providers, and the deep link usage in mobile app ecosystems. Another key contribution is his work on applying machine learning in security applications (e.g., bot detection, malware classification) to handle adversarial behaviors and concept drift.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        },
+        {
+          "text": "Gang Wang's current focus is on developing robust data-driven methods (e.g., machine learning models, graph models) to enable accurate, scalable, and user-friendly security applications for malware analysis and online abuse mitigation. The key challenge Wang is tackling is to effectively engineer human-machine collaboration pipelines to improve the efficacy and efficiency of both parties against adaptive attackers in the respective fields. Wang is currently collaborating with industry partners and researchers from related fields such as HCI and AI to address these problems.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        }
+      ],
+      "lab": null,
+      "publications": [
+        {
+          "title": "CoT-Guard: Small Models for Strong Monitoring",
+          "year": 2026,
+          "venue_citation": "Nirav Diwan, Han Wang, Berkcan Kapusuzoglu, Ramin Moradi, Supriyo Chakraborty, Giri Iyengar, Sambit Sahu, Huan Zhang, and Gang Wang. \"CoT-Guard: Small Models for Strong Monitoring.\" In Proceedings of The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), Sydney, December 2026",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        },
+        {
+          "title": "Credible Threat Detection? Measuring Contribution Dynamics and Quality Control in a Crowdsourced Threat Detection Ecosystem",
+          "year": 2026,
+          "venue_citation": "Apurva Virkud, Gang Wang, and Adam Bates. \"Credible Threat Detection? Measuring Contribution Dynamics and Quality Control in a Crowdsourced Threat Detection Ecosystem.\" In Proceedings of the 35th USENIX Security Symposium (USENIX Security), Baltimore, MD, August 2026. (Acceptance rate = TBA)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        },
+        {
+          "title": "CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training",
+          "year": 2026,
+          "venue_citation": "Yuxi Chen, Haoyu Zhai, Chenkai Wang, Rui Yang, Lingming Zhang, Gang Wang, and Huan Zhang. \"CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training.\" In Proceedings of The Forty-third International Conference on Machine Learning (ICML), Seoul, South Korea, July 2026 (Acceptance rate = TBA)",
+          "url": null,
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5100367363",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I am an Associate Professor of Computer Science in the Siebel School of Computing and Data Science at University of Illinois Urbana-Champaign (UIUC) , and the Associate Director of the Capital One Illinois Center for Generative AI Safety, Knowledge Systems, and Cybersecurity (ASKS) . I am also affiliated with the Department of Electrical and Computer Engineering (by courtesy), Security and Privacy Research at Illinois (SPRAI) , Informatics Programs of School of Information Sciences , and Coordinated Science Laboratory (CSL) . My research aims to make it easier to build explainable and robust data-driven solutions to safeguard Internet systems and augment human’s ability to perform security-related tasks. I am interested in a range of topics in Security and Privacy, Machine Learning, and Internet Measurement. My recent projects are focused on the security of social computing systems, cybercrime, adversarial machine learning, and machine learning explanation. I actively publish in conferences such as Usenix Security/CCS/NDSS/Oakland, IMC/WWW, and IMWUT/CHI. I am a recipient of the NSF CAREER Award (2018), Amazon Research Award (2021), Google Faculty Research Award (2017), IMWUT Disti",
+        "source": "http://gangw.cs.illinois.edu/\n"
+      },
+      "contact": {
+        "email": "gangw@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/gangw",
+        "instructions": null
+      }
+    },
+    {
+      "id": "renling",
+      "name": "Ling Ren",
+      "title": "Associate Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/renling",
+      "links": [
+        {
+          "text": "Ling Ren's homepage",
+          "url": "https://sites.google.com/view/renling"
+        },
+        {
+          "text": "Ling Ren's Google Scholar",
+          "url": "https://scholar.google.com/citations?user=0uB26_QAAAAJ&hl=en"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Security and Privacy",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/renling"
+        },
+        {
+          "text": "Secure Distributed Algorithms",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/renling"
+        },
+        {
+          "text": "Cryptography",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/renling"
+        }
+      ],
+      "research_areas": [
+        "Security and Privacy",
+        "Systems and Networking",
+        "Theory and Algorithms"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Consensus in Multi Party Computation",
+          "year": 2026,
+          "venue_citation": "Journal of the Indian Institute of Science",
+          "url": "https://doi.org/10.1007/s41745-026-00507-w",
+          "source": "https://openalex.org/W7162649973"
+        },
+        {
+          "title": "Single-Server Stateful PIR with Verifiability and Balanced Efficiency",
+          "year": 2026,
+          "venue_citation": "IEEE Symposium on Security and Privacy (S&P)",
+          "url": "https://doi.org/10.1109/sp63933.2026.00019",
+          "source": "https://openalex.org/W7166865470"
+        },
+        {
+          "title": "Optimal Good-Case Latency for Sleepy Consensus",
+          "year": 2026,
+          "venue_citation": "Lecture notes in computer science",
+          "url": "https://doi.org/10.1007/978-3-032-25324-8_14",
+          "source": "https://openalex.org/W4414981026"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5002519367",
+      "openalex_topics": [],
+      "homepage_summary": {
+        "text": "I work on applied cryptography and secure distributed algorithms. I am generally interested in designing algorithms that are both practically efficient and provably secure. As a result, my research has been as theoretical as designing asymptoti cally optimal algorithms , and as practical as taping out a processor .",
+        "source": "https://sites.google.com/view/renling"
+      },
+      "contact": {
+        "email": "renling@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/renling",
+        "instructions": null
+      }
+    },
+    {
+      "id": "caesar",
+      "name": "Matthew Caesar",
+      "title": "Professor",
+      "profile_url": "https://siebelschool.illinois.edu/about/people/department-faculty/caesar",
+      "links": [
+        {
+          "text": "Matthew Caesar's home page",
+          "url": "http://www.cs.illinois.edu/~caesar"
+        }
+      ],
+      "research_interests": [
+        {
+          "text": "Simplifying management and improving reliability of distributed systems and networks through principles of self-organization and self-diagnosis, with an emphasis on wide-area networks and networked systems.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/caesar"
+        },
+        {
+          "text": "My research focuses on the design, analysis, and implementation of distributed systems and networks on the extremely large scale, with an emphasis on network operations, measurement, and availability. I am particularly interested in improving availability and performance of the Internet infrastructure, including routing, DNS, and data centers.",
+          "source": "https://siebelschool.illinois.edu/about/people/department-faculty/caesar"
+        }
+      ],
+      "research_areas": [
+        "Security and Privacy",
+        "Systems and Networking"
+      ],
+      "biography": [],
+      "lab": null,
+      "publications": [
+        {
+          "title": "Declarative Debugging for Modern Networks",
+          "year": 2026,
+          "venue_citation": "Lecture notes in computer science",
+          "url": "https://doi.org/10.1007/978-3-032-15981-6_11",
+          "source": "https://openalex.org/W7122738996"
+        },
+        {
+          "title": "Verifying Multi-vendor IoT Deployments Using Conditional Tables",
+          "year": 2026,
+          "venue_citation": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+          "url": "https://doi.org/10.1007/978-3-032-10554-7_8",
+          "source": "https://openalex.org/W7117959847"
+        },
+        {
+          "title": "SIFT-Graph: Benchmarking Multimodal Defense Against Image Adversarial Attacks With Robust Feature Graph",
+          "year": 2025,
+          "venue_citation": "arXiv (Cornell University)",
+          "url": "https://doi.org/10.48550/arxiv.2511.08810",
+          "source": "https://openalex.org/W4416235051"
+        }
+      ],
+      "area": "Security and Privacy",
+      "starter": false,
+      "openalex_id": "https://openalex.org/A5038897777",
+      "openalex_topics": [],
+      "homepage_summary": null,
+      "contact": {
+        "email": "caesar@illinois.edu",
+        "email_source": "https://siebelschool.illinois.edu/about/people/department-faculty/caesar",
+        "instructions": null
+      }
+    }
+  ]
+}

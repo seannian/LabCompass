@@ -1,0 +1,1558 @@
+[
+ {
+  "id": "aganesn2",
+  "name": "Aishwarya Ganesan",
+  "title": "Assistant Professor",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "agha",
+  "name": "Gul A Agha",
+  "title": "Research Professor and Professor Emeritus",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Systems and Networking"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "alawini",
+  "name": "Abdussalam Alawini",
+  "title": "Teaching Associate Professor",
+  "areas": [
+   "Computers and Education",
+   "Data and Information Systems"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "andreask",
+  "name": "Andreas Paul Eberhard Kloeckner",
+  "title": "Associate Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Scientific Computing"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "angrave",
+  "name": "Lawrence Angrave",
+  "title": "Teaching Professor, Gies RC Evans Innovation Fellow, CITL Fellow",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 27
+ },
+ {
+  "id": "arindamb",
+  "name": "Arindam Banerjee",
+  "title": "Founder Professor in Engineering",
+  "areas": [
+   "Artificial Intelligence",
+   "Data and Information Systems"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "batesa",
+  "name": "Adam Bates",
+  "title": "Associate Professor",
+  "areas": [
+   "Operating Systems",
+   "Security and Privacy"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 11
+ },
+ {
+  "id": "bpbailey",
+  "name": "Brian Bailey",
+  "title": "Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "bradsol",
+  "name": "Brad R Solomon",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "caesar",
+  "name": "Matthew Caesar",
+  "title": "Professor",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "camillec",
+  "name": "Camille Cobb",
+  "title": "Assistant Professor",
+  "areas": [
+   "Interactive Computing",
+   "Security and Privacy"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "cedre",
+  "name": "Daniel Gonzalez Cedre",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "cgunter",
+  "name": "Carl Gunter",
+  "title": "George and Ann Fisher Distinguished Professor in Engineering",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "chackoge",
+  "name": "George Chacko",
+  "title": "Research Associate Professor",
+  "areas": [
+   "Data and Information Systems"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 13
+ },
+ {
+  "id": "challen",
+  "name": "Geoffrey Challen",
+  "title": "Teaching Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "charithm",
+  "name": "Charith Mendis",
+  "title": "Assistant Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "chekuri",
+  "name": "Chandra Chekuri",
+  "title": "Paul and Cynthia Saylor Professor",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 2
+ },
+ {
+  "id": "colleenl",
+  "name": "Colleen M. Lewis",
+  "title": "Associate Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "czhai",
+  "name": "ChengXiang Zhai",
+  "title": "Donald Biggar Willett Professor in Engineering",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology",
+   "Computers and Education",
+   "Data and Information Systems"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "daf",
+  "name": "David Forsyth",
+  "title": "Fulton Watson Copp Chair in Computer Science",
+  "areas": [
+   "Artificial Intelligence",
+   "Interactive Computing"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "daheath",
+  "name": "David Heath",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 5
+ },
+ {
+  "id": "dakshita",
+  "name": "Dakshita Khurana",
+  "title": "Associate Professor",
+  "areas": [
+   "Security and Privacy",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "dalpiaz2",
+  "name": "David M Dalpiaz",
+  "title": "Teaching Associate Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ddkang",
+  "name": "Daniel Kang",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "deepakv",
+  "name": "Deepak Vasisht",
+  "title": "Assistant Professor",
+  "areas": [
+   "Sensors",
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 11
+ },
+ {
+  "id": "dhoiem",
+  "name": "Derek Hoiem",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "dilek",
+  "name": "Dilek Hakkani-Tur",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Data and Information Systems"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 1
+ },
+ {
+  "id": "dlivm",
+  "name": "Livingston McPherson",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "drschatz",
+  "name": "Jule Schatz",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "egunter",
+  "name": "Elsa Gunter",
+  "title": "Research Professor and Senior Lecturer",
+  "areas": [
+   "Computers and Education",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ekfox",
+  "name": "Emily Kyle Fox",
+  "title": "Teaching Associate Professor",
+  "areas": [],
+  "n_interests": 3,
+  "n_recent_pubs": 5
+ },
+ {
+  "id": "elahe",
+  "name": "Elahe Soltanaghai",
+  "title": "Assistant Professor",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 9
+ },
+ {
+  "id": "eshwar",
+  "name": "Eshwar Chandrasekharan",
+  "title": "Assistant Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "fanlai",
+  "name": "Fan Lai",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Systems and Networking"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "farivar2",
+  "name": "Reza Farivar",
+  "title": "Clinical Associate Professor",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "fischerp",
+  "name": "Paul Fischer",
+  "title": "Professor",
+  "areas": [
+   "Scientific Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "fyy",
+  "name": "Francis Yan",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Systems and Networking"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "gangw",
+  "name": "Gang Wang",
+  "title": "Associate Professor",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 36
+ },
+ {
+  "id": "gcevans",
+  "name": "Carl Evans",
+  "title": "Teaching Assistant Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "geliu",
+  "name": "Ge Liu",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ggnds",
+  "name": "Gagandeep Singh",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ghose",
+  "name": "Saugata Ghose",
+  "title": "Assistant Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "girishc",
+  "name": "Girish Chowdhary",
+  "title": "Associate Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "glherman",
+  "name": "Geoffrey Herman",
+  "title": "Severns Teaching Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 1
+ },
+ {
+  "id": "gokhan",
+  "name": "Gokhan Tur",
+  "title": "Research Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "granha",
+  "name": "Fernando Granha Jeronimo",
+  "title": "Assistant Professor",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "grosu",
+  "name": "Grigore Rosu",
+  "title": "Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "halil",
+  "name": "Halil Kilicoglu",
+  "title": "Assoc Prof",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "hanj",
+  "name": "Jiawei Han",
+  "title": "Michael Aiken Chair",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology",
+   "Data and Information Systems"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "hanzhao",
+  "name": "Han Zhao",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "haopeng",
+  "name": "Hao Peng",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "harshast",
+  "name": "Harsha Srimath Tirumala",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "hengji",
+  "name": "Heng Ji",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Data and Information Systems"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "hl314",
+  "name": "Hongye Liu",
+  "title": "Teaching Assistant Professor",
+  "areas": [
+   "Bioinformatics and Computational Biology",
+   "Computers and Education"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 9
+ },
+ {
+  "id": "hs1",
+  "name": "Hari Sundaram",
+  "title": "Professor",
+  "areas": [
+   "Data and Information Systems",
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "htong",
+  "name": "Hanghang Tong",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Data and Information Systems"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "indy",
+  "name": "Indranil Gupta",
+  "title": "Professor",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "isbell",
+  "name": "Charles L. Isbell, Jr.",
+  "title": "Chancellor and Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "j-reid1",
+  "name": "John Reid",
+  "title": "Research Professor",
+  "areas": [],
+  "n_interests": 3,
+  "n_recent_pubs": 1
+ },
+ {
+  "id": "jch",
+  "name": "John C Hart",
+  "title": "Professor",
+  "areas": [
+   "Computers and Education",
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "jeffe",
+  "name": "Jeff Erickson",
+  "title": "Sohaib and Sara Abbasi Professor",
+  "areas": [
+   "Computers and Education",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 2
+ },
+ {
+  "id": "jiaxuan",
+  "name": "Jiaxuan You",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "jimeng",
+  "name": "Jimeng Sun",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology",
+   "Data and Information Systems"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "jrehg",
+  "name": "Jim Rehg",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "juliahmr",
+  "name": "Julia Hockenmaier",
+  "title": "Professor and Willett Faculty Scholar",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "kale",
+  "name": "Laxmikant V Kale",
+  "title": "Research Professor & Paul and Cynthia Saylor Professor Emeritus",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Scientific Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "kalikao",
+  "name": "Dominic Kao",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 1
+ },
+ {
+  "id": "katcun",
+  "name": "Katie Cunningham",
+  "title": "Assistant Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 3
+ },
+ {
+  "id": "kcchang",
+  "name": "Kevin Chenchuan Chang",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Data and Information Systems"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "kindrtnk",
+  "name": "Volodymyr Kindratenko",
+  "title": "Research Associate Professor, National Center for Supercomputing Applications",
+  "areas": [
+   "Artificial Intelligence",
+   "Computer Architecture",
+   "Computer System Architecture",
+   "Parallel / High-Performance Computing",
+   "Parallel Systems",
+   "Scientific Computing"
+  ],
+  "n_interests": 6,
+  "n_recent_pubs": 12
+ },
+ {
+  "id": "kkhauser",
+  "name": "Kris Hauser",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "klara",
+  "name": "Klara Nahrstedt",
+  "title": "Swanlund Endowed Chair and Grainger Distinguished Chair in Engineering",
+  "areas": [
+   "Interactive Computing",
+   "Security and Privacy",
+   "Systems and Networking"
+  ],
+  "n_interests": 15,
+  "n_recent_pubs": 50
+ },
+ {
+  "id": "kpd",
+  "name": "Kate Donahue",
+  "title": "Asst Prof",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ksaha2",
+  "name": "Koustuv Saha",
+  "title": "Assistant Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 6,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lavalle",
+  "name": "Steven M. LaValle",
+  "title": "Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Interactive Computing"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lbo",
+  "name": "Bo Li",
+  "title": "Abbasi Associate Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Security and Privacy"
+  ],
+  "n_interests": 6,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lgui",
+  "name": "Liangyan Gui",
+  "title": "Research Assistant Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 1
+ },
+ {
+  "id": "lingming",
+  "name": "Lingming Zhang",
+  "title": "Associate Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "loui",
+  "name": "Michael Loui",
+  "title": "RES PROF",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lrs",
+  "name": "Lui Sha",
+  "title": "Donald B. Gillies Chair in Computer Science",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lukeo",
+  "name": "Luke Olson",
+  "title": "Professor and Willett Faculty Scholar",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Scientific Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 11
+ },
+ {
+  "id": "luthert",
+  "name": "Luther Tychonievich",
+  "title": "Teaching Associate Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "lxing2",
+  "name": "Luyi Xing",
+  "title": "Associate Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "madhu",
+  "name": "Madhusudan Parthasarathy",
+  "title": "Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "marinov",
+  "name": "Darko Marinov",
+  "title": "Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mattox",
+  "name": "Mattox Beckman",
+  "title": "Teaching Associate Professor",
+  "areas": [
+   "Computers and Education",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "melkebir",
+  "name": "Mohammed El-Kebir",
+  "title": "Associate Professor",
+  "areas": [
+   "Bioinformatics and Computational Biology",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 12
+ },
+ {
+  "id": "meseguer",
+  "name": "Jose Meseguer",
+  "title": "Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mfleck",
+  "name": "Margaret M Fleck",
+  "title": "Teaching Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mfowler5",
+  "name": "Max Fowler",
+  "title": "Teaching Assistant Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mfsilva",
+  "name": "Mariana Silva",
+  "title": "Teaching Associate Professor and Education Innovation Fellow",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 12
+ },
+ {
+  "id": "miforbes",
+  "name": "Michael A. Forbes",
+  "title": "Assistant Professor",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "minje",
+  "name": "Minje Kim",
+  "title": "Associate Professor",
+  "areas": [],
+  "n_interests": 7,
+  "n_recent_pubs": 3
+ },
+ {
+  "id": "minjiaz",
+  "name": "Minjia Zhang",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "misailo",
+  "name": "Sasa Misailovic",
+  "title": "Associate Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Security and Privacy"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mnowak1",
+  "name": "Michael Nowak",
+  "title": "Teaching Assistant Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "moralesa",
+  "name": "Marco Morales Aguirre",
+  "title": "Teaching Associate Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mrabbi",
+  "name": "Mohammod Rabbi",
+  "title": "Research Assistant Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "msinha",
+  "name": "Makrand Sinha",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "mwoodley",
+  "name": "Mike Woodley",
+  "title": "Clinical Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "namato",
+  "name": "Nancy M. Amato",
+  "title": "Abel Bliss Professor of Engineering and School Director",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology",
+   "Compilers, Architecture, and Parallel Computing",
+   "Scientific Computing",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "nanjiang",
+  "name": "Nan Jiang",
+  "title": "Associate Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 3
+ },
+ {
+  "id": "nishil",
+  "name": "Nishil Talati",
+  "title": "Assistant Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Systems and Networking"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "padua",
+  "name": "David Padua",
+  "title": "Donald Biggar Willett Professor Emeritus in Engineering",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "pbg",
+  "name": "Brighten Godfrey",
+  "title": "Professor",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 8,
+  "n_recent_pubs": 9
+ },
+ {
+  "id": "pdr",
+  "name": "Pablo D Robles Granda",
+  "title": "Teaching Assistant Professor",
+  "areas": [
+   "Data and Information Systems"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ramn",
+  "name": "Ram Alagappan",
+  "title": "Assistant Professor",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ranjitha",
+  "name": "Ranjitha Kumar",
+  "title": "Associate Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "rcunnin2",
+  "name": "Ryan Cunningham",
+  "title": "Senior Lecturer",
+  "areas": [],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "renling",
+  "name": "Ling Ren",
+  "title": "Associate Professor",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "reyhaneh",
+  "name": "Reyhan Jabbarvand",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "rhk",
+  "name": "Robin Kravets",
+  "title": "Professor",
+  "areas": [
+   "Security and Privacy",
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ritsingh",
+  "name": "Ritambhara Singh",
+  "title": "Assoc Prof",
+  "areas": [
+   "Bioinformatics and Computational Biology"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "rkesavan",
+  "name": "Ram Kesavan",
+  "title": "Clinical Associate Professor",
+  "areas": [],
+  "n_interests": 1,
+  "n_recent_pubs": 5
+ },
+ {
+  "id": "rubyt",
+  "name": "Ruby Tahboub",
+  "title": "Teaching Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "rutameht",
+  "name": "Ruta Mehta",
+  "title": "Associate Professor",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 7
+ },
+ {
+  "id": "rwerger",
+  "name": "Lawrence Rauchwerger",
+  "title": "Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Scientific Computing"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "sadve",
+  "name": "Sarita V Adve",
+  "title": "Richard T. Cheng Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "sariel",
+  "name": "Sariel Har-Peled",
+  "title": "Donald Biggar Willett Professor in Engineering",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "sdzhao",
+  "name": "Sihai Dave Zhao",
+  "title": "Associate Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "shaffer1",
+  "name": "Eric Shaffer",
+  "title": "Teaching Associate Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "sharifas",
+  "name": "Sharifa Sultana",
+  "title": "Assistant Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "shenlong",
+  "name": "Shenlong Wang",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 4,
+  "n_recent_pubs": 6
+ },
+ {
+  "id": "shj",
+  "name": "Sheldon H. Jacobson",
+  "title": "Founder Professor in Engineering",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "shzhao",
+  "name": "Shuang Zhao",
+  "title": "Associate Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Graphics",
+   "Scientific Computing"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 27
+ },
+ {
+  "id": "slazebni",
+  "name": "Svetlana Lazebnik",
+  "title": "Professor and Willett Faculty Scholar",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "snir",
+  "name": "Marc Snir",
+  "title": "Research Professor & Michael Faiman Professor Emeritus",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Scientific Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "solomon2",
+  "name": "Edgar Solomonik",
+  "title": "Associate Professor",
+  "areas": [
+   "Scientific Computing"
+  ],
+  "n_interests": 9,
+  "n_recent_pubs": 7
+ },
+ {
+  "id": "ssterman",
+  "name": "Sarah Gimbert Sterman",
+  "title": "Research Assistant Professor",
+  "areas": [
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "taugust",
+  "name": "Tal August",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "tiffani",
+  "name": "Tiffani L. Williams",
+  "title": "Teaching Professor",
+  "areas": [],
+  "n_interests": 6,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "tmc",
+  "name": "Timothy Moon-Yew Chan",
+  "title": "Founder Professor in Engineering",
+  "areas": [
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "torrella",
+  "name": "Josep Torrellas",
+  "title": "Saburo Muroga Professor",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "tozhang",
+  "name": "Tong Zhang",
+  "title": "Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "tringer",
+  "name": "Talia Ringer",
+  "title": "Assistant Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering"
+  ],
+  "n_interests": 6,
+  "n_recent_pubs": 14
+ },
+ {
+  "id": "tyxu",
+  "name": "Tianyin Xu",
+  "title": "Associate Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Systems and Networking"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "vadve",
+  "name": "Vikram Adve",
+  "title": "Donald B. Gillies Professor in Computer Science",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Security and Privacy"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "vasmatzi",
+  "name": "George Vasmatzis",
+  "title": "RES PROF",
+  "areas": [
+   "Bioinformatics and Computational Biology"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "vmahesh",
+  "name": "Mahesh Viswanathan",
+  "title": "Professor",
+  "areas": [
+   "Programming Languages / Formal Methods / Software Engineering",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "waf",
+  "name": "Wade Fagen-Ulmschneider",
+  "title": "Teaching Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 3,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "wangge",
+  "name": "Ge (Tiffany) Wang",
+  "title": "Assistant Professor",
+  "areas": [],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "warnow",
+  "name": "Tandy Warnow",
+  "title": "Grainger Distinguished Chair in Engineering",
+  "areas": [
+   "Artificial Intelligence",
+   "Bioinformatics and Computational Biology",
+   "Theory and Algorithms"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "wgropp",
+  "name": "Bill Gropp",
+  "title": "Grainger Distinguished Chair",
+  "areas": [
+   "Compilers, Architecture, and Parallel Computing",
+   "Parallel / High-Performance Computing",
+   "Scientific Computing"
+  ],
+  "n_interests": 5,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "wsmoses",
+  "name": "William S. Moses",
+  "title": "Assistant Professor",
+  "areas": [
+   "Compilers"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "wtkramer",
+  "name": "Bill Kramer",
+  "title": "Research Professor",
+  "areas": [
+   "File Systems",
+   "Parallel / High-Performance Computing",
+   "Parallel Systems",
+   "Scientific Computing",
+   "Security and Privacy"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "xjliao",
+  "name": "Xiaojing Liao",
+  "title": "Associate Professor",
+  "areas": [
+   "Security and Privacy"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "ygertner",
+  "name": "Yael Gertner",
+  "title": "Teaching Associate Professor",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "yilingl",
+  "name": "Yiling Lou",
+  "title": "Asst Prof",
+  "areas": [],
+  "n_interests": 4,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "yongjoo",
+  "name": "Yongjoo Park",
+  "title": "Assistant Professor",
+  "areas": [
+   "Data and Information Systems",
+   "Systems and Networking"
+  ],
+  "n_interests": 2,
+  "n_recent_pubs": 19
+ },
+ {
+  "id": "yuanwz",
+  "name": "Wenzhen Yuan",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "yxw",
+  "name": "Yuxiong Wang",
+  "title": "Assistant Professor",
+  "areas": [
+   "Artificial Intelligence"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "zaher",
+  "name": "Tarek Abdelzaher",
+  "title": "Sohaib and Sara Abbasi Professor and Willett Faculty Scholar",
+  "areas": [
+   "Systems and Networking"
+  ],
+  "n_interests": 6,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "zhufy",
+  "name": "Fengyuan Zhu",
+  "title": "Research Assistant Professor",
+  "areas": [
+   "Artificial Intelligence",
+   "Interactive Computing"
+  ],
+  "n_interests": 0,
+  "n_recent_pubs": 0
+ },
+ {
+  "id": "zilles",
+  "name": "Craig Zilles",
+  "title": "Professor and Severns Faculty Scholar",
+  "areas": [
+   "Computers and Education"
+  ],
+  "n_interests": 1,
+  "n_recent_pubs": 0
+ }
+]

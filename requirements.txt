@@ -1,0 +1,5 @@
+flask>=3.0
+numpy>=1.26
+sentence-transformers>=3.0
+beautifulsoup4>=4.12   # only needed to rebuild data/faculty.json
+pytest>=8.0            # only needed to run tests
