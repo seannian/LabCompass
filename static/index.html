@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LabCompass</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>LabCompass</h1>
+  <p class="tagline">Paste a research interest, paper title, or abstract. We'll show five UIUC faculty whose published work matches, and why.</p>
+</header>
+
+<main>
+  <form id="search-form">
+    <label for="q" class="visually-hidden">Your research interest</label>
+    <textarea id="q" rows="4" placeholder="e.g. I want to repair machine-checked proofs when software changes"></textarea>
+    <div class="controls">
+      <div class="methods" role="radiogroup" aria-label="Ranking method">
+        <label><input type="radio" name="method" value="hybrid" checked> Hybrid (BM25 + semantic)</label>
+        <label><input type="radio" name="method" value="bm25"> BM25</label>
+        <label><input type="radio" name="method" value="semantic"> Semantic</label>
+        <label class="compare"><input type="checkbox" id="compare"> Compare BM25 vs. hybrid</label>
+      </div>
+      <button type="submit">Find faculty</button>
+    </div>
+    <div class="examples">
+      Try:
+      <button type="button" class="chip">I want to repair machine-checked proofs when software changes</button>
+      <button type="button" class="chip">intrusion detection with system logs</button>
+      <button type="button" class="chip">robots that navigate crop fields</button>
+    </div>
+  </form>
+
+  <p id="status" role="status"></p>
+  <div id="results" class="results"></div>
+</main>
+
+<footer>
+  <p id="info"></p>
+  <p>Data comes from public Illinois Siebel School profiles, faculty websites, and OpenAlex. Every claim links to its source; check it before you email anyone.</p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
