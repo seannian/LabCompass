@@ -31,7 +31,7 @@ class SemanticIndex:
         self.model_name = model_name
         self.model = SentenceTransformer(model_name)
         self.passages = passages
-        texts = [p.text for p in passages]
+        texts = [p.searchable_text for p in passages]
         key = hashlib.sha1(("\n".join(texts) + model_name).encode()).hexdigest()[:16]
         path = CACHE_DIR / f"embeddings_{key}.npy"
         if cache and path.exists():
@@ -46,5 +46,10 @@ class SemanticIndex:
                                             show_progress_bar=False), dtype=np.float32)
 
     def passage_scores(self, query: str) -> np.ndarray:
-        q = self.encode([query])[0]
-        return self.matrix @ q
+        words = query.split()
+        if len(words) <= 120:
+            return self.matrix @ self.encode([query])[0]
+
+        # Overlap windows so projects near the end of a résumé can still match.
+        chunks = [" ".join(words[start:start + 120]) for start in range(0, len(words) - 20, 100)]
+        return (self.matrix @ self.encode(chunks).T).max(axis=1)

@@ -21,6 +21,7 @@
   <div class="nav">
     <a href="/" class="nav-link" aria-current="page">Find a match</a>
     <a href="/browse" class="nav-link">Browse faculty</a>
+    <a href="#shortlist" class="nav-link">Shortlist</a>
     <a class="btn btn-dark btn-sm" href="https://github.com/seannian/LabCompass" target="_blank" rel="noopener">GitHub <span class="arrow">&#9656;</span></a>
   </div>
 </nav>
@@ -46,6 +47,39 @@
         <span class="hint mono">&#8984;/Ctrl + Enter to search</span>
       </div>
       <textarea id="q" rows="4" placeholder="e.g. I want to repair machine-checked proofs when software changes"></textarea>
+      <div class="resume-upload">
+        <label for="resume-file">Or upload a résumé</label>
+        <input id="resume-file" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg">
+        <label for="resume-provider">Extraction method</label>
+        <select id="resume-provider">
+          <option value="local">Local text extraction</option>
+          <option value="gemini">Gemini research interests</option>
+        </select>
+        <div id="gemini-settings" hidden>
+          <label for="gemini-key">Gemini API key</label>
+          <input id="gemini-key" type="password" autocomplete="off" spellcheck="false">
+          <p class="small">Selecting Extract text sends the résumé to Google Gemini to identify research interests.</p>
+        </div>
+        <button type="button" id="read-resume" class="btn btn-line btn-sm">Extract text</button>
+        <button type="button" id="clear-resume" class="btn btn-line btn-sm" hidden>Clear résumé</button>
+        <p id="resume-status" class="small" role="status"></p>
+      </div>
+
+      <details class="search-options">
+        <summary>Search options</summary>
+        <label class="check"><input type="checkbox" id="required-q"> Require the main interest</label>
+        <div class="interest-field">
+          <label for="interest-2">Second interest</label>
+          <input id="interest-2" type="text">
+          <label class="check"><input type="checkbox" id="required-2"> Required</label>
+        </div>
+        <div class="interest-field">
+          <label for="interest-3">Third interest</label>
+          <input id="interest-3" type="text">
+          <label class="check"><input type="checkbox" id="required-3"> Required</label>
+        </div>
+        <label class="check"><input type="checkbox" id="papers-only"> Rank publications first</label>
+      </details>
 
       <div class="controls">
         <div class="segmented" role="radiogroup" aria-label="Ranking method">
@@ -73,6 +107,12 @@
 
   <p id="status" class="status mono" role="status"></p>
   <section id="results" class="results"></section>
+
+  <section id="shortlist" class="panel shortlist" aria-labelledby="shortlist-title">
+    <h2 id="shortlist-title">Shortlist</h2>
+    <p id="shortlist-status" role="status"></p>
+    <div id="saved-results" class="results two"></div>
+  </section>
 
   <footer class="panel footer">
     <div>

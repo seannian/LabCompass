@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
@@ -18,6 +19,14 @@ from .fusion import reciprocal_rank_fusion
 from .text import tokenize
 
 METHODS = ("bm25", "semantic", "hybrid")
+INTEREST_SIMILARITY_MINIMUM = 0.35
+
+
+@dataclass
+class InterestMatch:
+    score: float = 0.0
+    evidence_by_topic: dict[str, dict] = field(default_factory=dict)
+    papers: dict[int, tuple[float, dict]] = field(default_factory=dict)
 
 
 class LabCompass:
@@ -28,7 +37,11 @@ class LabCompass:
         self.bm25 = BM25([tokenize(document_text(f)) for f in self.faculty])
         self.passages: list[Passage] = [p for f in self.faculty for p in passages(f)]
         self.passage_owner = np.array([self.ids.index(p.faculty_id) for p in self.passages])
-        self.passage_tokens = [set(tokenize(p.text)) for p in self.passages]
+        passage_docs = [tokenize(p.searchable_text) for p in self.passages]
+        self.passage_tokens = [set(doc) for doc in passage_docs]
+        self.passage_bm25 = BM25(passage_docs)
+        self.paper_indices = [i for i, p in enumerate(self.passages) if p.kind == "paper"]
+        self.paper_bm25 = BM25([passage_docs[i] for i in self.paper_indices])
         self._semantic = None
         self._semantic_enabled = semantic
         self._model_name = model_name
@@ -110,20 +123,83 @@ class LabCompass:
             sims = self.semantic.passage_scores(query)
         results = []
         for rank, (fid, score) in enumerate(ranked, start=1):
-            f = self.by_id[fid]
-            results.append({
-                "rank": rank,
-                "id": fid,
-                "score": round(score, 4),
-                "name": f["name"],
-                "title": f.get("title"),
-                "area": f.get("area"),
-                "profile_url": f["profile_url"],
-                "lab": f.get("lab"),
-                "links": f.get("links", []),
-                "contact": f.get("contact"),
-                "evidence": self.evidence(query, fid, method, sims),
-            })
+            results.append(self._result(fid, rank, score, self.evidence(query, fid, method, sims)))
+        return results
+
+    def _result(self, fid: str, rank: int, score: float, evidence: dict) -> dict:
+        f = self.by_id[fid]
+        return {
+            "rank": rank,
+            "id": fid,
+            "score": round(score, 4),
+            "name": f["name"],
+            "title": f.get("title"),
+            "area": f.get("area"),
+            "profile_url": f["profile_url"],
+            "lab": f.get("lab"),
+            "links": f.get("links", []),
+            "contact": f.get("contact"),
+            "evidence": evidence,
+        }
+
+    def _rank_passages(self, query, method, indices, index):
+        terms = tokenize(query)
+        lexical = index.scores(terms) if method != "semantic" else None
+        dense = self.semantic.passage_scores(query)[indices] if method != "bm25" else None
+        rankings = []
+        for scores, minimum in ((lexical, 0), (dense, INTEREST_SIMILARITY_MINIMUM)):
+            if scores is not None:
+                rankings.append([int(i) for i in np.argsort(-scores, kind="stable") if scores[i] > minimum])
+        ranked = reciprocal_rank_fusion(rankings)
+        return [(indices[i], score, set(terms) & self.passage_tokens[indices[i]]) for i, score in ranked]
+
+    def search_interests(
+        self, interests: list[tuple[str, bool]], k: int = 5, method: str = "bm25",
+        areas: list[str] | None = None, papers_only: bool = False,
+    ) -> list[dict]:
+        """Rank passages per interest and group the supporting evidence by faculty."""
+        indices = self.paper_indices if papers_only else range(len(self.passages))
+        index = self.paper_bm25 if papers_only else self.passage_bm25
+        wanted = set(areas or [])
+        matches: dict[str, InterestMatch] = {}
+        for topic, _ in interests:
+            for i, score, terms in self._rank_passages(topic, method, indices, index):
+                passage = self.passages[i]
+                fid = passage.faculty_id
+                if wanted and self.by_id[fid].get("area") not in wanted:
+                    continue
+                match = matches.setdefault(fid, InterestMatch())
+                evidence = {
+                    "kind": passage.kind, "label": passage.label, "text": passage.text,
+                    "url": passage.url, "year": passage.year, "abstract": passage.abstract,
+                    "abstract_source": passage.abstract_source, "matched_terms": sorted(terms),
+                }
+                if topic not in match.evidence_by_topic:
+                    match.score += score
+                    match.evidence_by_topic[topic] = evidence
+                if passage.kind == "paper":
+                    previous = match.papers.get(i)
+                    if previous is None or score > previous[0]:
+                        match.papers[i] = (score, evidence)
+        required_topics = {topic for topic, required in interests if required}
+        ranked = [
+            (fid, match) for fid, match in matches.items()
+            if required_topics <= match.evidence_by_topic.keys()
+        ]
+        ranked.sort(key=lambda item: (-len(item[1].evidence_by_topic), -item[1].score, item[0]))
+        results = []
+        for rank, (fid, match) in enumerate(ranked[:k], start=1):
+            papers = sorted(match.papers.values(), key=lambda item: -item[0])
+            evidence = {
+                "best": next(iter(match.evidence_by_topic.values())),
+                "paper": papers[0][1] if papers else None,
+                "papers": [paper for _, paper in papers[:3]],
+                "interests": [
+                    {"topic": topic, "required": required, "best": match.evidence_by_topic.get(topic)}
+                    for topic, required in interests
+                ],
+            }
+            results.append(self._result(fid, rank, match.score, evidence))
         return results
 
 

@@ -34,6 +34,21 @@ Open http://127.0.0.1:8000. The site has two pages:
 - **Find a match** (`/`): type or paste your research interest and press **Find faculty**. Use the area chips under **Only show** to limit results to some research areas, or tick **Compare BM25 vs. hybrid** to see both rankings side by side.
 - **Browse faculty** (`/browse`): every faculty member grouped by research area. Type a name (or a word from someone's interests or lab) to look them up, and click area chips to filter. **Find similar** on a card runs a match search using that person's interests. Filters are kept in the URL, so a filtered view can be shared as a link, e.g. `/browse?area=Security+and+Privacy`.
 
+On **Find a match**, expand **Search options** to enter up to three interests. Results favor faculty with evidence for more of your interests. Mark an interest **Required** to exclude faculty without a matching passage for it. **Rank publications first** searches papers, groups them by faculty, and shows up to three relevant publications per person. Each card shows the evidence for each interest.
+
+Use **Save to shortlist** to compare faculty from different searches. The shortlist stays in the current browser and keeps each saved result's evidence, lab links, and published contact instructions.
+
+To search from a résumé, upload a PDF, PNG, or JPEG under **Find a match**, select **Extract text**, and review the text before selecting **Find faculty**. Files can be up to 8 MB. Local extraction supports PDFs of up to five pages. LabCompass processes local uploads on the server running the app, removes temporary files after extraction, and saves only the faculty evidence and a résumé label when you shortlist a match.
+
+To use Gemini vision, choose **Gemini research interests** and enter a key from [Google AI Studio](https://aistudio.google.com/apikey). LabCompass forwards the document and key to Google's Gemini API when you select **Extract text**. Gemini uses the document's visual layout and content to suggest short, evidence-based research interests. Review the suggestions before searching. The key stays in the page until you clear the résumé, switch to local extraction, or reload.
+
+Résumé uploads use Poppler for PDFs and Tesseract for scans and photos. Install the tools on the machine running LabCompass and make them available on its `PATH`.
+
+```bash
+brew install poppler tesseract                  # macOS with Homebrew
+sudo apt install poppler-utils tesseract-ocr   # Debian or Ubuntu
+```
+
 To run without downloading the embedding model (BM25 only):
 
 ```bash
@@ -115,6 +130,13 @@ Every record was checked against its sources after scraping. The checks found an
 ```bash
 python scripts/build_dataset.py              # uses data/selection.json, writes data/faculty.json
 python scripts/build_dataset.py --list-all   # summarize all department profiles to choose faculty
+```
+
+The bundled dataset uses paper titles. To try publication ranking with more papers per faculty member and available OpenAlex abstracts, build into a separate file:
+
+```bash
+python scripts/build_dataset.py --papers 12 --abstracts --out /tmp/labcompass-expanded.json
+python app.py --data /tmp/labcompass-expanded.json
 ```
 
 ```bash

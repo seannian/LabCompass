@@ -136,6 +136,21 @@ textarea:focus { outline: none; border-color: var(--ink); background: var(--pane
 .results { display: grid; gap: 16px; }
 .results:empty { display: none; }
 .results.two { grid-template-columns: 1fr 1fr; align-items: start; }
+.search-options { margin-top: 14px; }
+.resume-upload { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+.resume-upload input { max-width: 100%; }
+.resume-upload p { flex-basis: 100%; margin: 0; }
+.resume-upload [hidden] { display: none; }
+#gemini-settings { flex-basis: 100%; }
+#gemini-settings p { margin-top: 6px; }
+.search-options summary { cursor: pointer; }
+.search-options > .check, .interest-field { margin-top: 10px; }
+.interest-field { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.interest-field input[type="text"] { flex: 1 1 220px; padding: 8px; font: inherit; }
+.shortlist { margin: 24px 0; padding: 20px; }
+.shortlist h2 { margin-top: 0; }
+.shortlist .card { min-width: 0; }
+.links button:disabled { cursor: default; opacity: 0.65; }
 .column { display: grid; gap: 12px; }
 
 .card { padding: 22px 24px; display: grid; gap: 14px; }

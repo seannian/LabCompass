@@ -345,15 +345,19 @@ def openalex_author(name: str, netid: str, pinned_id: str | None = None) -> dict
     return None
 
 
-def openalex_recent_works(author_id: str, netid: str, n: int = 8) -> list[dict]:
+def openalex_recent_works(author_id: str, netid: str, n: int = 8, abstracts: bool = False) -> list[dict]:
     short = author_id.rsplit("/", 1)[-1]
     # Requiring a UIUC affiliation on each work guards against OpenAlex merging
     # different people who share a common name into one author profile.
+    fields = "id,title,publication_year,doi,type,primary_location,authorships"
+    if abstracts:
+        fields += ",abstract_inverted_index"
+    cache_suffix = "_abstracts" if abstracts else ""
     res = openalex("works", {"filter": f"author.id:{short},institutions.id:{UIUC_OPENALEX_ID},"
                                        "from_publication_date:2022-01-01",
                              "sort": "publication_date:desc", "per_page": 25,
-                             "select": "id,title,publication_year,doi,type,primary_location,authorships"},
-                   cache_name=f"oa_works_uiuc_{short}.json")
+                             "select": fields},
+                   cache_name=f"oa_works_uiuc_{short}{cache_suffix}.json")
     works, seen = [], set()
     for w in res.get("results", []):
         title = clean(w.get("title") or "")
@@ -372,12 +376,18 @@ def openalex_recent_works(author_id: str, netid: str, n: int = 8) -> list[dict]:
             "url": w.get("doi") or loc.get("landing_page_url") or w["id"],
             "source": w["id"],
         })
+        inverted = w.get("abstract_inverted_index")
+        if abstracts and inverted:
+            tokens = sorted((position, word) for word, positions in inverted.items() for position in positions)
+            works[-1]["abstract"] = " ".join(word for _, word in tokens)
+            works[-1]["abstract_source"] = w["id"]
         if len(works) >= n:
             break
     return works
 
 
-def build_record(netid: str, area: str, starter: bool, n_papers: int, override: dict | None = None) -> dict:
+def build_record(netid: str, area: str, starter: bool, n_papers: int, override: dict | None = None,
+                 abstracts: bool = False) -> dict:
     override = override or {}
     excluded = [t.lower() for t in override.get("exclude_titles", [])]
     rec = parse_profile(netid, fetch(PROFILE_URL.format(netid=netid), cache_name=f"profile_{netid}.html"))
@@ -393,9 +403,16 @@ def build_record(netid: str, area: str, starter: bool, n_papers: int, override: 
     papers = [p for p in rec["publications"] if (p["year"] or 0) >= 2022 and keep(p)]
     author = None if override.get("openalex_id") == "none" else openalex_author(rec["name"], netid, override.get("openalex_id"))
     rec["openalex_id"] = author["id"] if author else None
-    if author and len(papers) < n_papers:
+    if author and (len(papers) < n_papers or abstracts):
         have = {p["title"].lower() for p in papers}
-        papers += [w for w in openalex_recent_works(author["id"], netid) if w["title"].lower() not in have and keep(w)]
+        works = openalex_recent_works(author["id"], netid, n=max(8, n_papers), abstracts=abstracts)
+        by_title = {w["title"].lower(): w for w in works if "abstract" in w}
+        for paper in papers:
+            work = by_title.get(paper["title"].lower())
+            if work:
+                paper.update(abstract=work["abstract"], abstract_source=work["abstract_source"])
+        if len(papers) < n_papers:
+            papers += [w for w in works if w["title"].lower() not in have and keep(w)]
     papers.sort(key=lambda p: p["year"] or 0, reverse=True)
     rec["publications"] = papers[:n_papers]
 
@@ -429,6 +446,7 @@ def main() -> int:
     ap.add_argument("--selection", default=str(DATA / "selection.json"))
     ap.add_argument("--out", default=str(DATA / "faculty.json"))
     ap.add_argument("--papers", type=int, default=3, help="recent papers to keep per person")
+    ap.add_argument("--abstracts", action="store_true", help="include available OpenAlex abstracts")
     ap.add_argument("--starter-only", action="store_true", help="only build the five starter profiles")
     args = ap.parse_args()
 
@@ -460,7 +478,7 @@ def main() -> int:
             if args.starter_only and netid not in starter:
                 continue
             ov = overrides.get(netid, {})
-            rec = build_record(netid, area, netid in starter, args.papers, ov)
+            rec = build_record(netid, area, netid in starter, args.papers, ov, abstracts=args.abstracts)
             for key, value in ov.items():
                 if key not in {"reason", "exclude_titles", "openalex_id"}:
                     rec[key] = value

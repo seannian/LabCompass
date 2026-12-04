@@ -17,6 +17,12 @@ class Passage:
     text: str
     url: str | None  # link an applicant can open to check the claim
     year: int | None = None
+    abstract: str | None = None
+    abstract_source: str | None = None
+
+    @property
+    def searchable_text(self) -> str:
+        return f"{self.text}\n{self.abstract}" if self.abstract else self.text
 
     @property
     def label(self) -> str:
@@ -57,7 +63,8 @@ def passages(rec: dict) -> list[Passage]:
     for item in rec.get("openalex_topics", []):
         out.append(Passage(fid, "topic", item["text"], item.get("source")))
     for p in rec.get("publications", []):
-        out.append(Passage(fid, "paper", p["title"], p.get("url") or p.get("source"), p.get("year")))
+        out.append(Passage(fid, "paper", p["title"], p.get("url") or p.get("source"), p.get("year"),
+                           p.get("abstract"), p.get("abstract_source")))
     lab = rec.get("lab")
     if lab and lab.get("description"):
         for chunk in _chunks(lab["description"]):
