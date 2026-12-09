@@ -165,6 +165,8 @@ python scripts/merge_reviews.py review.json  # validate proposed corrections and
 
 We compare BM25 and hybrid with precision@5 on 12 held-out queries in `eval/queries.json`: four keyword searches, four plain-language research interests, and four applicant profiles with a paper title and short abstract. The three `dev` queries, including the demo query, were used during development and are not scored.
 
+Precision@5 is the fraction of the first five results judged relevant. The mean gives each query equal weight.
+
 1. **Save both rankings**: `python eval/run_systems.py` writes `eval/runs/bm25.json` and `eval/runs/hybrid.json` (and `semantic.json` for reference).
 2. **Pool and blind**: `python eval/make_pool.py` merges each query's top five from both systems, removes duplicates, shuffles them, and writes `eval/judgments.csv` without saying which system returned whom.
 3. **Judge**: for each row, set `relevant` to 1 when a stated interest or publication directly supports the applicant's topic, otherwise 0, and paste the supporting link in `support_link`. Write `ambiguous` in `notes` for unclear cases; a second teammate records their call in `second_reviewer`, which overrides `relevant`.
@@ -172,9 +174,25 @@ We compare BM25 and hybrid with precision@5 on 12 held-out queries in `eval/quer
 
 ### Results
 
-*Pending: relevance judgments in `eval/judgments.csv` have not been made yet.*
+These preliminary results use 83 AI-generated relevance judgments based on faculty research statements and publications. Ranking sources were hidden during judging. Tony Hong verified the judgments. Each judgment includes a source and a short rationale. [Judgment sheet](eval/judgments.csv)
 
-<!-- Paste the output of `python eval/score.py --markdown` here, then walk through one query where the rankings differ. -->
+| Query | bm25 P@5 | hybrid P@5 |
+|---|---|---|
+| k1 | 1.00 | 1.00 |
+| k2 | 1.00 | 1.00 |
+| k3 | 0.60 | 0.60 |
+| k4 | 1.00 | 1.00 |
+| p1 | 0.80 | 0.80 |
+| p2 | 0.80 | 0.80 |
+| p3 | 0.20 | 0.40 |
+| p4 | 0.80 | 0.80 |
+| a1 | 0.20 | 0.40 |
+| a2 | 0.00 | 0.40 |
+| a3 | 0.80 | 1.00 |
+| a4 | 1.00 | 1.00 |
+| **Mean** | **0.683** | **0.767** |
+
+Hybrid had higher precision@5 on four queries and tied BM25 on eight. For `a2`, the low-latency model-serving query, hybrid returned two relevant faculty in its top five and BM25 returned zero. Hybrid retrieved Josep Torrellas for work on reducing inference latency in power-limited clusters and Volodymyr Kindratenko for his stated research interest in model serving. [PowerGrad paper](https://experts.illinois.edu/en/publications/powergrad-hierarchical-power-management-for-power-limited-ml-infe/) · [Kindratenko's Illinois profile](https://siebelschool.illinois.edu/about/people/department-faculty/kindrtnk)
 
 ## Repository layout
 
